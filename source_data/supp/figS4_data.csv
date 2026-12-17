@@ -1,0 +1,319 @@
+set,arm,band,value,ci_lo,ci_hi,problems,plotted
+primary: program fails all decoy tests,full,all neighbours,0.989,0.988,0.990,1150,ST2
+primary: program fails all decoy tests,full,"near, cosine below 0.6",0.980,0.978,0.983,1142,yes (a/b)
+primary: program fails all decoy tests,full,"near, cosine 0.6 to 0.7",0.942,0.927,0.956,418,yes (a/b) and c
+primary: program fails all decoy tests,full,"near, cosine 0.7 to 0.8",0.937,0.894,0.973,52,yes (a/b)
+primary: program fails all decoy tests,full,"near, cosine 0.8 or more",0.981,0.943,1.000,7,no
+primary: program fails all decoy tests,full,random problems,0.999,0.998,0.999,1150,yes (a/b)
+primary: program fails all decoy tests,full,B held out,0.991,0.989,0.993,1150,no
+primary: program fails all decoy tests,full,B in training,0.989,0.987,0.990,1150,no
+primary: program fails all decoy tests,full,shuffled (all neighbours),0.293,0.286,0.300,1150,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,all neighbours,0.982,0.980,0.984,1150,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,"near, cosine below 0.6",0.967,0.963,0.971,1142,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,"near, cosine 0.6 to 0.7",0.918,0.901,0.934,418,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,"near, cosine 0.7 to 0.8",0.890,0.835,0.940,52,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,"near, cosine 0.8 or more",0.784,0.543,0.975,7,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,random problems,0.998,0.998,0.999,1150,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,B held out,0.984,0.982,0.987,1150,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,B in training,0.982,0.980,0.984,1150,ST2
+primary: program fails all decoy tests,minus5_pointwise_pair,shuffled (all neighbours),0.293,0.286,0.299,1150,ST2
+primary: program fails all decoy tests,minus6_no_competitors,all neighbours,0.989,0.988,0.991,1150,ST2
+primary: program fails all decoy tests,minus6_no_competitors,"near, cosine below 0.6",0.981,0.978,0.983,1142,ST2
+primary: program fails all decoy tests,minus6_no_competitors,"near, cosine 0.6 to 0.7",0.944,0.929,0.958,418,ST2
+primary: program fails all decoy tests,minus6_no_competitors,"near, cosine 0.7 to 0.8",0.923,0.863,0.970,52,ST2
+primary: program fails all decoy tests,minus6_no_competitors,"near, cosine 0.8 or more",1.000,1.000,1.000,7,ST2
+primary: program fails all decoy tests,minus6_no_competitors,random problems,0.999,0.998,0.999,1150,ST2
+primary: program fails all decoy tests,minus6_no_competitors,B held out,0.991,0.989,0.993,1150,ST2
+primary: program fails all decoy tests,minus6_no_competitors,B in training,0.989,0.988,0.990,1150,ST2
+primary: program fails all decoy tests,minus6_no_competitors,shuffled (all neighbours),0.294,0.288,0.301,1150,ST2
+primary: program fails all decoy tests,minus7_one_direction,all neighbours,0.983,0.981,0.984,1150,ST2
+primary: program fails all decoy tests,minus7_one_direction,"near, cosine below 0.6",0.969,0.966,0.972,1142,ST2
+primary: program fails all decoy tests,minus7_one_direction,"near, cosine 0.6 to 0.7",0.925,0.911,0.940,418,ST2
+primary: program fails all decoy tests,minus7_one_direction,"near, cosine 0.7 to 0.8",0.917,0.874,0.958,52,ST2
+primary: program fails all decoy tests,minus7_one_direction,"near, cosine 0.8 or more",0.937,0.867,0.990,7,ST2
+primary: program fails all decoy tests,minus7_one_direction,random problems,0.997,0.996,0.998,1150,ST2
+primary: program fails all decoy tests,minus7_one_direction,B held out,0.985,0.983,0.988,1150,ST2
+primary: program fails all decoy tests,minus7_one_direction,B in training,0.982,0.980,0.984,1150,ST2
+primary: program fails all decoy tests,minus7_one_direction,shuffled (all neighbours),0.293,0.287,0.300,1150,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,all neighbours,0.989,0.988,0.990,1150,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,"near, cosine below 0.6",0.980,0.978,0.983,1142,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,"near, cosine 0.6 to 0.7",0.942,0.927,0.957,418,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,"near, cosine 0.7 to 0.8",0.938,0.891,0.974,52,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,"near, cosine 0.8 or more",0.990,0.971,1.000,7,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,random problems,0.999,0.998,0.999,1150,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,B held out,0.991,0.989,0.993,1150,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,B in training,0.989,0.988,0.990,1150,ST2
+primary: program fails all decoy tests,minus8_fixed_temperature,shuffled (all neighbours),0.293,0.287,0.300,1150,ST2
+primary: program fails all decoy tests,minus9_no_basin,all neighbours,0.986,0.985,0.988,1150,ST2
+primary: program fails all decoy tests,minus9_no_basin,"near, cosine below 0.6",0.975,0.973,0.978,1142,ST2
+primary: program fails all decoy tests,minus9_no_basin,"near, cosine 0.6 to 0.7",0.934,0.919,0.948,418,ST2
+primary: program fails all decoy tests,minus9_no_basin,"near, cosine 0.7 to 0.8",0.939,0.905,0.965,52,ST2
+primary: program fails all decoy tests,minus9_no_basin,"near, cosine 0.8 or more",0.971,0.943,0.990,7,ST2
+primary: program fails all decoy tests,minus9_no_basin,random problems,0.998,0.998,0.999,1150,ST2
+primary: program fails all decoy tests,minus9_no_basin,B held out,0.988,0.986,0.990,1150,ST2
+primary: program fails all decoy tests,minus9_no_basin,B in training,0.986,0.985,0.988,1150,ST2
+primary: program fails all decoy tests,minus9_no_basin,shuffled (all neighbours),0.294,0.288,0.302,1150,ST2
+primary: program fails all decoy tests,minus10_no_verifier,all neighbours,0.990,0.989,0.992,1150,ST2
+primary: program fails all decoy tests,minus10_no_verifier,"near, cosine below 0.6",0.983,0.980,0.985,1142,ST2
+primary: program fails all decoy tests,minus10_no_verifier,"near, cosine 0.6 to 0.7",0.949,0.934,0.962,418,ST2
+primary: program fails all decoy tests,minus10_no_verifier,"near, cosine 0.7 to 0.8",0.926,0.865,0.972,52,ST2
+primary: program fails all decoy tests,minus10_no_verifier,"near, cosine 0.8 or more",0.981,0.943,1.000,7,ST2
+primary: program fails all decoy tests,minus10_no_verifier,random problems,0.999,0.999,0.999,1150,ST2
+primary: program fails all decoy tests,minus10_no_verifier,B held out,0.992,0.990,0.994,1150,ST2
+primary: program fails all decoy tests,minus10_no_verifier,B in training,0.990,0.989,0.991,1150,ST2
+primary: program fails all decoy tests,minus10_no_verifier,shuffled (all neighbours),0.294,0.287,0.300,1150,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,all neighbours,0.989,0.988,0.990,1150,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,"near, cosine below 0.6",0.980,0.978,0.982,1142,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,"near, cosine 0.6 to 0.7",0.943,0.929,0.956,418,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,"near, cosine 0.7 to 0.8",0.940,0.896,0.976,52,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,"near, cosine 0.8 or more",0.981,0.952,1.000,7,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,random problems,0.999,0.998,0.999,1150,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,B held out,0.991,0.990,0.993,1150,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,B in training,0.989,0.987,0.990,1150,ST2
+primary: program fails all decoy tests,minus11_uncertified_pool,shuffled (all neighbours),0.293,0.286,0.299,1150,ST2
+primary: program fails all decoy tests,minus_variants,all neighbours,0.988,0.987,0.990,1150,ST2
+primary: program fails all decoy tests,minus_variants,"near, cosine below 0.6",0.979,0.976,0.981,1142,ST2
+primary: program fails all decoy tests,minus_variants,"near, cosine 0.6 to 0.7",0.941,0.926,0.955,418,ST2
+primary: program fails all decoy tests,minus_variants,"near, cosine 0.7 to 0.8",0.934,0.889,0.972,52,ST2
+primary: program fails all decoy tests,minus_variants,"near, cosine 0.8 or more",0.943,0.867,0.990,7,ST2
+primary: program fails all decoy tests,minus_variants,random problems,0.999,0.998,0.999,1150,ST2
+primary: program fails all decoy tests,minus_variants,B held out,0.990,0.988,0.992,1150,ST2
+primary: program fails all decoy tests,minus_variants,B in training,0.988,0.987,0.989,1150,ST2
+primary: program fails all decoy tests,minus_variants,shuffled (all neighbours),0.294,0.287,0.300,1150,ST2
+primary: program fails all decoy tests,clip_like,all neighbours,0.986,0.985,0.988,1150,no
+primary: program fails all decoy tests,clip_like,"near, cosine below 0.6",0.975,0.972,0.977,1142,no
+primary: program fails all decoy tests,clip_like,"near, cosine 0.6 to 0.7",0.936,0.921,0.950,418,yes (c)
+primary: program fails all decoy tests,clip_like,"near, cosine 0.7 to 0.8",0.919,0.867,0.958,52,no
+primary: program fails all decoy tests,clip_like,"near, cosine 0.8 or more",1.000,1.000,1.000,7,no
+primary: program fails all decoy tests,clip_like,random problems,0.999,0.998,0.999,1150,no
+primary: program fails all decoy tests,clip_like,B held out,0.988,0.986,0.990,1150,no
+primary: program fails all decoy tests,clip_like,B in training,0.986,0.984,0.987,1150,no
+primary: program fails all decoy tests,clip_like,shuffled (all neighbours),0.298,0.291,0.305,1150,no
+primary: program fails all decoy tests,clm_like,all neighbours,0.984,0.982,0.985,1150,no
+primary: program fails all decoy tests,clm_like,"near, cosine below 0.6",0.971,0.967,0.974,1142,no
+primary: program fails all decoy tests,clm_like,"near, cosine 0.6 to 0.7",0.928,0.912,0.943,418,yes (c)
+primary: program fails all decoy tests,clm_like,"near, cosine 0.7 to 0.8",0.882,0.821,0.935,52,no
+primary: program fails all decoy tests,clm_like,"near, cosine 0.8 or more",0.933,0.800,1.000,7,no
+primary: program fails all decoy tests,clm_like,random problems,0.998,0.998,0.999,1150,no
+primary: program fails all decoy tests,clm_like,B held out,0.984,0.982,0.987,1150,no
+primary: program fails all decoy tests,clm_like,B in training,0.984,0.982,0.986,1150,no
+primary: program fails all decoy tests,clm_like,shuffled (all neighbours),0.298,0.291,0.305,1150,no
+primary: program fails all decoy tests,ebt_like,all neighbours,0.959,0.956,0.962,1150,no
+primary: program fails all decoy tests,ebt_like,"near, cosine below 0.6",0.922,0.916,0.928,1142,no
+primary: program fails all decoy tests,ebt_like,"near, cosine 0.6 to 0.7",0.819,0.797,0.838,418,yes (c)
+primary: program fails all decoy tests,ebt_like,"near, cosine 0.7 to 0.8",0.756,0.693,0.822,52,no
+primary: program fails all decoy tests,ebt_like,"near, cosine 0.8 or more",0.660,0.505,0.813,7,no
+primary: program fails all decoy tests,ebt_like,random problems,0.997,0.996,0.997,1150,no
+primary: program fails all decoy tests,ebt_like,B held out,0.960,0.956,0.964,1150,no
+primary: program fails all decoy tests,ebt_like,B in training,0.959,0.957,0.962,1150,no
+primary: program fails all decoy tests,ebt_like,shuffled (all neighbours),0.293,0.286,0.300,1150,no
+primary: program fails all decoy tests,jepa_like,all neighbours,0.963,0.959,0.967,1150,no
+primary: program fails all decoy tests,jepa_like,"near, cosine below 0.6",0.935,0.929,0.941,1142,no
+primary: program fails all decoy tests,jepa_like,"near, cosine 0.6 to 0.7",0.882,0.862,0.901,418,yes (c)
+primary: program fails all decoy tests,jepa_like,"near, cosine 0.7 to 0.8",0.863,0.796,0.921,52,no
+primary: program fails all decoy tests,jepa_like,"near, cosine 0.8 or more",0.975,0.943,1.000,7,no
+primary: program fails all decoy tests,jepa_like,random problems,0.991,0.989,0.993,1150,no
+primary: program fails all decoy tests,jepa_like,B held out,0.965,0.961,0.969,1150,no
+primary: program fails all decoy tests,jepa_like,B in training,0.963,0.959,0.967,1150,no
+primary: program fails all decoy tests,jepa_like,shuffled (all neighbours),0.304,0.298,0.312,1150,no
+primary: program fails all decoy tests,program_only,all neighbours,0.500,0.500,0.500,1150,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,"near, cosine below 0.6",0.500,0.500,0.500,1142,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,"near, cosine 0.6 to 0.7",0.500,0.500,0.500,418,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,"near, cosine 0.7 to 0.8",0.500,0.500,0.500,52,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,"near, cosine 0.8 or more",0.500,0.500,0.500,7,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,random problems,0.500,0.500,0.500,1150,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,B held out,0.500,0.500,0.500,1150,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,B in training,0.500,0.500,0.500,1150,chance line (0.5 by construction)
+primary: program fails all decoy tests,program_only,shuffled (all neighbours),0.500,0.500,0.500,1150,chance line (0.5 by construction)
+primary: program fails all decoy tests,ref_frozen,all neighbours,0.976,0.974,0.979,1150,ST2
+primary: program fails all decoy tests,ref_frozen,"near, cosine below 0.6",0.960,0.955,0.964,1142,yes (a/b)
+primary: program fails all decoy tests,ref_frozen,"near, cosine 0.6 to 0.7",0.926,0.910,0.942,418,yes (a/b) and c
+primary: program fails all decoy tests,ref_frozen,"near, cosine 0.7 to 0.8",0.877,0.802,0.942,52,yes (a/b)
+primary: program fails all decoy tests,ref_frozen,"near, cosine 0.8 or more",0.724,0.438,0.952,7,no
+primary: program fails all decoy tests,ref_frozen,random problems,0.994,0.992,0.995,1150,yes (a/b)
+primary: program fails all decoy tests,ref_frozen,B held out,0.978,0.974,0.981,1150,no
+primary: program fails all decoy tests,ref_frozen,B in training,0.976,0.973,0.979,1150,no
+primary: program fails all decoy tests,ref_frozen,shuffled (all neighbours),0.300,0.288,0.311,1150,ST2
+primary: program fails all decoy tests,ref_ar_cond,all neighbours,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_cond,"near, cosine below 0.6",1.000,1.000,1.000,1142,yes (a/b)
+primary: program fails all decoy tests,ref_ar_cond,"near, cosine 0.6 to 0.7",0.999,0.998,1.000,418,yes (a/b) and c
+primary: program fails all decoy tests,ref_ar_cond,"near, cosine 0.7 to 0.8",1.000,1.000,1.000,52,yes (a/b)
+primary: program fails all decoy tests,ref_ar_cond,"near, cosine 0.8 or more",1.000,1.000,1.000,7,no
+primary: program fails all decoy tests,ref_ar_cond,random problems,1.000,1.000,1.000,1150,yes (a/b)
+primary: program fails all decoy tests,ref_ar_cond,B held out,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_cond,B in training,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_llr,all neighbours,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_llr,"near, cosine below 0.6",1.000,1.000,1.000,1142,no
+primary: program fails all decoy tests,ref_ar_llr,"near, cosine 0.6 to 0.7",0.999,0.998,1.000,418,no
+primary: program fails all decoy tests,ref_ar_llr,"near, cosine 0.7 to 0.8",1.000,1.000,1.000,52,no
+primary: program fails all decoy tests,ref_ar_llr,"near, cosine 0.8 or more",1.000,1.000,1.000,7,no
+primary: program fails all decoy tests,ref_ar_llr,random problems,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_llr,B held out,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_llr,B in training,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_pertoken,all neighbours,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_pertoken,"near, cosine below 0.6",1.000,1.000,1.000,1142,no
+primary: program fails all decoy tests,ref_ar_pertoken,"near, cosine 0.6 to 0.7",0.999,0.998,1.000,418,no
+primary: program fails all decoy tests,ref_ar_pertoken,"near, cosine 0.7 to 0.8",1.000,1.000,1.000,52,no
+primary: program fails all decoy tests,ref_ar_pertoken,"near, cosine 0.8 or more",1.000,1.000,1.000,7,no
+primary: program fails all decoy tests,ref_ar_pertoken,random problems,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_pertoken,B held out,1.000,1.000,1.000,1150,no
+primary: program fails all decoy tests,ref_ar_pertoken,B in training,1.000,1.000,1.000,1150,no
+secondary: program fails some decoy tests,full,all neighbours,0.961,0.954,0.967,869,no
+secondary: program fails some decoy tests,full,"near, cosine below 0.6",0.952,0.943,0.961,713,yes (a/b)
+secondary: program fails some decoy tests,full,"near, cosine 0.6 to 0.7",0.937,0.910,0.960,163,yes (a/b)
+secondary: program fails some decoy tests,full,"near, cosine 0.7 to 0.8",0.775,0.643,0.885,24,yes (a/b)
+secondary: program fails some decoy tests,full,"near, cosine 0.8 or more",0.542,0.287,0.768,10,no
+secondary: program fails some decoy tests,full,random problems,0.995,0.992,0.998,768,yes (a/b)
+secondary: program fails some decoy tests,full,B held out,0.973,0.964,0.981,595,no
+secondary: program fails some decoy tests,full,B in training,0.965,0.958,0.971,840,no
+secondary: program fails some decoy tests,full,shuffled (all neighbours),0.182,0.170,0.195,869,no
+secondary: program fails some decoy tests,minus5_pointwise_pair,all neighbours,0.950,0.943,0.958,869,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,"near, cosine below 0.6",0.933,0.921,0.944,713,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,"near, cosine 0.6 to 0.7",0.912,0.882,0.939,163,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,"near, cosine 0.7 to 0.8",0.741,0.613,0.856,24,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,"near, cosine 0.8 or more",0.568,0.300,0.827,10,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,random problems,0.995,0.992,0.997,768,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,B held out,0.967,0.957,0.975,595,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,B in training,0.953,0.946,0.960,840,ST2
+secondary: program fails some decoy tests,minus5_pointwise_pair,shuffled (all neighbours),0.179,0.166,0.193,869,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,all neighbours,0.959,0.951,0.966,869,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,"near, cosine below 0.6",0.948,0.938,0.959,713,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,"near, cosine 0.6 to 0.7",0.941,0.917,0.964,163,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,"near, cosine 0.7 to 0.8",0.839,0.733,0.933,24,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,"near, cosine 0.8 or more",0.483,0.247,0.720,10,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,random problems,0.995,0.992,0.998,768,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,B held out,0.972,0.962,0.980,595,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,B in training,0.963,0.956,0.970,840,ST2
+secondary: program fails some decoy tests,minus6_no_competitors,shuffled (all neighbours),0.180,0.167,0.193,869,ST2
+secondary: program fails some decoy tests,minus7_one_direction,all neighbours,0.947,0.939,0.955,869,ST2
+secondary: program fails some decoy tests,minus7_one_direction,"near, cosine below 0.6",0.934,0.923,0.945,713,ST2
+secondary: program fails some decoy tests,minus7_one_direction,"near, cosine 0.6 to 0.7",0.916,0.888,0.943,163,ST2
+secondary: program fails some decoy tests,minus7_one_direction,"near, cosine 0.7 to 0.8",0.726,0.589,0.842,24,ST2
+secondary: program fails some decoy tests,minus7_one_direction,"near, cosine 0.8 or more",0.502,0.292,0.733,10,ST2
+secondary: program fails some decoy tests,minus7_one_direction,random problems,0.993,0.990,0.996,768,ST2
+secondary: program fails some decoy tests,minus7_one_direction,B held out,0.967,0.958,0.976,595,ST2
+secondary: program fails some decoy tests,minus7_one_direction,B in training,0.951,0.944,0.959,840,ST2
+secondary: program fails some decoy tests,minus7_one_direction,shuffled (all neighbours),0.184,0.172,0.196,869,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,all neighbours,0.961,0.954,0.967,869,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,"near, cosine below 0.6",0.952,0.942,0.962,713,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,"near, cosine 0.6 to 0.7",0.938,0.913,0.961,163,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,"near, cosine 0.7 to 0.8",0.772,0.633,0.895,24,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,"near, cosine 0.8 or more",0.535,0.290,0.780,10,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,random problems,0.995,0.992,0.998,768,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,B held out,0.973,0.964,0.981,595,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,B in training,0.965,0.958,0.972,840,ST2
+secondary: program fails some decoy tests,minus8_fixed_temperature,shuffled (all neighbours),0.182,0.170,0.195,869,ST2
+secondary: program fails some decoy tests,minus9_no_basin,all neighbours,0.958,0.950,0.965,869,ST2
+secondary: program fails some decoy tests,minus9_no_basin,"near, cosine below 0.6",0.947,0.937,0.956,713,ST2
+secondary: program fails some decoy tests,minus9_no_basin,"near, cosine 0.6 to 0.7",0.931,0.906,0.956,163,ST2
+secondary: program fails some decoy tests,minus9_no_basin,"near, cosine 0.7 to 0.8",0.763,0.641,0.872,24,ST2
+secondary: program fails some decoy tests,minus9_no_basin,"near, cosine 0.8 or more",0.540,0.307,0.753,10,ST2
+secondary: program fails some decoy tests,minus9_no_basin,random problems,0.995,0.992,0.997,768,ST2
+secondary: program fails some decoy tests,minus9_no_basin,B held out,0.969,0.960,0.977,595,ST2
+secondary: program fails some decoy tests,minus9_no_basin,B in training,0.963,0.956,0.969,840,ST2
+secondary: program fails some decoy tests,minus9_no_basin,shuffled (all neighbours),0.185,0.172,0.198,869,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,all neighbours,0.963,0.955,0.969,869,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,"near, cosine below 0.6",0.955,0.945,0.963,713,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,"near, cosine 0.6 to 0.7",0.939,0.913,0.960,163,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,"near, cosine 0.7 to 0.8",0.816,0.700,0.920,24,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,"near, cosine 0.8 or more",0.567,0.327,0.793,10,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,random problems,0.996,0.994,0.998,768,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,B held out,0.974,0.965,0.982,595,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,B in training,0.967,0.961,0.973,840,ST2
+secondary: program fails some decoy tests,minus10_no_verifier,shuffled (all neighbours),0.176,0.163,0.188,869,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,all neighbours,0.961,0.953,0.968,869,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,"near, cosine below 0.6",0.952,0.942,0.961,713,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,"near, cosine 0.6 to 0.7",0.934,0.907,0.959,163,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,"near, cosine 0.7 to 0.8",0.798,0.674,0.924,24,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,"near, cosine 0.8 or more",0.508,0.260,0.767,10,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,random problems,0.996,0.993,0.998,768,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,B held out,0.973,0.964,0.982,595,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,B in training,0.965,0.958,0.972,840,ST2
+secondary: program fails some decoy tests,minus11_uncertified_pool,shuffled (all neighbours),0.181,0.168,0.193,869,ST2
+secondary: program fails some decoy tests,minus_variants,all neighbours,0.961,0.953,0.968,869,ST2
+secondary: program fails some decoy tests,minus_variants,"near, cosine below 0.6",0.951,0.941,0.960,713,ST2
+secondary: program fails some decoy tests,minus_variants,"near, cosine 0.6 to 0.7",0.931,0.903,0.957,163,ST2
+secondary: program fails some decoy tests,minus_variants,"near, cosine 0.7 to 0.8",0.780,0.667,0.889,24,ST2
+secondary: program fails some decoy tests,minus_variants,"near, cosine 0.8 or more",0.575,0.360,0.793,10,ST2
+secondary: program fails some decoy tests,minus_variants,random problems,0.995,0.992,0.997,768,ST2
+secondary: program fails some decoy tests,minus_variants,B held out,0.975,0.965,0.983,595,ST2
+secondary: program fails some decoy tests,minus_variants,B in training,0.965,0.958,0.972,840,ST2
+secondary: program fails some decoy tests,minus_variants,shuffled (all neighbours),0.181,0.169,0.193,869,ST2
+secondary: program fails some decoy tests,clip_like,all neighbours,0.953,0.945,0.961,869,no
+secondary: program fails some decoy tests,clip_like,"near, cosine below 0.6",0.942,0.932,0.952,713,no
+secondary: program fails some decoy tests,clip_like,"near, cosine 0.6 to 0.7",0.938,0.915,0.957,163,no
+secondary: program fails some decoy tests,clip_like,"near, cosine 0.7 to 0.8",0.801,0.699,0.897,24,no
+secondary: program fails some decoy tests,clip_like,"near, cosine 0.8 or more",0.497,0.273,0.730,10,no
+secondary: program fails some decoy tests,clip_like,random problems,0.994,0.990,0.997,768,no
+secondary: program fails some decoy tests,clip_like,B held out,0.969,0.960,0.978,595,no
+secondary: program fails some decoy tests,clip_like,B in training,0.958,0.951,0.965,840,no
+secondary: program fails some decoy tests,clip_like,shuffled (all neighbours),0.178,0.166,0.190,869,no
+secondary: program fails some decoy tests,clm_like,all neighbours,0.948,0.940,0.955,869,no
+secondary: program fails some decoy tests,clm_like,"near, cosine below 0.6",0.932,0.921,0.941,713,no
+secondary: program fails some decoy tests,clm_like,"near, cosine 0.6 to 0.7",0.915,0.884,0.942,163,no
+secondary: program fails some decoy tests,clm_like,"near, cosine 0.7 to 0.8",0.749,0.643,0.850,24,no
+secondary: program fails some decoy tests,clm_like,"near, cosine 0.8 or more",0.535,0.330,0.727,10,no
+secondary: program fails some decoy tests,clm_like,random problems,0.993,0.988,0.996,768,no
+secondary: program fails some decoy tests,clm_like,B held out,0.965,0.956,0.974,595,no
+secondary: program fails some decoy tests,clm_like,B in training,0.952,0.944,0.959,840,no
+secondary: program fails some decoy tests,clm_like,shuffled (all neighbours),0.181,0.168,0.194,869,no
+secondary: program fails some decoy tests,ebt_like,all neighbours,0.913,0.904,0.923,869,no
+secondary: program fails some decoy tests,ebt_like,"near, cosine below 0.6",0.886,0.874,0.897,713,no
+secondary: program fails some decoy tests,ebt_like,"near, cosine 0.6 to 0.7",0.798,0.758,0.836,163,no
+secondary: program fails some decoy tests,ebt_like,"near, cosine 0.7 to 0.8",0.601,0.480,0.727,24,no
+secondary: program fails some decoy tests,ebt_like,"near, cosine 0.8 or more",0.547,0.313,0.767,10,no
+secondary: program fails some decoy tests,ebt_like,random problems,0.988,0.984,0.992,768,no
+secondary: program fails some decoy tests,ebt_like,B held out,0.932,0.919,0.945,595,no
+secondary: program fails some decoy tests,ebt_like,B in training,0.919,0.910,0.928,840,no
+secondary: program fails some decoy tests,ebt_like,shuffled (all neighbours),0.185,0.172,0.199,869,no
+secondary: program fails some decoy tests,jepa_like,all neighbours,0.923,0.914,0.933,869,no
+secondary: program fails some decoy tests,jepa_like,"near, cosine below 0.6",0.900,0.887,0.913,713,no
+secondary: program fails some decoy tests,jepa_like,"near, cosine 0.6 to 0.7",0.867,0.827,0.904,163,no
+secondary: program fails some decoy tests,jepa_like,"near, cosine 0.7 to 0.8",0.728,0.592,0.852,24,no
+secondary: program fails some decoy tests,jepa_like,"near, cosine 0.8 or more",0.630,0.413,0.840,10,no
+secondary: program fails some decoy tests,jepa_like,random problems,0.977,0.970,0.984,768,no
+secondary: program fails some decoy tests,jepa_like,B held out,0.946,0.933,0.958,595,no
+secondary: program fails some decoy tests,jepa_like,B in training,0.925,0.914,0.935,840,no
+secondary: program fails some decoy tests,jepa_like,shuffled (all neighbours),0.199,0.186,0.211,869,no
+secondary: program fails some decoy tests,program_only,all neighbours,0.500,0.500,0.500,869,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,"near, cosine below 0.6",0.500,0.500,0.500,713,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,"near, cosine 0.6 to 0.7",0.500,0.500,0.500,163,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,"near, cosine 0.7 to 0.8",0.500,0.500,0.500,24,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,"near, cosine 0.8 or more",0.500,0.500,0.500,10,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,random problems,0.500,0.500,0.500,768,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,B held out,0.500,0.500,0.500,595,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,B in training,0.500,0.500,0.500,840,chance line (0.5 by construction)
+secondary: program fails some decoy tests,program_only,shuffled (all neighbours),0.500,0.500,0.500,869,chance line (0.5 by construction)
+secondary: program fails some decoy tests,ref_frozen,all neighbours,0.949,0.941,0.958,869,no
+secondary: program fails some decoy tests,ref_frozen,"near, cosine below 0.6",0.935,0.922,0.946,713,yes (a/b)
+secondary: program fails some decoy tests,ref_frozen,"near, cosine 0.6 to 0.7",0.908,0.868,0.940,163,yes (a/b)
+secondary: program fails some decoy tests,ref_frozen,"near, cosine 0.7 to 0.8",0.774,0.636,0.892,24,yes (a/b)
+secondary: program fails some decoy tests,ref_frozen,"near, cosine 0.8 or more",0.700,0.400,1.000,10,no
+secondary: program fails some decoy tests,ref_frozen,random problems,0.988,0.982,0.993,768,yes (a/b)
+secondary: program fails some decoy tests,ref_frozen,B held out,0.961,0.947,0.973,595,no
+secondary: program fails some decoy tests,ref_frozen,B in training,0.952,0.942,0.960,840,no
+secondary: program fails some decoy tests,ref_frozen,shuffled (all neighbours),0.199,0.182,0.216,869,no
+secondary: program fails some decoy tests,ref_ar_cond,all neighbours,0.995,0.992,0.998,869,no
+secondary: program fails some decoy tests,ref_ar_cond,"near, cosine below 0.6",0.999,0.997,1.000,713,yes (a/b)
+secondary: program fails some decoy tests,ref_ar_cond,"near, cosine 0.6 to 0.7",0.996,0.990,1.000,163,yes (a/b)
+secondary: program fails some decoy tests,ref_ar_cond,"near, cosine 0.7 to 0.8",0.975,0.933,1.000,24,yes (a/b)
+secondary: program fails some decoy tests,ref_ar_cond,"near, cosine 0.8 or more",0.620,0.340,0.880,10,no
+secondary: program fails some decoy tests,ref_ar_cond,random problems,1.000,0.999,1.000,768,yes (a/b)
+secondary: program fails some decoy tests,ref_ar_cond,B held out,0.993,0.987,0.998,595,no
+secondary: program fails some decoy tests,ref_ar_cond,B in training,0.999,0.997,1.000,840,no
+secondary: program fails some decoy tests,ref_ar_llr,all neighbours,0.995,0.991,0.998,869,no
+secondary: program fails some decoy tests,ref_ar_llr,"near, cosine below 0.6",0.999,0.997,1.000,713,no
+secondary: program fails some decoy tests,ref_ar_llr,"near, cosine 0.6 to 0.7",0.996,0.990,1.000,163,no
+secondary: program fails some decoy tests,ref_ar_llr,"near, cosine 0.7 to 0.8",0.975,0.942,1.000,24,no
+secondary: program fails some decoy tests,ref_ar_llr,"near, cosine 0.8 or more",0.620,0.360,0.900,10,no
+secondary: program fails some decoy tests,ref_ar_llr,random problems,1.000,0.999,1.000,768,no
+secondary: program fails some decoy tests,ref_ar_llr,B held out,0.993,0.987,0.998,595,no
+secondary: program fails some decoy tests,ref_ar_llr,B in training,0.999,0.997,1.000,840,no
+secondary: program fails some decoy tests,ref_ar_pertoken,all neighbours,0.995,0.991,0.998,869,no
+secondary: program fails some decoy tests,ref_ar_pertoken,"near, cosine below 0.6",0.999,0.997,1.000,713,no
+secondary: program fails some decoy tests,ref_ar_pertoken,"near, cosine 0.6 to 0.7",0.996,0.991,1.000,163,no
+secondary: program fails some decoy tests,ref_ar_pertoken,"near, cosine 0.7 to 0.8",0.975,0.933,1.000,24,no
+secondary: program fails some decoy tests,ref_ar_pertoken,"near, cosine 0.8 or more",0.620,0.360,0.880,10,no
+secondary: program fails some decoy tests,ref_ar_pertoken,random problems,1.000,0.999,1.000,768,no
+secondary: program fails some decoy tests,ref_ar_pertoken,B held out,0.993,0.987,0.998,595,no
+secondary: program fails some decoy tests,ref_ar_pertoken,B in training,0.999,0.997,1.000,840,no

@@ -1,0 +1,81 @@
+{
+  "qwen_busy_seconds": "25430.8",
+  "qwen_cost_per_sample": "0.5528434782608695652173913043",
+  "decoder_log_cost_unrounded": "0.004365217391304347826086956522",
+  "decoder_cost_adopted": "0.00437",
+  "decoder_cost_per_hit": 0.8108326554065929,
+  "qwen_cost_per_hit": 7.181261304764954,
+  "matched_per_hit_ratio": 8.856650329609508,
+  "table_qwen_cost_per_hit": 15.179546140651802,
+  "table_qwen_per_hit_ratio": 18.72093586689599,
+  "curves": [
+    {
+      "arm": "qwen",
+      "k": 1,
+      "gpu_seconds": "0.5528434782608695652173913043",
+      "pass_population": 0.07698417517463729
+    },
+    {
+      "arm": "qwen",
+      "k": 4,
+      "gpu_seconds": "2.211373913043478260869565217",
+      "pass_population": 0.1526718021596385
+    },
+    {
+      "arm": "qwen",
+      "k": 16,
+      "gpu_seconds": "8.845495652173913043478260869",
+      "pass_population": 0.2249435881845579
+    },
+    {
+      "arm": "qwen",
+      "k": 100,
+      "gpu_seconds": "55.28434782608695652173913043",
+      "pass_population": 0.3142611499193982
+    },
+    {
+      "arm": "decoder",
+      "k": 1,
+      "gpu_seconds": "0.00437",
+      "pass_population": 0.005389521463967998
+    },
+    {
+      "arm": "decoder",
+      "k": 4,
+      "gpu_seconds": "0.01748",
+      "pass_population": 0.01149742955204223
+    },
+    {
+      "arm": "decoder",
+      "k": 16,
+      "gpu_seconds": "0.06992",
+      "pass_population": 0.021929194252505675
+    },
+    {
+      "arm": "decoder",
+      "k": 100,
+      "gpu_seconds": "0.43700",
+      "pass_population": 0.04090782084496586
+    },
+    {
+      "arm": "decoder",
+      "k": 1000,
+      "gpu_seconds": "4.37000",
+      "pass_population": 0.06615618842915996
+    }
+  ],
+  "coverage_ratio_q4_d1000": 2.3077478582841793,
+  "matched_vs_table_pass1_abs_difference": 0.0013339333691563676,
+  "matched_vs_table_pass16_abs_difference": 0.0211606568449961,
+  "matched_sample_cost_ratio": 126.5088050940205,
+  "table_sample_cost_ratio": 272.04424308674874,
+  "weighting_ratios": {
+    "decoder_pass100_equal_over_population": 2.0611483260393797,
+    "qwen_pass1_equal_over_population": 2.0103157518921764
+  },
+  "reruns": {
+    "fig9_exact_json_equal": true,
+    "llm_exact_json_equal": true,
+    "frontier_committed_arms_exact_json_equal": true
+  }
+}

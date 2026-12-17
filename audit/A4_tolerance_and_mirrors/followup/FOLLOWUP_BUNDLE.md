@@ -1,0 +1,77 @@
+# Files added to the bundle for the follow-up of audit A4 (version 2)
+
+Version 2 of the bundle is version 1 (`BUNDLE_MANIFEST.md`, `MANIFEST_ALPS_PARTS.md`) plus the files below, with `HASHES.txt` and `HASHES_SCRIPTS.txt` made again at the follow-up tag. The four inherited files were fetched from ALPS (gate 1 tests, gate 3 parents) or copied from the A1 workspaces (adjudication pairs, leg 0 controls); each has the sha256 recorded in the repository (`lock/LOCK_SHA256.txt` lines 14 and 15, `audit/A1/stage3/SHA256.txt`, `audit/A1/followup/leg0_detail/SHA256.txt`), checked on arrival. The gate 23 logs are in the repository folder `results/gate23/` on the author's machine but excluded from git by `*.log` in `.gitignore`; the file times are those of that folder (the runs were made on the Mac). The seed-sensitivity work and the parse diagnosis are the authors' scratch runs of 29 November 2026, shipped as they were.
+
+| Path in the bundle | Size in bytes |
+|---|---|
+| `inherited/audit_A1/followup/leg0_controls.csv` | 1010 |
+| `inherited/audit_A1/stage3/adjudication_pairs.jsonl` | 53446516 |
+| `inherited/gate1/final/problems_gate1_all.jsonl` | 381977653 |
+| `inherited/gate3/out/parents.jsonl` | 25181006 |
+| `jobs/sacct_A4_followup.csv` | 246 |
+| `p5/gate23_file_times.txt` | 4839 |
+| `p5/gate23_logs/cal_claude-fable-5-2_high.log` | 760 |
+| `p5/gate23_logs/cal_claude-fable-5-2_low.log` | 759 |
+| `p5/gate23_logs/cal_claude-opus-5-5_high.log` | 759 |
+| `p5/gate23_logs/cal_claude-opus-5-5_low.log` | 758 |
+| `p5/gate23_logs/full_claude-fable-5-2_high.log` | 1641 |
+| `p5/gate23_logs/full_claude-fable-5-2_low.log` | 12794 |
+| `p5/gate23_logs/full_claude-opus-5-5_high.log` | 1640 |
+| `p5/gate23_logs/full_claude-opus-5-5_low.log` | 19939 |
+| `p5/gate23_logs/full_claude-sonnet-5-5_high.log` | 1534 |
+| `p5/gate23_logs/full_claude-sonnet-5-5_low.log` | 11061 |
+| `p5/seed_sensitivity_work/done_1` | 0 |
+| `p5/seed_sensitivity_work/done_2` | 0 |
+| `p5/seed_sensitivity_work/done_3` | 0 |
+| `p5/seed_sensitivity_work/done_4` | 0 |
+| `p5/seed_sensitivity_work/done_5` | 0 |
+| `p5/seed_sensitivity_work/o21_1/gate21_curves.csv` | 4126 |
+| `p5/seed_sensitivity_work/o21_1/gate21_summary.json` | 7088 |
+| `p5/seed_sensitivity_work/o21_1/gate21_tables.md` | 22281 |
+| `p5/seed_sensitivity_work/o21_2/gate21_curves.csv` | 4126 |
+| `p5/seed_sensitivity_work/o21_2/gate21_summary.json` | 7088 |
+| `p5/seed_sensitivity_work/o21_2/gate21_tables.md` | 22281 |
+| `p5/seed_sensitivity_work/o21_3/gate21_curves.csv` | 4126 |
+| `p5/seed_sensitivity_work/o21_3/gate21_summary.json` | 7088 |
+| `p5/seed_sensitivity_work/o21_3/gate21_tables.md` | 22281 |
+| `p5/seed_sensitivity_work/o21_4/gate21_curves.csv` | 4126 |
+| `p5/seed_sensitivity_work/o21_4/gate21_summary.json` | 7088 |
+| `p5/seed_sensitivity_work/o21_4/gate21_tables.md` | 22281 |
+| `p5/seed_sensitivity_work/o21_5/gate21_curves.csv` | 4126 |
+| `p5/seed_sensitivity_work/o21_5/gate21_summary.json` | 7088 |
+| `p5/seed_sensitivity_work/o21_5/gate21_tables.md` | 22281 |
+| `p5/seed_sensitivity_work/o22_1/gate22_summary.json` | 3096 |
+| `p5/seed_sensitivity_work/o22_1/gate22_tables.md` | 3655 |
+| `p5/seed_sensitivity_work/o22_2/gate22_summary.json` | 3096 |
+| `p5/seed_sensitivity_work/o22_2/gate22_tables.md` | 3654 |
+| `p5/seed_sensitivity_work/o22_3/gate22_summary.json` | 3096 |
+| `p5/seed_sensitivity_work/o22_3/gate22_tables.md` | 3655 |
+| `p5/seed_sensitivity_work/o22_4/gate22_summary.json` | 3096 |
+| `p5/seed_sensitivity_work/o22_4/gate22_tables.md` | 3655 |
+| `p5/seed_sensitivity_work/o22_5/gate22_summary.json` | 3096 |
+| `p5/seed_sensitivity_work/o22_5/gate22_tables.md` | 3654 |
+| `p5/seed_sensitivity_work/s1/scripts/gate21/gate21_analyse.py` | 8866 |
+| `p5/seed_sensitivity_work/s1/scripts/gate21/p5_common.py` | 4055 |
+| `p5/seed_sensitivity_work/s1/scripts/gate22/gate22_analyse.py` | 6838 |
+| `p5/seed_sensitivity_work/s2/scripts/gate21/gate21_analyse.py` | 8866 |
+| `p5/seed_sensitivity_work/s2/scripts/gate21/p5_common.py` | 4055 |
+| `p5/seed_sensitivity_work/s2/scripts/gate22/gate22_analyse.py` | 6838 |
+| `p5/seed_sensitivity_work/s3/scripts/gate21/gate21_analyse.py` | 8866 |
+| `p5/seed_sensitivity_work/s3/scripts/gate21/p5_common.py` | 4055 |
+| `p5/seed_sensitivity_work/s3/scripts/gate22/gate22_analyse.py` | 6838 |
+| `p5/seed_sensitivity_work/s4/scripts/gate21/gate21_analyse.py` | 8866 |
+| `p5/seed_sensitivity_work/s4/scripts/gate21/p5_common.py` | 4055 |
+| `p5/seed_sensitivity_work/s4/scripts/gate22/gate22_analyse.py` | 6838 |
+| `p5/seed_sensitivity_work/s5/scripts/gate21/gate21_analyse.py` | 8866 |
+| `p5/seed_sensitivity_work/s5/scripts/gate21/p5_common.py` | 4055 |
+| `p5/seed_sensitivity_work/s5/scripts/gate22/gate22_analyse.py` | 6838 |
+| `p6/parse_diagnosis/README.txt` | 163 |
+| `p6/parse_diagnosis/codetlm_a4_parse36_4066810.log` | 150 |
+| `p6/parse_diagnosis/codetlm_a4_parsedup_4066809.log` | 163 |
+| `p6/parse_diagnosis/codetlm_g26_parse312_4066815.log` | 71 |
+| `p6/parse_diagnosis/container_check_py3.12.16.py` | 616 |
+| `p6/parse_diagnosis/gate26_parse.py` | 1043 |
+| `p6/parse_diagnosis/parse312.sbatch` | 556 |
+| `p6/parse_diagnosis/parse_dup.py` | 1219 |
+| `p6/parse_diagnosis/parse_dup.sbatch` | 387 |
+| `p6/parse_diagnosis/parse_dup36.sbatch` | 339 |

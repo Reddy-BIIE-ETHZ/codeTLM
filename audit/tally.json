@@ -1,0 +1,15 @@
+{
+ "rows_by_audit": [
+  "| `audit/A1_binding_table/` | `audit-A1-closed` | 2276 / 31 / 6 / 64 | 2465 / 37 / 1012 / 25 |",
+  "| `audit/A2_retrieval_and_ablations/` | `audit-A2-closed` | 3557 / 81 / 36 / 374 | 2398 / 123 / 16 / 132 |",
+  "| `audit/A3_scaling_and_screening/` | `audit-A3-closed` | 1250 / 45 / 7 / 21 | 747 / 43 / 0 / 5 |",
+  "| `audit/A4_tolerance_and_mirrors/` | `audit-A4-closed`, `audit-A4-followup2-closed` | 576 / 34 / 4 / 14 | 903 / 18 / 0 / 10 |",
+  "| `audit/A5_decoder_and_manuscript_pack/` | `audit-A5-closed`, `audit-A5-followup1-closed` | 32 / 11 / 0 / 1 | 24 / 4 / 3 / 0 |"
+ ],
+ "total": {
+  "PASS": 14228,
+  "PARTIAL": 427,
+  "FAIL": 1084,
+  "NOT AVAILABLE": 646
+ }
+}

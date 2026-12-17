@@ -1,0 +1,6 @@
+step,line1,line2,line3,source
+problems,"11,065 problems","7,510 certified","1,861 held out","audit A1: results/gate1, split v2 (SA-1, SA-10)"
+proposals,"1,239,280 programs","7 lineages","16 draws","audit A1 SA-3: tables/programs.csv.gz"
+tests,"4 outcomes per test","pass, wrong answer,","runtime error, timeout","audit A1: gate 2 verdicts"
+scan,"30,294 parents","4,969,097 positions","78,184,337 alternatives","audit A1 SA-5, SA-6: gate 3 and gate 4b"
+library,"12,923,568 variants","4 arms","2 to 24 edits","audit A1 SA-7: gate 5 cells"

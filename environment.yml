@@ -1,0 +1,19 @@
+# Reproducible environment for the codetlm package and the figure scripts.
+# Versions are lower bounds. The exact versions of the research runs (a CSCS Alps GH200 container) are not recorded in this repository.
+name: codetlm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - pandas
+  - pyarrow
+  - matplotlib
+  - pip:
+      - torch>=2.3
+      - transformers>=4.45
+      - safetensors>=0.4
+      - huggingface_hub>=0.24
+      - tokenizers>=0.19,<1.0      # tokenizers 1.0 reworked the Python API (no Tokenizer.encode/decode); the package needs the 0.x API
+      - datasets>=2.20

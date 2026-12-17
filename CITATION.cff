@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use codeTLM, please cite the following."
+title: "Training Thermodynamic Language Models for Code by Semantic Mutational Learning"
+authors:
+  - family-names: Reddy
+    given-names: Sai T.
+    affiliation: "Department of Biosystems Science and Engineering, ETH Zurich, Basel, Switzerland; Botnar Institute of Immune Engineering (BIIE), Basel, Switzerland"
+    email: sai.reddy@ethz.ch
+  - family-names: Stamkopoulos
+    given-names: Evangelos
+    affiliation: "ETH Zurich; Botnar Institute of Immune Engineering (BIIE)"
+  - family-names: Schifferli
+    given-names: "Th\u00e9o"
+    affiliation: "ETH Zurich; Botnar Institute of Immune Engineering (BIIE)"
+  - family-names: Bikias
+    given-names: Thomas
+    affiliation: "ETH Zurich; Botnar Institute of Immune Engineering (BIIE)"
+repository-code: "https://github.com/Reddy-BIIE-ETHZ/codeTLM"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-17"
+preferred-citation:
+  type: article
+  title: "Training Thermodynamic Language Models for Code by Semantic Mutational Learning"
+  authors:
+    - family-names: Reddy
+      given-names: Sai T.
+    - family-names: Stamkopoulos
+      given-names: Evangelos
+    - family-names: Schifferli
+      given-names: "Th\u00e9o"
+    - family-names: Bikias
+      given-names: Thomas
+  year: 2026
+references:
+  - type: article
+    title: "Boltzmann Is All You Need"
+    authors:
+      - family-names: Reddy
+        given-names: Sai T.
+    year: 2026
+    journal: "arXiv"
+    notes: "arXiv:2612.22072"
+    url: "https://arxiv.org/abs/2612.22072"

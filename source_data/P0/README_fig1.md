@@ -1,0 +1,3 @@
+# Source data of Figure 1 (2 December 2026, redesign)
+
+Figure 1 is a set of four schematics and has no data panel: a (the 1-body LLM) and b (the 2-body codeTLM) are drawn by `figures/P0/fig1ab.py`; c (library, repertoire, DMS and combinatorial schematic) and d (the verifier and the binding table, which draws on `source_data/P1/fig2b_table_sample.csv`) are the former panels a and b of Figure 2 (`figures/P1/fig2a.py`, `fig2b.py` with the panel letter set by the environment variable PANEL_LETTER). The compute footprint is Figure 2e (`source_data/P1/fig2e_compute.csv`). Figure 1 is assembled by `figures/assemble_swap.py fig1`.

@@ -1,0 +1,53 @@
+# Closure notes, audit A3 (package P4, scaling)
+
+The auditor's files are `report.md` and `verdicts.csv` in this folder, unchanged (sha256 in `AUDITOR_FILES_SHA256.txt`). The audit ran on the frozen commit `b0346a50f0f4ee2343e22c1ce31b4810874b319c` (tag `audit-A3-frozen`) and returned on 28 November 2026: 1,250 PASS, 45 PARTIAL, 7 FAIL, 21 NOT AVAILABLE over 1,323 rows (33 requested items: 22 PASS, 8 PARTIAL, 2 FAIL, 1 NOT AVAILABLE). All custody comparisons passed. Every table reproduces: the rungs, cells and clonotypes (independent code written before reading ours), the 198 runs, the endpoint against the arm of gate 13 (difference 0), level 3 with its intervals, the regression, the three forms (all pairwise intervals contain zero, also with the bounds relaxed), the encoder tables, the token sums, the cost model. The committed regenerations match byte for byte.
+
+## Triage (expert's decisions of 28 November 2026: apply all text corrections; scoped follow-up audit)
+
+| Finding | Kind | Action |
+|---|---|---|
+| gate 15: the 1,000-rung cluster is 249 problems, not 255 (255 is the count before the withheld programs; 291 in the full split) | FAIL, wrong count in a sentence | Corrected in `gate15_report.md` |
+| gate 15: median 14 and 2,743 with at least 16 are the counts before withholding; eligible 13 and 2,529 | PARTIAL, population unstated | Both populations stated |
+| gate 18: 13.6% to 47.7% of "the 112 programs" divide by the programs available (about 101); of 112 it is 12.2% to 42.9% | FAIL, wrong denominator named | Corrected |
+| gate 18: replacing V with the clonotype count "leaves the coefficients unchanged to four decimals" | FAIL, too strong | Replaced by the coefficients (up to 0.0006 apart) and the unchanged error 0.0048 |
+| gate 18, molecular: reading the sequences "a few seconds in total" | FAIL | Replaced by 93 s and 2,126 s on one GPU |
+| gate 18: seconds per 0.01 (22 and 425,000) used rounded gains; unrounded 21 and 431,000; 1.5B total 14.9 not 15.0; heads 0.76 to 1.07 s are means of three seeds | PARTIAL | Corrected |
+| gate 18: interval of V with effective clusters printed 0.0000 to 0.0017 | PARTIAL, display | 0.00003 to 0.0017 |
+| gate 16: 198 runs have 396 files; 0.791 against 0.792; gap closes to -0.0045, not zero; "every cell and the intervals" holds for level 3 only | PARTIAL | Corrected |
+| gate 16: level 3 averages 1,135 problems (15 with no matched group); far 720 and near 415; strata 418 and 52 | PARTIAL, denominator undisclosed | Stated in the assumptions |
+| gate 16/17/18: bootstrap seed, 1,000 and 200 resamples, bounds of the forms, forms fitted to cell means over seeds | PARTIAL, choices undisclosed | Stated in the assumptions of the gate 16 report (the sensitivity of the forms to scoring each seed separately is reported with its numbers) |
+| gate 17: "the same at every size" and "shifted copies" are stronger than a failure to detect an interaction; the 1.5B does not rise from 4,000 to 5,808; all-programs endpoint differs by 0.0022 for the 32B | PARTIAL | Wording weakened, contrasts and the paired intervals given |
+| Package: the red paragraph keeps 5,878 and equal diagonals; retrieval at ranks 1 and 10 and S5 not run; 787,136 programs extracted, not 1,239,280; forecasts more than a factor two off (cheap side); 1,000 against 200 resamples | FAIL and PARTIAL, approved text kept | Added to the corrections section of `P4_PACKAGE.md` (the approved text is unchanged) |
+| `FIGURE_PLAN.md` said no P4 gate had started | Stale status | Updated |
+| 21 NOT AVAILABLE rows: no git history, no frozen-commit script hashes (and one inherited all-program clonotype count whose failing-program code is not in the bundle, settled in A1) | Bundle gap | Scoped follow-up audit with a verifiable git bundle and the script hashes at the frozen commit |
+
+Standing rule added for every later audit: the bundle carries a `git bundle` of the history up to the frozen commit (verifiable with `git bundle verify`) and a file with the sha256 of every script at the frozen commit, so that the order of events and the identity of the scripts can be checked.
+
+Unfavourable results: the auditor found each stated in the same words as the favourable ones (small matched-volume effect, no gain from the number of programs at high rungs, the dip of the specification test at 251 problems, forms not separated, the effective number of clusters not better than the number of problems, the 32B below the 7B). The auditor's remarks on statistical choices (seed-by-seed scoring of the forms, bounds) are answered by the disclosures above.
+
+## Other changes since the frozen commit that are not corrections (listed so that the follow-up audit does not read them as undocumented)
+
+Between `audit-A3-frozen` (`b0346a50`) and the follow-up tag the repository also gained work that does not touch P4's scripts or results: the drafts and locks of panels a to d of Figure 2 of P1 (`figures/P1/`, `source_data/P1/`, `docs/packages/P1_binding_table/figure_design.md`), the gate 4b addendum that splits the scan alternatives into binder, partial binder and non-binder (`scripts/gate4/dms_alt_split.py` and `.sbatch`, `results/gate4b/alt_split.json`), and two rows of `ledger/spend_ledger.csv` (the A3 bundle build and the addendum, 0.01 GPU-hours). The scripts of gates 15 to 18 and every file under `results/gate15` to `results/gate18` are unchanged (`git diff --stat audit-A3-frozen <follow-up tag> -- scripts/gate15 scripts/gate16 scripts/gate17 scripts/gate18 results/gate15 results/gate16 results/gate17 results/gate18` is empty).
+
+## Edits of the approved package text between the approval and the frozen commit (for item F-1 of the follow-up)
+
+Three edits to `P4_PACKAGE.md` after the approval commit (`8c7d162`, 12:31): the approval paragraph was updated in the gate 15 commit (`6db2449`, 12:37, before job 4059451 started at 12:39) to record that decision 2 was confirmed and that gates 15 and 16 were authorised; a status line (gate 17 reported, gate 18 started on the expert's word) was appended in the gate 18 commit (`fe00747`); the corrections section was appended in `6433a7e`. No decision, rung, axis, metric, ceiling or panel of the approved text was changed. The approval of the expert itself exists in the conversation and not in the repository, which the follow-up records as the limit of what the history can authenticate.
+
+## Follow-up audit of A3 (28 November 2026): findings and decisions
+
+Auditor's files: `followup/verdicts_followup.csv`, `followup/report_followup.md`, with `followup/AUDITOR_FILES_SHA256.txt` (saved unchanged, hashes match the files as received). The audit ran on tag `audit-A3-followup-frozen` (`108ae8a`) with bundle version 2. Re-graded rows of the first audit: 73 (41 PASS, 28 PARTIAL, 4 NOT AVAILABLE, 0 FAIL). New items F-1 to F-5: 2 PASS (F-4, F-5), 3 PARTIAL (F-1, F-2, F-3). All 795 rows: 747 PASS, 43 PARTIAL, 0 FAIL, 5 NOT AVAILABLE. All 544 listed bundle payloads match their recorded hashes, the identity of the gate 15 to 18 scripts is exact, the git history supports the order approval, cells, gates 15 to 18, and the corrected sentences reproduce. The independent curve errors reproduce and every paired interval contains zero under both tested bound regimes. The original auditor files are unchanged.
+
+| Finding | Decision | Correction |
+|---|---|---|
+| Whole-second rounding: 67.3 / 3.14 = 21.41 s per 0.01 of level 3 against "about 21" differs by 1.96%, above the 1% tolerance (431,000 against 431,192 passes at 0.04%) | Correct | `gate18_report.md`: "about 21.4 seconds (67.3 / 3.14 = 21.41)" |
+| Gate 17 encoder paragraph: "differ by at most 0.004" sits beside the paired contrast 0.0046 | Correct | `gate17_report.md`: the rounded gains differ by 0.004, the unrounded by 0.0046 |
+| Job accounting has times of day without date or time zone; read as UTC the last gate 17 end would fall after the gate 18 commit (F-1, P4-SA-23, P4-CL-1, P4-CL-2, P4-CL-5 rows on gates 15 and 18) | Resolved by measurement | The accounting clock is the cluster's local clock, CET (UTC+01:00). Measured on 29 November 2026 on the Clariden login node (`date` prints CET, `TZ=Europe/Zurich date +%z` gives +0100) with dated `sacct` output: gate 16 job 4059451 ran 12:39 to 12:54, the last gate 17 task (4059605_7) ended 13:36:26, the gate 17 report was committed at 13:40:55 and gate 18 at 13:50:07, all +01:00. Recorded in `P4_PACKAGE.md` |
+| F-2: `gate16_scaling.py` was added (`3ca003c`, 12:38:58) after the commit of the cells (`6db2449`, 12:37:22), 8 seconds before the first head started; never changed afterwards | Disclosed, not a defect | Recorded in `P4_PACKAGE.md`. The cells file and the gate 15 source never change; the script that trains the heads was written after the cells were fixed and before any head was trained, which is the order the pretraining commitment requires |
+| 24 empty `Icon` files in the follow-up bundle (and 109 in the export) are absent from the hash list (X-2, CC-BUNDLE-FILESET, CC-UNLISTED-FILES, CH-EXPORTED-TREE-IDENTITY) | Environment artefact, no digest mismatch | The name and the zero size are those of macOS custom folder-icon files, which appear in these folders on the author's Mac; their origin is not established from the audit inputs. No tracked file differs; `Icon` is ignored in `.gitignore` and none is tracked. For later bundles the assemble script excludes them |
+| Literal sentences of the approved plan that the corrections addendum corrects (5,878 against 5,808 antigens, equal diagonals, unqualified bootstrap over problems, retrieval at ranks 1 and 10, S5, extraction of 1,239,280 programs, fits in gate 18, forecasts within a factor of two) | Accepted by design | The approved text is not rewritten (rule of the packages); each is corrected or disclosed in the addendum of `P4_PACKAGE.md`, and the auditor records that the addenda are accurate. The planned retrieval diagnostic and the figure panels remain not performed |
+| Private expert approvals and absence of unrecorded executions cannot be authenticated by the history (P4-CL-5 L068, L107, L118 rows) | Accepted limit | As in A2 |
+| Change-check rows on the follow-up prompt and two reports | Administrative | None |
+
+## Closure of A3
+
+All findings of the follow-up are corrected, resolved by measurement or recorded as limits; none changes a result. The expert approved the closure on 29 November 2026. The repository is tagged `audit-A3-closed` at the commit that carries these notes. The numbers of P4 are audited under the limits recorded above (no head retrained in the audit, private approvals and unrecorded executions not authenticated, the planned retrieval diagnostic and the figure panels not performed).

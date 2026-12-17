@@ -1,0 +1,121 @@
+{
+ "lock_id": "lock-v1",
+ "locked_on": "2026-11-28T11:21:28Z",
+ "approved_by": "expert, 28 November 2026 ('Lock G14')",
+ "encoder": {
+  "model": "Qwen/Qwen2.5-Coder-7B",
+  "precision": "bf16",
+  "frozen": true,
+  "max_tokens": 1024,
+  "programs_encoded_alone": true,
+  "layer": 18,
+  "pooling": "mean over the tokens without the first token",
+  "standardisation": "per dimension, statistics of the training problems (statements) and of the training programs, stored as the buffers mu and sd inside each head file"
+ },
+ "heads": {
+  "architecture": "3584 to 768 to 512, GELU, dropout 0.1, one head for the problem and one for the program",
+  "parameters_each": 3147008,
+  "parameters_pair": 6294016,
+  "score": "cosine of the two normalised 512-vectors",
+  "loss": "symmetric InfoNCE with a set of up to 4 passing programs as the positives, up to 16 failing programs of the same problem and in-batch negatives, hidden-positive mask of gate 7 in both directions",
+  "batch": "128 problems from 128 different clusters",
+  "optimiser": "AdamW, learning rate 5e-4, weight decay 0.01, cosine schedule over 10 epochs with 5% warm-up",
+  "temperature": "learned, initial 0.07",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "primary_epoch": 3,
+  "optimiser_steps_at_primary_epoch": 129,
+  "sensitivity_epochs_never_used_to_choose": [
+   5,
+   10
+  ]
+ },
+ "selection": "layer 18, learning rate 5e-4, epoch 3 by the rule of gate 9b (P2_PACKAGE decisions 14 to 19); gate 9c with the corrected mask moved the nominal winner within a plateau and the expert kept the recipe (decision 21)",
+ "split": {
+  "file": "split_v2.json",
+  "sha256": "2f15ecc7409e39d2fbf80a0f0c5380fadaaefbe3eb5799ad0b9ada0c91acee96",
+  "held_out_problems": 1861,
+  "locked_tau": 0.7,
+  "word_3gram_jaccard_link": 0.3
+ },
+ "locked_checkpoints": {
+  "P3_full_model_for_downstream_use": {
+   "description": "arm full of gate 13b, epoch 3, seeds 0, 1, 2 (the full model of P3, decision 9)",
+   "files": {
+    "heads_full_s0_e3.pt": "e29cee7d91ccc4a8829a769b536e67b5b5e8975a9b5b27aad9cc6a77e1a8ab2a",
+    "heads_full_s1_e3.pt": "7c663fa7c2fccc04453c46bf2f3a441a3426c305dcbb37904745d864abb22b57",
+    "heads_full_s2_e3.pt": "bdf3f89720388fa3a9f9ecd9556e557e88552de068d4f197b024831bf7ea70b9"
+   },
+   "learned_temperature": [
+    0.06670700013637543,
+    0.06671204417943954,
+    0.06668750196695328
+   ]
+  },
+  "P2_retrieval_heads": {
+   "description": "heads of gate 10 at the primary epoch 3, seeds 0, 1, 2 (Figure 3)",
+   "files": {
+    "heads_seed0.pt": "3be0124bf02e6b7d687e2c12fa4fc988519ccc4bb5da9c22815fb9960fefe579",
+    "heads_seed1.pt": "424ac933dd36eaeb46fd49993620d37cdff3e32c49db84836ba847a0fc08e08c",
+    "heads_seed2.pt": "ddcec6dbbbfb4c18247d4dd282f8dd56dbf3b766f6e398167862b7dbf09bec46"
+   },
+   "learned_temperature": [
+    0.0667891651391983,
+    0.06681503355503082,
+    0.06677141040563583
+   ]
+  }
+ },
+ "thresholds_and_constants": {
+  "binder": "a program that passes every test of its problem; a non-binder fails at least one; the tests and time limits are those of the problem file of A1",
+  "clonotype": "token 3-gram Jaccard 0.80",
+  "leakage": "claims kept only where the fraction of held-out problems with a nearest training neighbour above the threshold is below 10%; independent encoder BAAI/bge-base-en-v1.5 (CLS, normalised, 512 tokens), thresholds reported from 0.85 to 0.95 with 0.90 and 0.92 as the stated ones",
+  "hidden_positive_mask": "the 2,089 ordered pairs of gate 7 (a program of one problem passes every test of another), applied in both directions",
+  "pools": {
+   "programs_of_other_problems": 512,
+   "repeats": 5,
+   "nearest_problems": 20,
+   "decoys_never_from_the_cluster_of_the_query_or_a_hidden_problem": true
+  },
+  "novelty_bins": {
+   "tlm_cosine": [
+    0.0,
+    0.5,
+    0.6,
+    0.65,
+    0.7
+   ],
+   "bge_cosine": [
+    0.0,
+    0.8,
+    0.86,
+    0.9,
+    1.01
+   ]
+  },
+  "level_3": "matched on writer and temperature, wrong-answer failures only",
+  "calls": {
+   "candidates": 8,
+   "draws_per_problem": 200
+  },
+  "level_4": "two statistics, as implemented and matched by token kind (nine classes of the replaced token), single-token and library variants",
+  "specification_test": {
+   "primary": "negatives that fail every test of B",
+   "strata_cosine_of_B_to_A": [
+    0.6,
+    0.7,
+    0.8
+   ],
+   "no_result_read_at_cosine_0.8_or_more": true
+  },
+  "intervals": "95%, bootstrap over problems, 1,000 resamples; seeds are separate points",
+  "rule_4": "rank within a problem; no absolute cosine threshold across problems"
+ },
+ "not_locked": [
+  "The protocol of the prospective scoring of problems posted after the lock (the source and the posting dates of the problems, the writers and the number of draws, the source of the tests, and the fixed background against which percentiles are reported): to be written and hashed by the expert before the first posted problem is scored",
+  "Which seed or the mean of the three seeds a downstream package (P4 to P7) uses: each package states it before it runs"
+ ]
+}

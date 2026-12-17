@@ -1,0 +1,24 @@
+panel,bar,gate13_arm,kind,value,ci_lo,ci_hi,seeds,bar_anchor
+a,frozen Qwen-7B,ref_frozen,frozen,0.5680,0.5550,0.5810,1,anchor 0.50
+a,full codeTLM,full,full,0.6530,0.6410,0.6660,3,anchor 0.50
+a,CLIP- like,clip_like,other,0.5500,0.5390,0.5610,3,anchor 0.50
+a,CLM- like,clm_like,other,0.5420,0.5310,0.5550,3,anchor 0.50
+a,JEPA- like,jepa_like,other,0.5310,0.5180,0.5430,3,anchor 0.50
+a,EBT- like,ebt_like,other,0.5140,0.5050,0.5230,3,anchor 0.50
+b,full codeTLM,full,full,0.6530,0.6410,0.6660,3,anchor 0.50
+b,no failing negatives,minus6_no_competitors,other,0.5740,0.5620,0.5860,3,anchor 0.50
+b,no verifier labels,minus10_no_verifier,other,0.5850,0.5740,0.5980,3,anchor 0.50
+b,no certified filter,minus11_uncertified_pool,other,0.6400,0.6270,0.6520,3,anchor 0.50
+b,no variant positives,minus_variants,other,0.6510,0.6380,0.6630,3,anchor 0.50
+c,full codeTLM,full,full,0.6530,0.6410,0.6660,3,anchor 0.50
+c,no basin,minus9_no_basin,other,0.6550,0.6430,0.6680,3,anchor 0.50
+c,fixed temp.,minus8_fixed_temperature,other,0.6520,0.6390,0.6640,3,anchor 0.50
+c,one direction,minus7_one_direction,other,0.6490,0.6380,0.6620,3,anchor 0.50
+c,pointwise head,minus5_pointwise_pair,other,0.6370,0.6250,0.6490,3,anchor 0.50
+c,program only,program_only,other,0.6660,0.6530,0.6780,3,anchor 0.50
+d,full codeTLM,full,full,0.8680,0.8550,0.8790,3,anchor 0.00
+d,no basin,minus9_no_basin,other,0.8340,0.8200,0.8470,3,anchor 0.00
+d,fixed temp.,minus8_fixed_temperature,other,0.8700,0.8560,0.8830,3,anchor 0.00
+d,one direction,minus7_one_direction,other,0.8030,0.7880,0.8180,3,anchor 0.00
+d,pointwise head,minus5_pointwise_pair,other,0.7950,0.7790,0.8110,3,anchor 0.00
+d,program only,program_only,other,0.0000,0.0000,0.0000,3,anchor 0.00

@@ -1,0 +1,8 @@
+stratum,test_source,suite,break_variants,pass_all,share_pass,sampled,adjudicated,not_equivalent,no_fresh_input,error_among_adjudicated,ci_lo,ci_hi,estimated_suite_error
+generated,generated,as published,126254,14037,0.111181,6000,3658,425,2342,0.116184,0.106199,0.126973,0.012917
+generated+strengthened,generated,strengthened,244144,22538,0.092314,6000,5995,482,5,0.080400,0.073783,0.087555,0.007422
+public,public,as published,2846,658,0.231202,658,538,164,120,0.304833,0.267431,0.345002,0.070478
+public+private,public and private,as published,15093,1558,0.103227,1558,260,39,1298,0.150000,0.111709,0.198483,0.015484
+public+private+strengthened,public and private,strengthened,43644,3871,0.088695,3871,3868,307,3,0.079369,0.071262,0.088311,0.007040
+unlabelled,unlabelled,as published,49543,6879,0.138849,6000,2898,812,3102,0.280193,0.264141,0.296827,0.038905
+unlabelled+strengthened,unlabelled,strengthened,128126,11926,0.093080,6000,5993,601,7,0.100284,0.092933,0.108147,0.009334

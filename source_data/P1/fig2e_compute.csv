@@ -1,0 +1,11 @@
+panel,item,value,unit,source
+e,DMS single-token scan,834.9,GPU-hours billed,P1 gate 4b
+e,repertoire generation & verification,658.3,GPU-hours billed,P1 gate 2
+e,DMS-guided combinatorial library,379.1,GPU-hours billed,P1 gate 5
+e,operator & neighbour-problem assays,82.5,GPU-hours billed,"P1 gates 1 (1.99), 3 (0.10), 4 (43.10), 6 (1.40), 7 (35.90)"
+e,"pair ranker, ablations & screening",60.9,GPU-hours billed,P2 to P7 GPU-hour rows of the ledger (60.91)
+e,generative decoder scaling,38.9,GPU-hours billed,P8 gate 31 rows 68 and 69: 24.76 (sizes) + 14.14 (fractions) = 38.90
+e,"building the binding & mutagenesis table, total",1954.8,GPU-hours billed,"834.9 + 658.3 + 379.1 + 82.5 (P1 gates 1 to 7; 1,973.4 with calibration, lineage screen and audit)"
+e,"codeTLM training & workflows, total",99.8,GPU-hours billed,"60.9 + 38.9 = 99.8 (99.81); P8 gate 31's other 1,003.9 GPU-hours (the recursive rounds: lineage generation and verification, the titration grids, round 0) are not included, see Table 3"
+e,"inference cost, ranker",0.0186,GPU-seconds per program,gate21_report.md
+e,"inference cost, decoder",0.00437,GPU-seconds per sample,F1-SA-13 PASS

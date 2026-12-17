@@ -1,0 +1,8 @@
+stratum,test_source,suite,declared_break_variants,pass_every_test,adjudicated,not_equivalent,error_among_adjudicated,ci_lo,ci_hi
+generated,generated,as published,126254,14037,3658,425,0.1162,0.1062,0.1270
+generated+strengthened,generated,strengthened,244144,22538,5995,482,0.0804,0.0738,0.0876
+public,public,as published,2846,658,538,164,0.3048,0.2674,0.3450
+public+private,public and private,as published,15093,1558,260,39,0.1500,0.1117,0.1985
+public+private+strengthened,public and private,strengthened,43644,3871,3868,307,0.0794,0.0713,0.0883
+unlabelled,unlabelled,as published,49543,6879,2898,812,0.2802,0.2641,0.2968
+unlabelled+strengthened,unlabelled,strengthened,128126,11926,5993,601,0.1003,0.0929,0.1081

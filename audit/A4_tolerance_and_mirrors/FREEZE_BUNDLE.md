@@ -1,0 +1,5 @@
+# Bundle record of audit A4 (written after the tag)
+
+Tag `audit-A4-frozen` points to commit `a041eb75a15fbb2397dc037468bc073b5c97acc2` (local only, not pushed). The workspace `audit_workspace_A4/` holds `repo/` (checkout of the tag), `bundle/` (220 files, `HASHES.txt` and `HASHES_SCRIPTS.txt` inside, 231 scripts hashed), `A4_bundle.tar` (1,437,439,488 bytes, sha256 `748df73144d6c22700482085e66c0b77f34626ffbef597db49e914d2a20ce353`, in `A4_bundle.sha256`), `repo.bundle` (history up to the tag and the tags `audit-A3-closed`, `audit-A3-followup-frozen` and `lock-v1`, `git bundle verify`: complete history, sha1) and `AUDIT_PROMPT_A4_ready_to_paste.md`.
+
+The bundle of the first freeze (commit `869be44`, 198 files, archive sha256 `428d1519...19d9`) was replaced: the second bundle adds the 22 arXiv papers to `refs/`. The author's checks of `FREEZE.md` were made on the first bundle; the second differs from it in `refs/`, `HASHES.txt` and `HASHES_SCRIPTS.txt` only, and the repository differs in `audit/A4/`, the ledger row of the preparation jobs and the status line of A4 in `docs/FIGURE_PLAN.md` only.

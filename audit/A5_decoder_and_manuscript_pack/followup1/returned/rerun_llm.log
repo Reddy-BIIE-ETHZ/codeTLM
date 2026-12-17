@@ -1,0 +1,24 @@
+share of held-out problems by stratum {'easy': 0.1107, 'medium': 0.1972, 'hard': 0.31, 'unsolved': 0.3821} n 1861
+generator	pass@1	pass@4	pass@16	GPU-s/sample	new tokens
+deepseek67b	0.0894	0.1502	0.2117	1.188	407
+granite8b	0.0774	0.1443	0.2112	1.236	222
+phi4	0.3157	0.4722	0.5830	2.263	419
+qwen15b	0.0338	0.0759	0.1290	0.571	264
+qwen32b	0.1286	0.2401	0.3332	3.753	267
+qwen7b	0.0783	0.1563	0.2461	1.189	264
+yicoder9b	0.1412	0.2312	0.3143	1.673	395
+decoder arm	tokens	FLOPs	pop pass@1	@4	@16	@100	@1000	GPU-s/sample
+mid f0.0625	1.28e+06	2.12e+15	0.00001	0.00006	0.0002	0.0006	0.0011	0.00437
+mid f0.125	4.23e+06	7.02e+15	0.00047	0.00104	0.0017	0.0027	0.0048	0.00437
+mid f0.25	6.86e+06	1.14e+16	0.00070	0.00199	0.0043	0.0086	0.0173	0.00437
+mid f0.5	1.19e+07	1.97e+16	0.00254	0.00539	0.0082	0.0139	0.0282	0.00437
+mid f1	2.18e+07	3.61e+16	0.00539	0.01150	0.0219	0.0409	0.0662	0.00437
+small f0.25	6.86e+06	3.09e+15	0.00040	0.00094	0.0014	0.0023	0.0048	0.00216
+large f0.25	6.86e+06	3.78e+16	0.00101	0.00267	0.0054	0.0101	0.0215	0.01050
+small f1	2.18e+07	9.81e+15	0.00150	0.00327	0.0068	0.0155	0.0318	0.00216
+large f1	2.18e+07	1.20e+17	0.00668	0.01435	0.0256	0.0458	0.0677	0.01050
+qwen15b {"target_pass@16": 0.12896292315959162, "linear_in_log2_tokens": {"slope_per_doubling": 0.004774879524812719, "doublings_needed": 22.416006173744044, "x_more_tokens": 5596161.525149225}, "power_law_log_log": {"exponent": 1.6684316731416575, "x_more_tokens": 2.8918577629104365}, "logistic_in_log2_tokens": {"logit_slope_per_doubling": 1.1612922025129861, "doublings_needed": 1.625433842996294, "x_more_tokens": 3.0853493284719584}}
+qwen7b {"target_pass@16": 0.246104245029554, "linear_in_log2_tokens": {"slope_per_doubling": 0.004774879524812719, "doublings_needed": 46.948839151253964, "x_more_tokens": 135834111431370.97}, "power_law_log_log": {"exponent": 1.6684316731416575, "x_more_tokens": 4.259820804695399}, "logistic_in_log2_tokens": {"logit_slope_per_doubling": 1.1612922025129861, "doublings_needed": 2.3062794567827747, "x_more_tokens": 4.946059025684129}}
+qwen32b {"target_pass@16": 0.33315421816227836, "linear_in_log2_tokens": {"slope_per_doubling": 0.004774879524812719, "doublings_needed": 65.17965998775217, "x_more_tokens": 4.178618892635812e+19}, "power_law_log_log": {"exponent": 1.6684316731416575, "x_more_tokens": 5.107678741132447}, "logistic_in_log2_tokens": {"logit_slope_per_doubling": 1.1612922025129861, "doublings_needed": 2.672720898395785, "x_more_tokens": 6.376306142437758}}
+yicoder9b {"target_pass@16": 0.31434712520150454, "linear_in_log2_tokens": {"slope_per_doubling": 0.004774879524812719, "doublings_needed": 61.240902399619834, "x_more_tokens": 2.7248875449365064e+18}, "power_law_log_log": {"exponent": 1.6684316731416575, "x_more_tokens": 4.9328521347664}, "logistic_in_log2_tokens": {"logit_slope_per_doubling": 1.1612922025129861, "doublings_needed": 2.598734084980969, "x_more_tokens": 6.057548643865037}}
+phi4 {"target_pass@16": 0.5830198817839871, "linear_in_log2_tokens": {"slope_per_doubling": 0.004774879524812719, "doublings_needed": 117.50886794436735, "x_more_tokens": 2.364253321121247e+35}, "power_law_log_log": {"exponent": 1.6684316731416575, "x_more_tokens": 7.143188966918189}, "logistic_in_log2_tokens": {"logit_slope_per_doubling": 1.1612922025129861, "doublings_needed": 3.5589199538357557, "x_more_tokens": 11.785327573950683}}

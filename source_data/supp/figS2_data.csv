@@ -1,0 +1,120 @@
+panel,item,value,source,plotted
+a,"generated, binder",0.2202,"figS_scan_outcome_by_test_source.csv (15,753,787 mutations)",yes
+a,"generated, partial binder",0.2082,"figS_scan_outcome_by_test_source.csv (15,753,787 mutations)",yes
+a,"generated, non-binder",0.5717,"figS_scan_outcome_by_test_source.csv (15,753,787 mutations)",yes
+a,"generated (strengthened), binder",0.2450,"figS_scan_outcome_by_test_source.csv (32,124,972 mutations)",yes
+a,"generated (strengthened), partial binder",0.2075,"figS_scan_outcome_by_test_source.csv (32,124,972 mutations)",yes
+a,"generated (strengthened), non-binder",0.5475,"figS_scan_outcome_by_test_source.csv (32,124,972 mutations)",yes
+a,"public, binder",0.3044,"figS_scan_outcome_by_test_source.csv (407,153 mutations)",yes
+a,"public, partial binder",0.1621,"figS_scan_outcome_by_test_source.csv (407,153 mutations)",yes
+a,"public, non-binder",0.5335,"figS_scan_outcome_by_test_source.csv (407,153 mutations)",yes
+a,"public & private, binder",0.2948,"figS_scan_outcome_by_test_source.csv (1,798,458 mutations)",yes
+a,"public & private, partial binder",0.2975,"figS_scan_outcome_by_test_source.csv (1,798,458 mutations)",yes
+a,"public & private, non-binder",0.4077,"figS_scan_outcome_by_test_source.csv (1,798,458 mutations)",yes
+a,"public & private (strengthened), binder",0.3120,"figS_scan_outcome_by_test_source.csv (5,603,752 mutations)",yes
+a,"public & private (strengthened), partial binder",0.2847,"figS_scan_outcome_by_test_source.csv (5,603,752 mutations)",yes
+a,"public & private (strengthened), non-binder",0.4034,"figS_scan_outcome_by_test_source.csv (5,603,752 mutations)",yes
+a,"unlabelled, binder",0.2629,"figS_scan_outcome_by_test_source.csv (6,144,865 mutations)",yes
+a,"unlabelled, partial binder",0.2099,"figS_scan_outcome_by_test_source.csv (6,144,865 mutations)",yes
+a,"unlabelled, non-binder",0.5272,"figS_scan_outcome_by_test_source.csv (6,144,865 mutations)",yes
+a,"unlabelled (strengthened), binder",0.2532,"figS_scan_outcome_by_test_source.csv (16,351,350 mutations)",yes
+a,"unlabelled (strengthened), partial binder",0.2141,"figS_scan_outcome_by_test_source.csv (16,351,350 mutations)",yes
+a,"unlabelled (strengthened), non-binder",0.5328,"figS_scan_outcome_by_test_source.csv (16,351,350 mutations)",yes
+b,essential (all token mutations fail all tests),1369490,fig2e_position_classes.csv; share of all token positions 0.2756,yes
+b,"essential (none pass all tests, some pass ≥1)",1096000,fig2e_position_classes.csv; share of all token positions 0.2206,yes
+b,mutable interface (some token mutations pass all tests),885074,fig2e_position_classes.csv; share of all token positions 0.1781,yes
+b,neutral (all token mutations pass all tests),820874,fig2e_position_classes.csv; share of all token positions 0.1652,yes
+b,unclassified (fewer than 5 compilable mutations),797659,fig2e_position_classes.csv; share of all token positions 0.1605,yes
+c,reference binder programs with 0 to 4 mutable interface sites,642,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 5 to 9 mutable interface sites,2867,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 10 to 14 mutable interface sites,4141,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 15 to 19 mutable interface sites,4439,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 20 to 24 mutable interface sites,3870,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 25 to 29 mutable interface sites,3248,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 30 to 34 mutable interface sites,2451,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 35 to 39 mutable interface sites,1928,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 40 to 44 mutable interface sites,1444,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 45 to 49 mutable interface sites,1161,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 50 to 54 mutable interface sites,819,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 55 to 59 mutable interface sites,661,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 60 to 64 mutable interface sites,551,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 65 to 69 mutable interface sites,407,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 70 to 74 mutable interface sites,342,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 75 to 79 mutable interface sites,260,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 80 to 84 mutable interface sites,201,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 85 to 89 mutable interface sites,149,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 90 to 94 mutable interface sites,130,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 95 to 99 mutable interface sites,109,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs with 100 or more mutable interface sites,474,fig2e_interface_positions_per_parent.csv,yes
+c,reference binder programs in the histogram,30294,fig2e_interface_positions_per_parent.csv,no
+d,"DMS-guided token mutations, 2 edits: verified binder programs (of 603518 variants)",598684,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 2 edits: share of verified binders with token Jaccard to the reference below 0.8",0.0629,fig2f_basin_change.csv (598684 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 3 edits: verified binder programs (of 601648 variants)",588245,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 3 edits: share of verified binders with token Jaccard to the reference below 0.8",0.1434,fig2f_basin_change.csv (588245 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 4 edits: verified binder programs (of 598037 variants)",572953,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 4 edits: share of verified binders with token Jaccard to the reference below 0.8",0.2352,fig2f_basin_change.csv (572953 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 6 edits: verified binder programs (of 1169456 variants)",1060742,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 6 edits: share of verified binders with token Jaccard to the reference below 0.8",0.4086,fig2f_basin_change.csv (1060742 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 8 edits: verified binder programs (of 1125549 variants)",951584,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 8 edits: share of verified binders with token Jaccard to the reference below 0.8",0.5521,fig2f_basin_change.csv (951584 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 12 edits: verified binder programs (of 2016435 variants)",1432104,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 12 edits: share of verified binders with token Jaccard to the reference below 0.8",0.7650,fig2f_basin_change.csv (1432104 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 16 edits: verified binder programs (of 1742448 variants)",1007806,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 16 edits: share of verified binders with token Jaccard to the reference below 0.8",0.8882,fig2f_basin_change.csv (1007806 verified binders),no (not drawn)
+d,"DMS-guided token mutations, 24 edits: verified binder programs (of 1642932 variants)",600602,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, 24 edits: share of verified binders with token Jaccard to the reference below 0.8",0.9732,fig2f_basin_change.csv (600602 verified binders),no (not drawn)
+d,"DMS-guided token mutations, full edits: verified binder programs (of 414961 variants)",147433,fig2f_basin_change.csv,yes
+d,"DMS-guided token mutations, full edits: share of verified binders with token Jaccard to the reference below 0.8",0.9960,fig2f_basin_change.csv (147433 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 2 edits: verified binder programs (of 107091 variants)",8130,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 2 edits: share of verified binders with token Jaccard to the reference below 0.8",0.0696,fig2f_basin_change.csv (8130 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 3 edits: verified binder programs (of 95116 variants)",2034,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 3 edits: share of verified binders with token Jaccard to the reference below 0.8",0.1539,fig2f_basin_change.csv (2034 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 4 edits: verified binder programs (of 82369 variants)",529,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 4 edits: share of verified binders with token Jaccard to the reference below 0.8",0.2817,fig2f_basin_change.csv (529 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 6 edits: verified binder programs (of 117440 variants)",87,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 6 edits: share of verified binders with token Jaccard to the reference below 0.8",0.4253,fig2f_basin_change.csv (87 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 8 edits: verified binder programs (of 112680 variants)",13,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 8 edits: share of verified binders with token Jaccard to the reference below 0.8",0.2308,fig2f_basin_change.csv (13 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 12 edits: verified binder programs (of 201760 variants)",5,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 12 edits: share of verified binders with token Jaccard to the reference below 0.8",0.4000,fig2f_basin_change.csv (5 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 16 edits: verified binder programs (of 174160 variants)",6,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 16 edits: share of verified binders with token Jaccard to the reference below 0.8",0.1667,fig2f_basin_change.csv (6 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), 24 edits: verified binder programs (of 120560 variants)",1,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), 24 edits: share of verified binders with token Jaccard to the reference below 0.8",1.0000,fig2f_basin_change.csv (1 verified binders),no (not drawn)
+d,"same positions, any substitution (arm B), full edits: verified binder programs (of 26060 variants)",4,fig2f_basin_change.csv,no (arm not drawn)
+d,"same positions, any substitution (arm B), full edits: share of verified binders with token Jaccard to the reference below 0.8",1.0000,fig2f_basin_change.csv (4 verified binders),no (not drawn)
+d,"random token mutations, 2 edits: verified binder programs (of 107177 variants)",7719,fig2f_basin_change.csv,yes
+d,"random token mutations, 2 edits: share of verified binders with token Jaccard to the reference below 0.8",0.0249,fig2f_basin_change.csv (7719 verified binders),no (not drawn)
+d,"random token mutations, 3 edits: verified binder programs (of 95082 variants)",2867,fig2f_basin_change.csv,yes
+d,"random token mutations, 3 edits: share of verified binders with token Jaccard to the reference below 0.8",0.0652,fig2f_basin_change.csv (2867 verified binders),no (not drawn)
+d,"random token mutations, 4 edits: verified binder programs (of 82329 variants)",1150,fig2f_basin_change.csv,yes
+d,"random token mutations, 4 edits: share of verified binders with token Jaccard to the reference below 0.8",0.1365,fig2f_basin_change.csv (1150 verified binders),no (not drawn)
+d,"random token mutations, 6 edits: verified binder programs (of 117440 variants)",507,fig2f_basin_change.csv,yes
+d,"random token mutations, 6 edits: share of verified binders with token Jaccard to the reference below 0.8",0.3787,fig2f_basin_change.csv (507 verified binders),no (not drawn)
+d,"random token mutations, 8 edits: verified binder programs (of 112680 variants)",170,fig2f_basin_change.csv,yes
+d,"random token mutations, 8 edits: share of verified binders with token Jaccard to the reference below 0.8",0.6471,fig2f_basin_change.csv (170 verified binders),no (not drawn)
+d,"random token mutations, 12 edits: verified binder programs (of 201760 variants)",28,fig2f_basin_change.csv,yes
+d,"random token mutations, 12 edits: share of verified binders with token Jaccard to the reference below 0.8",0.5000,fig2f_basin_change.csv (28 verified binders),no (not drawn)
+d,"random token mutations, 16 edits: verified binder programs (of 174160 variants)",4,fig2f_basin_change.csv,yes
+d,"random token mutations, 16 edits: share of verified binders with token Jaccard to the reference below 0.8",0.7500,fig2f_basin_change.csv (4 verified binders),no (not drawn)
+d,"random token mutations, 24 edits: verified binder programs (of 120560 variants)",0,fig2f_basin_change.csv,no (zero on a log axis)
+d,"random token mutations, full edits: verified binder programs (of 26060 variants)",9,fig2f_basin_change.csv,yes
+d,"random token mutations, full edits: share of verified binders with token Jaccard to the reference below 0.8",1.0000,fig2f_basin_change.csv (9 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 2 edits: verified binder programs (of 60800 variants)",65,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 2 edits: share of verified binders with token Jaccard to the reference below 0.8",0.0308,fig2f_basin_change.csv (65 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 3 edits: verified binder programs (of 60520 variants)",141,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 3 edits: share of verified binders with token Jaccard to the reference below 0.8",0.2128,fig2f_basin_change.csv (141 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 4 edits: verified binder programs (of 60120 variants)",197,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 4 edits: share of verified binders with token Jaccard to the reference below 0.8",0.3959,fig2f_basin_change.csv (197 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 6 edits: verified binder programs (of 117440 variants)",575,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 6 edits: share of verified binders with token Jaccard to the reference below 0.8",0.5478,fig2f_basin_change.csv (575 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 8 edits: verified binder programs (of 112680 variants)",705,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 8 edits: share of verified binders with token Jaccard to the reference below 0.8",0.6936,fig2f_basin_change.csv (705 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 12 edits: verified binder programs (of 201760 variants)",1564,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 12 edits: share of verified binders with token Jaccard to the reference below 0.8",0.8510,fig2f_basin_change.csv (1564 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 16 edits: verified binder programs (of 174160 variants)",1533,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 16 edits: share of verified binders with token Jaccard to the reference below 0.8",0.9178,fig2f_basin_change.csv (1533 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 24 edits: verified binder programs (of 120560 variants)",831,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), 24 edits: share of verified binders with token Jaccard to the reference below 0.8",0.9759,fig2f_basin_change.csv (831 verified binders),no (not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), full edits: verified binder programs (of 26060 variants)",149,fig2f_basin_change.csv,no (arm not drawn)
+d,"DMS-guided plus one lethal substitution (arm D), full edits: share of verified binders with token Jaccard to the reference below 0.8",1.0000,fig2f_basin_change.csv (149 verified binders),no (not drawn)

@@ -1,0 +1,51 @@
+panel,item,value,source,plotted
+a,"codeTLM + Qwen-7B, top 5%, stronger screen alone",4.90,"gate22_tables.md (LR a 4.90, LR b 1.53)",yes
+a,"codeTLM + Qwen-7B, top 5%, both screens combined (95% interval 4.08 to 5.37)",4.67,"gate22_tables.md (LR a 4.90, LR b 1.53)",yes
+a,"codeTLM + Qwen-7B, top 5%, independent-assay product (LR1 x LR2)",7.47,gate22_tables.md,ST4
+a,"consensus + Qwen-7B, top 5%, stronger screen alone",4.08,"gate22_tables.md (LR a 4.08, LR b 1.53)",yes
+a,"consensus + Qwen-7B, top 5%, both screens combined (95% interval 4.78 to 6.80)",5.68,"gate22_tables.md (LR a 4.08, LR b 1.53)",yes
+a,"consensus + Qwen-7B, top 5%, independent-assay product (LR1 x LR2)",6.22,gate22_tables.md,ST4
+a,"codeTLM + consensus, top 5%, stronger screen alone",4.90,"gate22_tables.md (LR a 4.90, LR b 4.08)",yes
+a,"codeTLM + consensus, top 5%, both screens combined (95% interval 10.10 to 14.28)",11.86,"gate22_tables.md (LR a 4.90, LR b 4.08)",yes
+a,"codeTLM + consensus, top 5%, independent-assay product (LR1 x LR2)",19.99,gate22_tables.md,ST4
+a,"consensus + 2 sample tests, top 5%, stronger screen alone",12.32,"gate22_tables.md (LR a 4.08, LR b 12.32)",yes
+a,"consensus + 2 sample tests, top 5%, both screens combined (95% interval 15.94 to 20.85)",18.07,"gate22_tables.md (LR a 4.08, LR b 12.32)",yes
+a,"consensus + 2 sample tests, top 5%, independent-assay product (LR1 x LR2)",50.27,gate22_tables.md,ST4
+a,"codeTLM + 2 sample tests, top 5%, stronger screen alone",12.32,"gate22_tables.md (LR a 4.90, LR b 12.32)",yes
+a,"codeTLM + 2 sample tests, top 5%, both screens combined (95% interval 21.04 to 27.65)",23.98,"gate22_tables.md (LR a 4.90, LR b 12.32)",yes
+a,"codeTLM + 2 sample tests, top 5%, independent-assay product (LR1 x LR2)",60.34,gate22_tables.md,ST4
+a,"codeTLM + Qwen-7B, top 50%, stronger screen alone",1.67,"gate22_tables.md (LR a 1.67, LR b 1.33)",ST4
+a,"codeTLM + Qwen-7B, top 50%, independent-assay product (LR1 x LR2)",2.23,"gate22_tables.md (LR a 1.67, LR b 1.33)",ST4
+a,"codeTLM + Qwen-7B, top 50%, both screens combined (95% interval 1.84 to 1.97)",1.91,"gate22_tables.md (LR a 1.67, LR b 1.33)",ST4
+a,"codeTLM + consensus, top 50%, stronger screen alone",2.01,"gate22_tables.md (LR a 1.67, LR b 2.01)",ST4
+a,"codeTLM + consensus, top 50%, independent-assay product (LR1 x LR2)",3.37,"gate22_tables.md (LR a 1.67, LR b 2.01)",ST4
+a,"codeTLM + consensus, top 50%, both screens combined (95% interval 2.67 to 2.88)",2.78,"gate22_tables.md (LR a 1.67, LR b 2.01)",ST4
+a,"consensus + Qwen-7B, top 50%, stronger screen alone",2.01,"gate22_tables.md (LR a 2.01, LR b 1.33)",ST4
+a,"consensus + Qwen-7B, top 50%, independent-assay product (LR1 x LR2)",2.68,"gate22_tables.md (LR a 2.01, LR b 1.33)",ST4
+a,"consensus + Qwen-7B, top 50%, both screens combined (95% interval 2.48 to 2.66)",2.56,"gate22_tables.md (LR a 2.01, LR b 1.33)",ST4
+b,"Opus 5.5, judge scores 8 of 112 (codeTLM top k then judge)",0.797,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Opus 5.5, judge scores 16 of 112 (codeTLM top k then judge)",0.830,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Opus 5.5, judge scores 32 of 112 (codeTLM top k then judge)",0.853,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Opus 5.5, judge scores 64 of 112 (codeTLM top k then judge)",0.867,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Opus 5.5, judge scores 112 of 112 (no pre-filter, judge on all 112)",0.845,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Fable 5.2, judge scores 8 of 112 (codeTLM top k then judge)",0.770,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Fable 5.2, judge scores 16 of 112 (codeTLM top k then judge)",0.823,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Fable 5.2, judge scores 32 of 112 (codeTLM top k then judge)",0.850,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Fable 5.2, judge scores 64 of 112 (codeTLM top k then judge)",0.867,"gate23_tables.md (effort low, 300 problems)",yes
+b,"Fable 5.2, judge scores 112 of 112 (no pre-filter, judge on all 112)",0.872,"gate23_tables.md (effort low, 300 problems)",yes
+c,"Sonnet 5.5, true target problem (first 100 problems)",0.787,gate23_tables.md,yes
+c,"Sonnet 5.5, unrelated problem (first 100 problems)",0.179,gate23_tables.md,yes
+c,"Opus 5.5, true target problem (first 100 problems)",0.844,gate23_tables.md,yes
+c,"Opus 5.5, unrelated problem (first 100 problems)",0.192,gate23_tables.md,yes
+c,"Fable 5.2, true target problem (first 100 problems)",0.862,gate23_tables.md,yes
+c,"Fable 5.2, unrelated problem (first 100 problems)",0.189,gate23_tables.md,yes
+c,"random order, first-call success",0.201,gate23_tables.md,yes (dashed)
+d,"Sonnet 5.5, judge alone (all 16) (Wilson 95% interval 0.889 to 0.957, derived)",0.930,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Sonnet 5.5, codeTLM top-8 → judge (50% fewer calls) (Wilson 95% interval 0.883 to 0.953, derived)",0.925,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Sonnet 5.5, judge + codeTLM tie-break (Wilson 95% interval 0.908 to 0.969, derived)",0.946,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Opus 5.5, judge alone (all 16) (Wilson 95% interval 0.893 to 0.960, derived)",0.934,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Opus 5.5, codeTLM top-8 → judge (50% fewer calls) (Wilson 95% interval 0.880 to 0.951, derived)",0.923,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Opus 5.5, judge + codeTLM tie-break (Wilson 95% interval 0.908 to 0.969, derived)",0.946,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Fable 5.2, judge alone (all 16) (Wilson 95% interval 0.886 to 0.955, derived)",0.928,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Fable 5.2, codeTLM top-8 → judge (50% fewer calls) (Wilson 95% interval 0.874 to 0.947, derived)",0.918,"gate23_tables.md (effort high, pool 16, 222 problems)",yes
+d,"Fable 5.2, judge + codeTLM tie-break (Wilson 95% interval 0.908 to 0.969, derived)",0.946,"gate23_tables.md (effort high, pool 16, 222 problems)",yes

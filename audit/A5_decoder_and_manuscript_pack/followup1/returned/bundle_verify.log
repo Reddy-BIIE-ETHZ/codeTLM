@@ -1,0 +1,8 @@
+The bundle contains these 4 refs:
+b98d6fd08e812ac43f1e4584fa14840bcea53264 refs/tags/audit-A5-followup1-frozen
+915c895c5a0ac078c6c4801eb5fa9814d05cdb3c refs/tags/audit-A4-closed
+66d1f03c8a8f245b9b81bf84f5d27b60fce687f2 refs/tags/audit-A5-closed
+50fde877b02cc6f9a3137d22f970949fb2b9c4bb refs/tags/lock-v1
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1
+<WORKSPACE>/audit_workspace_A5_followup1/repo.bundle is okay

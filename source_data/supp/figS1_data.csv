@@ -1,0 +1,81 @@
+panel,item,value,source,plotted
+a,downloaded records,50053,figS4_inclusion_funnel.csv,yes
+a,after inclusion rules,25130,figS4_inclusion_funnel.csv,yes
+a,after deduplication,12208,figS4_inclusion_funnel.csv,yes
+a,after controls,10516,figS4_inclusion_funnel.csv,yes
+a,used for generation,11065,figS4_inclusion_funnel.csv,yes
+a,certified by a reference program (in the last two bars),6961,results/gate1/controls_report.md,yes
+a,recovered and certified (last bar only),549,results/gate1/recover/recover_report.md,yes
+a,no reference program (last two bars),3555,results/gate1/controls_report.md,yes
+b,"raw tokens, all programs, Jaccard 0.5",94.750,figS2_clonotypes_by_threshold.csv,yes
+b,"raw tokens, all programs, Jaccard 0.7",105.264,figS2_clonotypes_by_threshold.csv,yes
+b,"raw tokens, all programs, Jaccard 0.8",107.727,figS2_clonotypes_by_threshold.csv,yes
+b,"raw tokens, failing programs, Jaccard 0.5",86.269,figS2_clonotypes_by_threshold.csv,no
+b,"raw tokens, failing programs, Jaccard 0.7",93.261,figS2_clonotypes_by_threshold.csv,no
+b,"raw tokens, failing programs, Jaccard 0.8",94.637,figS2_clonotypes_by_threshold.csv,no
+b,"raw tokens, passing programs, Jaccard 0.5",9.255,figS2_clonotypes_by_threshold.csv,yes
+b,"raw tokens, passing programs, Jaccard 0.7",12.230,figS2_clonotypes_by_threshold.csv,yes
+b,"raw tokens, passing programs, Jaccard 0.8",13.189,figS2_clonotypes_by_threshold.csv,yes
+b,"raw tokens, failing programs, Jaccard 0.5",86.269,figS2_clonotypes_by_threshold.csv,no
+b,"raw tokens, failing programs, Jaccard 0.7",93.261,figS2_clonotypes_by_threshold.csv,no
+b,"raw tokens, failing programs, Jaccard 0.8",94.637,figS2_clonotypes_by_threshold.csv,no
+b,"normalised identifiers, all programs, Jaccard 0.5",71.227,figS2_clonotypes_by_threshold.csv,yes
+b,"normalised identifiers, all programs, Jaccard 0.7",96.207,figS2_clonotypes_by_threshold.csv,yes
+b,"normalised identifiers, all programs, Jaccard 0.8",102.399,figS2_clonotypes_by_threshold.csv,yes
+b,"normalised identifiers, failing programs, Jaccard 0.5",67.749,figS2_clonotypes_by_threshold.csv,no
+b,"normalised identifiers, failing programs, Jaccard 0.7",87.982,figS2_clonotypes_by_threshold.csv,no
+b,"normalised identifiers, failing programs, Jaccard 0.8",92.000,figS2_clonotypes_by_threshold.csv,no
+b,"normalised identifiers, passing programs, Jaccard 0.5",5.051,figS2_clonotypes_by_threshold.csv,yes
+b,"normalised identifiers, passing programs, Jaccard 0.7",8.944,figS2_clonotypes_by_threshold.csv,yes
+b,"normalised identifiers, passing programs, Jaccard 0.8",10.744,figS2_clonotypes_by_threshold.csv,yes
+b,"normalised identifiers, failing programs, Jaccard 0.5",67.749,figS2_clonotypes_by_threshold.csv,no
+b,"normalised identifiers, failing programs, Jaccard 0.7",87.982,figS2_clonotypes_by_threshold.csv,no
+b,"normalised identifiers, failing programs, Jaccard 0.8",92.000,figS2_clonotypes_by_threshold.csv,no
+b,"AST syntax tree, all programs, Jaccard 0.5",82.723,figS2_clonotypes_by_threshold.csv,yes
+b,"AST syntax tree, all programs, Jaccard 0.7",98.038,figS2_clonotypes_by_threshold.csv,yes
+b,"AST syntax tree, all programs, Jaccard 0.8",101.822,figS2_clonotypes_by_threshold.csv,yes
+b,"AST syntax tree, failing programs, Jaccard 0.5",78.125,figS2_clonotypes_by_threshold.csv,no
+b,"AST syntax tree, failing programs, Jaccard 0.7",89.791,figS2_clonotypes_by_threshold.csv,no
+b,"AST syntax tree, failing programs, Jaccard 0.8",92.149,figS2_clonotypes_by_threshold.csv,no
+b,"AST syntax tree, passing programs, Jaccard 0.5",5.969,figS2_clonotypes_by_threshold.csv,yes
+b,"AST syntax tree, passing programs, Jaccard 0.7",8.864,figS2_clonotypes_by_threshold.csv,yes
+b,"AST syntax tree, passing programs, Jaccard 0.8",10.012,figS2_clonotypes_by_threshold.csv,yes
+b,"AST syntax tree, failing programs, Jaccard 0.5",78.125,figS2_clonotypes_by_threshold.csv,no
+b,"AST syntax tree, failing programs, Jaccard 0.7",89.791,figS2_clonotypes_by_threshold.csv,no
+b,"AST syntax tree, failing programs, Jaccard 0.8",92.149,figS2_clonotypes_by_threshold.csv,no
+c,failing programs passing 0% to under 10% of tests (decile bin),705809,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 10% to under 20% of tests (decile bin),87239,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 20% to under 30% of tests (decile bin),65114,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 30% to under 40% of tests (decile bin),43234,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 40% to under 50% of tests (decile bin),34159,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 50% to under 60% of tests (decile bin),35456,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 60% to under 70% of tests (decile bin),28594,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 70% to under 80% of tests (decile bin),18989,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 80% to under 90% of tests (decile bin),20954,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,failing programs passing 90% to under 100% of tests (decile bin),27113,fig2c_failing_fraction_of_tests_passed.csv (pooled over the strata),no (summed into five bars)
+c,<10% passed,705809,fig2c_failing_fraction_of_tests_passed.csv; share 0.6617,yes
+c,10–<30% passed,152353,fig2c_failing_fraction_of_tests_passed.csv; share 0.1428,yes
+c,30–<50% passed,77393,fig2c_failing_fraction_of_tests_passed.csv; share 0.0726,yes
+c,50–<70% passed,64050,fig2c_failing_fraction_of_tests_passed.csv; share 0.0600,yes
+c,70–<100% passed (all fail at least one test),67056,fig2c_failing_fraction_of_tests_passed.csv; share 0.0629,yes
+d,"Qwen2.5-Coder-1.5B, wrong output",3756270,fig2d_failing_runs_by_letter.csv (share 0.5308),yes
+d,"Qwen2.5-Coder-1.5B, runtime error",3011653,fig2d_failing_runs_by_letter.csv (share 0.4256),yes
+d,"Qwen2.5-Coder-1.5B, timeout",308773,fig2d_failing_runs_by_letter.csv (share 0.0436),yes
+d,"Qwen2.5-Coder-7B, wrong output",3973053,fig2d_failing_runs_by_letter.csv (share 0.6227),yes
+d,"Qwen2.5-Coder-7B, runtime error",2141822,fig2d_failing_runs_by_letter.csv (share 0.3357),yes
+d,"Qwen2.5-Coder-7B, timeout",265122,fig2d_failing_runs_by_letter.csv (share 0.0416),yes
+d,"Qwen2.5-Coder-32B, wrong output",3795977,fig2d_failing_runs_by_letter.csv (share 0.6617),yes
+d,"Qwen2.5-Coder-32B, runtime error",1661008,fig2d_failing_runs_by_letter.csv (share 0.2895),yes
+d,"Qwen2.5-Coder-32B, timeout",279896,fig2d_failing_runs_by_letter.csv (share 0.0488),yes
+d,"DeepSeek-Coder-6.7B, wrong output",4252924,fig2d_failing_runs_by_letter.csv (share 0.6908),yes
+d,"DeepSeek-Coder-6.7B, runtime error",1604250,fig2d_failing_runs_by_letter.csv (share 0.2606),yes
+d,"DeepSeek-Coder-6.7B, timeout",299598,fig2d_failing_runs_by_letter.csv (share 0.0487),yes
+d,"Granite-8B-Code, wrong output",4245209,fig2d_failing_runs_by_letter.csv (share 0.6748),yes
+d,"Granite-8B-Code, runtime error",1857070,fig2d_failing_runs_by_letter.csv (share 0.2952),yes
+d,"Granite-8B-Code, timeout",189043,fig2d_failing_runs_by_letter.csv (share 0.0300),yes
+d,"Phi-4, wrong output",2878701,fig2d_failing_runs_by_letter.csv (share 0.7159),yes
+d,"Phi-4, runtime error",928679,fig2d_failing_runs_by_letter.csv (share 0.2309),yes
+d,"Phi-4, timeout",213902,fig2d_failing_runs_by_letter.csv (share 0.0532),yes
+d,"Yi-Coder-9B, wrong output",4071874,fig2d_failing_runs_by_letter.csv (share 0.7457),yes
+d,"Yi-Coder-9B, runtime error",1111054,fig2d_failing_runs_by_letter.csv (share 0.2035),yes
+d,"Yi-Coder-9B, timeout",277450,fig2d_failing_runs_by_letter.csv (share 0.0508),yes

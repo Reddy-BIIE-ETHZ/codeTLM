@@ -1,0 +1,21 @@
+panel,item,value,source,plotted
+a,"fitted logarithm, parameters",0.57954; 0.0086485,fitted here to the six rungs with the bounds of gate16_analyse.py; mean leave-one-rung-out error 0.0037 (gate16_tables.md),yes (curve)
+a,"fitted saturating exponential, parameters",0.65069; 0.040171; 603.12,fitted here to the six rungs with the bounds of gate16_analyse.py; mean leave-one-rung-out error 0.0049 (gate16_tables.md),yes (curve)
+a,"fitted power law, parameters",0.99797; 0.61587; 0.34331,fitted here to the six rungs with the bounds of gate16_analyse.py; mean leave-one-rung-out error 0.0032 (gate16_tables.md),yes (curve)
+a,"codeTLM, 251 training problems (cap 4, 95% interval 0.612 to 0.636)",0.6239,gate16_cells_results.csv (steps mode),yes
+a,"codeTLM, 500 training problems (cap 4, 95% interval 0.622 to 0.646)",0.6338,gate16_cells_results.csv (steps mode),yes
+a,"codeTLM, 1000 training problems (cap 4, 95% interval 0.631 to 0.655)",0.6426,gate16_cells_results.csv (steps mode),yes
+a,"codeTLM, 2000 training problems (cap 4, 95% interval 0.636 to 0.662)",0.6493,gate16_cells_results.csv (steps mode),yes
+a,"codeTLM, 4000 training problems (cap 4, 95% interval 0.637 to 0.663)",0.6499,gate16_cells_results.csv (steps mode),yes
+a,"codeTLM, 5808 training problems (cap 4, 95% interval 0.640 to 0.664)",0.6516,gate16_cells_results.csv (steps mode),yes
+b,matched training epochs: distinct problems (fixed total binders),2.059 points per doubling (95% interval 1.809 to 2.315); slope per ln unit 0.0297,gate16_tables.md slopes x 100 ln 2 (derived from the rounded slopes),yes
+b,matched training epochs: total binders (fixed problem count),-0.152 points per doubling (95% interval -0.250 to -0.049); slope per ln unit -0.0022,gate16_tables.md slopes x 100 ln 2 (derived from the rounded slopes),yes
+b,matched gradient steps: distinct problems (fixed total binders),0.319 points per doubling (95% interval 0.111 to 0.534); slope per ln unit 0.0046,gate16_tables.md slopes x 100 ln 2 (derived from the rounded slopes),yes
+b,matched gradient steps: total binders (fixed problem count),0.291 points per doubling (95% interval 0.159 to 0.416); slope per ln unit 0.0042,gate16_tables.md slopes x 100 ln 2 (derived from the rounded slopes),yes
+c,251 problems: GPU-hours / accuracy (95% interval 0.612 to 0.636),14.96 / 0.6239,"gate18 cost_curve.csv (cap 4, 7B)",yes
+c,500 problems: GPU-hours / accuracy (95% interval 0.622 to 0.646),29.80 / 0.6338,"gate18 cost_curve.csv (cap 4, 7B)",yes
+c,1000 problems: GPU-hours / accuracy (95% interval 0.631 to 0.655),59.58 / 0.6426,"gate18 cost_curve.csv (cap 4, 7B)",yes
+c,2000 problems: GPU-hours / accuracy (95% interval 0.636 to 0.662),119.17 / 0.6493,"gate18 cost_curve.csv (cap 4, 7B)",yes
+c,4000 problems: GPU-hours / accuracy (95% interval 0.637 to 0.663),238.37 / 0.6499,"gate18 cost_curve.csv (cap 4, 7B)",yes
+c,5808 problems: GPU-hours / accuracy (95% interval 0.640 to 0.664),346.13 / 0.6516,"gate18 cost_curve.csv (cap 4, 7B)",yes
+c,log-linear trend of gate 18: 0.531 + 0.0089 ln(cost in GPU-seconds),+0.0062 per doubling of the cost,gate18_tables.md,yes (dashed)

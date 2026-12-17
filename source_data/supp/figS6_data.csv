@@ -1,0 +1,79 @@
+panel,item,value,source,plotted
+a,"random pick (0 test runs), k = 1 (pool of 112)",0.1998,gate21_curves.csv (random),yes
+a,"random pick (0 test runs), k = 2 (pool of 112)",0.3122,gate21_curves.csv (random),yes
+a,"random pick (0 test runs), k = 4 (pool of 112)",0.4502,gate21_curves.csv (random),yes
+a,"random pick (0 test runs), k = 8 (pool of 112)",0.5994,gate21_curves.csv (random),yes
+a,"random pick (0 test runs), k = 16 (pool of 112)",0.7385,gate21_curves.csv (random),yes
+a,"random pick (0 test runs), k = 32 (pool of 112)",0.8505,gate21_curves.csv (random),yes
+a,"majority-vote output (0 test runs), k = 1 (pool of 112)",0.5046,gate21_curves.csv (agreement),yes
+a,"majority-vote output (0 test runs), k = 2 (pool of 112)",0.5472,gate21_curves.csv (agreement),yes
+a,"majority-vote output (0 test runs), k = 4 (pool of 112)",0.5731,gate21_curves.csv (agreement),yes
+a,"majority-vote output (0 test runs), k = 8 (pool of 112)",0.6046,gate21_curves.csv (agreement),yes
+a,"majority-vote output (0 test runs), k = 16 (pool of 112)",0.6966,gate21_curves.csv (agreement),yes
+a,"majority-vote output (0 test runs), k = 32 (pool of 112)",0.8370,gate21_curves.csv (agreement),yes
+a,"codeTLM ranker (0 test runs), k = 1 (pool of 112)",0.5617,gate21_curves.csv (tlm_s0),yes
+a,"codeTLM ranker (0 test runs), k = 2 (pool of 112)",0.6757,gate21_curves.csv (tlm_s0),yes
+a,"codeTLM ranker (0 test runs), k = 4 (pool of 112)",0.7826,gate21_curves.csv (tlm_s0),yes
+a,"codeTLM ranker (0 test runs), k = 8 (pool of 112)",0.8661,gate21_curves.csv (tlm_s0),yes
+a,"codeTLM ranker (0 test runs), k = 16 (pool of 112)",0.9391,gate21_curves.csv (tlm_s0),yes
+a,"codeTLM ranker (0 test runs), k = 32 (pool of 112)",0.9748,gate21_curves.csv (tlm_s0),yes
+a,"2-test filter → random, k = 1 (pool of 112)",0.7293,gate21_curves.csv (visible_A),yes
+a,"2-test filter → random, k = 2 (pool of 112)",0.8524,gate21_curves.csv (visible_A),yes
+a,"2-test filter → random, k = 4 (pool of 112)",0.9284,gate21_curves.csv (visible_A),yes
+a,"2-test filter → random, k = 8 (pool of 112)",0.9713,gate21_curves.csv (visible_A),yes
+a,"2-test filter → random, k = 16 (pool of 112)",0.9915,gate21_curves.csv (visible_A),yes
+a,"2-test filter → random, k = 32 (pool of 112)",0.9980,gate21_curves.csv (visible_A),yes
+a,"2-test filter → majority vote, k = 1 (pool of 112)",0.7931,gate21_curves.csv (cascade),yes
+a,"2-test filter → majority vote, k = 2 (pool of 112)",0.8675,gate21_curves.csv (cascade),yes
+a,"2-test filter → majority vote, k = 4 (pool of 112)",0.9115,gate21_curves.csv (cascade),yes
+a,"2-test filter → majority vote, k = 8 (pool of 112)",0.9503,gate21_curves.csv (cascade),yes
+a,"2-test filter → majority vote, k = 16 (pool of 112)",0.9757,gate21_curves.csv (cascade),yes
+a,"2-test filter → majority vote, k = 32 (pool of 112)",0.9947,gate21_curves.csv (cascade),yes
+a,"2-test filter → vote + codeTLM, k = 1 (pool of 112)",0.8383,gate21_curves.csv (tlm_behind_cascade),yes
+a,"2-test filter → vote + codeTLM, k = 2 (pool of 112)",0.8913,gate21_curves.csv (tlm_behind_cascade),yes
+a,"2-test filter → vote + codeTLM, k = 4 (pool of 112)",0.9191,gate21_curves.csv (tlm_behind_cascade),yes
+a,"2-test filter → vote + codeTLM, k = 8 (pool of 112)",0.9574,gate21_curves.csv (tlm_behind_cascade),yes
+a,"2-test filter → vote + codeTLM, k = 16 (pool of 112)",0.9748,gate21_curves.csv (tlm_behind_cascade),yes
+a,"2-test filter → vote + codeTLM, k = 32 (pool of 112)",0.9948,gate21_curves.csv (tlm_behind_cascade),yes
+d,"random pick (0 test runs), k = 1 (pool of 16)",0.2685,gate21_curves.csv (random),yes
+d,"random pick (0 test runs), k = 2 (pool of 16)",0.4196,gate21_curves.csv (random),yes
+d,"random pick (0 test runs), k = 4 (pool of 16)",0.6064,gate21_curves.csv (random),yes
+d,"random pick (0 test runs), k = 8 (pool of 16)",0.8106,gate21_curves.csv (random),yes
+d,"random pick (0 test runs), k = 16 (pool of 16)",1.0000,gate21_curves.csv (random),yes
+d,"majority-vote output (0 test runs), k = 1 (pool of 16)",0.5436,gate21_curves.csv (agreement),yes
+d,"majority-vote output (0 test runs), k = 2 (pool of 16)",0.6187,gate21_curves.csv (agreement),yes
+d,"majority-vote output (0 test runs), k = 4 (pool of 16)",0.7145,gate21_curves.csv (agreement),yes
+d,"majority-vote output (0 test runs), k = 8 (pool of 16)",0.8726,gate21_curves.csv (agreement),yes
+d,"majority-vote output (0 test runs), k = 16 (pool of 16)",1.0000,gate21_curves.csv (agreement),yes
+d,"codeTLM ranker (0 test runs), k = 1 (pool of 16)",0.6730,gate21_curves.csv (tlm_s0),yes
+d,"codeTLM ranker (0 test runs), k = 2 (pool of 16)",0.8258,gate21_curves.csv (tlm_s0),yes
+d,"codeTLM ranker (0 test runs), k = 4 (pool of 16)",0.9189,gate21_curves.csv (tlm_s0),yes
+d,"codeTLM ranker (0 test runs), k = 8 (pool of 16)",0.9785,gate21_curves.csv (tlm_s0),yes
+d,"codeTLM ranker (0 test runs), k = 16 (pool of 16)",1.0000,gate21_curves.csv (tlm_s0),yes
+d,"2-test filter → random, k = 1 (pool of 16)",0.8261,gate21_curves.csv (visible_A),yes
+d,"2-test filter → random, k = 2 (pool of 16)",0.9384,gate21_curves.csv (visible_A),yes
+d,"2-test filter → random, k = 4 (pool of 16)",0.9879,gate21_curves.csv (visible_A),yes
+d,"2-test filter → random, k = 8 (pool of 16)",0.9996,gate21_curves.csv (visible_A),yes
+d,"2-test filter → random, k = 16 (pool of 16)",1.0000,gate21_curves.csv (visible_A),yes
+d,"2-test filter → majority vote, k = 1 (pool of 16)",0.8610,gate21_curves.csv (cascade),yes
+d,"2-test filter → majority vote, k = 2 (pool of 16)",0.9392,gate21_curves.csv (cascade),yes
+d,"2-test filter → majority vote, k = 4 (pool of 16)",0.9811,gate21_curves.csv (cascade),yes
+d,"2-test filter → majority vote, k = 8 (pool of 16)",0.9996,gate21_curves.csv (cascade),yes
+d,"2-test filter → majority vote, k = 16 (pool of 16)",1.0000,gate21_curves.csv (cascade),yes
+d,"2-test filter → vote + codeTLM, k = 1 (pool of 16)",0.9069,gate21_curves.csv (tlm_behind_cascade),yes
+d,"2-test filter → vote + codeTLM, k = 2 (pool of 16)",0.9606,gate21_curves.csv (tlm_behind_cascade),yes
+d,"2-test filter → vote + codeTLM, k = 4 (pool of 16)",0.9857,gate21_curves.csv (tlm_behind_cascade),yes
+d,"2-test filter → vote + codeTLM, k = 8 (pool of 16)",1.0000,gate21_curves.csv (tlm_behind_cascade),yes
+d,"2-test filter → vote + codeTLM, k = 16 (pool of 16)",1.0000,gate21_curves.csv (tlm_behind_cascade),yes
+b,"unscreened (random order), prevalence 0.2",5.0,gate21_tables.md projection table (closed form 1 / prevalence),yes
+b,"codeTLM top 5%, prevalence 0.2 (measured)",1.8,"gate21_tables.md projection table (tpr 0.147, fpr 0.030)",yes
+b,"unscreened (random order), prevalence 0.05",20.0,gate21_tables.md projection table (closed form 1 / prevalence),yes
+b,"codeTLM top 5%, prevalence 0.05 (projected, likelihood ratio 4.88 held constant)",4.9,"gate21_tables.md projection table (tpr 0.147, fpr 0.030)",yes
+b,"unscreened (random order), prevalence 0.01",100.0,gate21_tables.md projection table (closed form 1 / prevalence),yes
+b,"codeTLM top 5%, prevalence 0.01 (projected, likelihood ratio 4.88 held constant)",21.3,"gate21_tables.md projection table (tpr 0.147, fpr 0.030)",yes
+b,"unscreened (random order), prevalence 0.001",1000.0,gate21_tables.md projection table (closed form 1 / prevalence),yes
+b,"codeTLM top 5%, prevalence 0.001 (projected, likelihood ratio 4.88 held constant)",206.0,"gate21_tables.md projection table (tpr 0.147, fpr 0.030)",yes
+c,verified binders,0.614,"gate19_report.md / gate22_tables.md (mean codeTLM score, seed 0)",yes
+c,same-problem non-binders,0.400,"gate19_report.md / gate22_tables.md (mean codeTLM score, seed 0)",yes
+c,unrelated- problem candidates,-0.113,"gate19_report.md / gate22_tables.md (mean codeTLM score, seed 0)",yes
+c,shuffled-token decoys,-0.187,"gate19_report.md / gate22_tables.md (mean codeTLM score, seed 0)",yes

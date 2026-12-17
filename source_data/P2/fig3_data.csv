@@ -1,0 +1,13 @@
+panel,row,source_metric,plotted,chance,frozen,frozen_ci_lo,frozen_ci_hi,trained,trained_ci_lo,trained_ci_hi,trained_seeds,bar_anchor
+a,"among 512 problems, problem to program, R@1",ood:p2a_easy_r1,yes,0.00195,0.7683,0.7504,0.7878,0.7300,0.7156,0.7508,0.7336;0.7257;0.7308,anchor 0.00
+a,"among 512 problems, program to problem, R@1",ood:a2p_r1,yes,0.00195,0.7445,0.7250,0.7635,0.8539,0.8360,0.8673,0.8520;0.8522;0.8576,anchor 0.00
+a,"among 20 nearest problems, problem to program, R@1",ood:p2a_near_r1,yes,0.00310,0.5702,0.5475,0.5922,0.5440,0.5312,0.5704,0.5508;0.5393;0.5420,anchor 0.00
+a,"among 512 problems, problem to program, R@5",ood:p2a_easy_r5,no,0.00977,0.9250,0.9130,0.9355,0.9004,0.8868,0.9110,0.8990;0.8988;0.9035,anchor 0.00
+a,"among 512 problems, program to problem, R@5",ood:a2p_r5,no,0.00977,0.9087,0.8946,0.9212,0.9681,0.9579,0.9737,0.9656;0.9671;0.9717,anchor 0.00
+a,"among 20 nearest problems, pairwise accuracy",ood:p2a_near_pair,no,0.50000,0.9527,0.9470,0.9578,0.9520,0.9485,0.9566,0.9528;0.9517;0.9516,anchor 0.50
+b,"same-problem R@1 (all candidates), target problem",ood:p2a_hard_r1,yes,0.01547,0.0287,0.0226,0.0349,0.1787,0.1640,0.1930,0.1793;0.1821;0.1748,anchor 0.00
+b,"same-problem R@1 (all candidates), unrelated problem",ood_shuffled:p2a_hard_r1,yes,0.01547,0.0106,0.0070,0.0150,0.0610,0.0497,0.0668,0.0582;0.0613;0.0634,anchor 0.00
+c,"pass-vs-fail accuracy, all failing programs, target problem",ood:p2a_hard_pair,yes,0.50000,0.6402,0.6293,0.6497,0.8409,0.8333,0.8489,0.8416;0.8403;0.8409,anchor 0.50
+c,"pass-vs-fail accuracy, all failing programs, unrelated problem",ood_shuffled:p2a_hard_pair,yes,0.50000,0.5021,0.4913,0.5136,0.7067,0.6909,0.7125,0.7019;0.7010;0.7170,anchor 0.50
+d,"pass-vs-fail accuracy, lineage-matched, target problem","gate17 (7B, 5,808 problems) and gate13 ref_frozen",yes,0.50000,0.5680,0.5550,0.5810,0.6520,0.6390,0.6640,,anchor 0.50
+d,"pass-vs-fail accuracy, lineage-matched, unrelated problem","gate13 shuffled level 3 (full model, ref_frozen)",yes,0.50000,0.4920,0.4780,0.5050,0.5960,0.5870,0.6060,,anchor 0.50

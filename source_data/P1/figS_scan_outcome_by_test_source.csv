@@ -1,0 +1,8 @@
+test_source,alternatives,binder,partial binder,non-binder
+generated,15753787,0.2202,0.2082,0.5717
+generated+strengthened,32124972,0.2450,0.2075,0.5475
+public,407153,0.3044,0.1621,0.5335
+public+private,1798458,0.2948,0.2975,0.4077
+public+private+strengthened,5603752,0.3120,0.2847,0.4034
+unlabelled,6144865,0.2629,0.2099,0.5272
+unlabelled+strengthened,16351350,0.2532,0.2141,0.5328

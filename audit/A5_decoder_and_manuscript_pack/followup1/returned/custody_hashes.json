@@ -1,0 +1,3906 @@
+[
+  {
+    "manifest": "HASHES.txt",
+    "line": 1,
+    "path": "./HASHES_SCRIPTS.txt",
+    "expected": "c7ef9cf0b2d40bd119beccf4abb49ac30ae51a04f3d6b856a8d32280cae1b2d0",
+    "found": "c7ef9cf0b2d40bd119beccf4abb49ac30ae51a04f3d6b856a8d32280cae1b2d0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 2,
+    "path": "./fu1/E_strata.json",
+    "expected": "03282579b8b626a1ad98ebb656223e93f155930219782a142e0a9d43ddcf6cfb",
+    "found": "03282579b8b626a1ad98ebb656223e93f155930219782a142e0a9d43ddcf6cfb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 3,
+    "path": "./fu1/fig9_numbers.json",
+    "expected": "2b2bef6740d8a2e81e856275073da6624d5165836684cf3860077c30d7d1fb6a",
+    "found": "2b2bef6740d8a2e81e856275073da6624d5165836684cf3860077c30d7d1fb6a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 4,
+    "path": "./fu1/fig9_numbers.md",
+    "expected": "19c3b6e6ea60e08e9685c583c5e133d8dfdae864912af701a099a5bf6ff383b3",
+    "found": "19c3b6e6ea60e08e9685c583c5e133d8dfdae864912af701a099a5bf6ff383b3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 5,
+    "path": "./fu1/frontier/cal_claude-opus-5-5.log",
+    "expected": "2abce078b2f3aa7f5a715ae62d2cd5f10b76301734ddc2e0fc2c34a52f52f0e5",
+    "found": "2abce078b2f3aa7f5a715ae62d2cd5f10b76301734ddc2e0fc2c34a52f52f0e5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 6,
+    "path": "./fu1/frontier/cal_claude-opus-5-5/batch_ids.json",
+    "expected": "45955814a365b50e63dd7624ab72a69a8e94bdb659236f5224946ab411c44c1d",
+    "found": "45955814a365b50e63dd7624ab72a69a8e94bdb659236f5224946ab411c44c1d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 7,
+    "path": "./fu1/frontier/cal_claude-opus-5-5/gen_frontier_claude-opus-5-5_s0_0.jsonl",
+    "expected": "864300943829def8d335ac676756e414ddfa91e910d229d75e0c6210a498ef7b",
+    "found": "864300943829def8d335ac676756e414ddfa91e910d229d75e0c6210a498ef7b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 8,
+    "path": "./fu1/frontier/cal_claude-opus-5-5/requests.json",
+    "expected": "0226f04296d2ea7e03f1ffff3adb25e33dfe0352181adef86798f7c364fdc7e3",
+    "found": "0226f04296d2ea7e03f1ffff3adb25e33dfe0352181adef86798f7c364fdc7e3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 9,
+    "path": "./fu1/frontier/cal_claude-opus-5-5/results.jsonl",
+    "expected": "0e9a65078b221cd3e3bdbb85a0b9903f240fd57583504ff91235759f63fa2ebc",
+    "found": "0e9a65078b221cd3e3bdbb85a0b9903f240fd57583504ff91235759f63fa2ebc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 10,
+    "path": "./fu1/frontier/cal_claude-sonnet-5-5.log",
+    "expected": "6fad48999a64b12cd41bdee9a85c6036638d5b83ac9969f2e0ee5bf9dfcf69e6",
+    "found": "6fad48999a64b12cd41bdee9a85c6036638d5b83ac9969f2e0ee5bf9dfcf69e6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 11,
+    "path": "./fu1/frontier/cal_claude-sonnet-5-5/batch_ids.json",
+    "expected": "caa50cf12359338b9c52eeb19c4773c1a8487d5963b91485a0165b062ebbe07c",
+    "found": "caa50cf12359338b9c52eeb19c4773c1a8487d5963b91485a0165b062ebbe07c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 12,
+    "path": "./fu1/frontier/cal_claude-sonnet-5-5/gen_frontier_claude-sonnet-5-5_s0_0.jsonl",
+    "expected": "1b0db235c09a0a969e8773e0c03bb95801074e86652d677d676d5d3a5387fe04",
+    "found": "1b0db235c09a0a969e8773e0c03bb95801074e86652d677d676d5d3a5387fe04",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 13,
+    "path": "./fu1/frontier/cal_claude-sonnet-5-5/requests.json",
+    "expected": "0226f04296d2ea7e03f1ffff3adb25e33dfe0352181adef86798f7c364fdc7e3",
+    "found": "0226f04296d2ea7e03f1ffff3adb25e33dfe0352181adef86798f7c364fdc7e3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 14,
+    "path": "./fu1/frontier/cal_claude-sonnet-5-5/results.jsonl",
+    "expected": "43b055d21e11d7251357427417bd0ecf77fc34b41ea24c78f064797d14b43485",
+    "found": "43b055d21e11d7251357427417bd0ecf77fc34b41ea24c78f064797d14b43485",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 15,
+    "path": "./fu1/frontier/full_claude-opus-5-5.log",
+    "expected": "f56114739de8e84d4e9e7f0c395ae2736f519ab3e5606634e051dd51d560063d",
+    "found": "f56114739de8e84d4e9e7f0c395ae2736f519ab3e5606634e051dd51d560063d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 16,
+    "path": "./fu1/frontier/full_claude-opus-5-5/batch_ids.json",
+    "expected": "8e2ccb2068b0c422fdbd046f5cc8278cc9847c77c19f53869bca92840f7c294c",
+    "found": "8e2ccb2068b0c422fdbd046f5cc8278cc9847c77c19f53869bca92840f7c294c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 17,
+    "path": "./fu1/frontier/full_claude-opus-5-5/gen_frontier_claude-opus-5-5_s0_0.jsonl",
+    "expected": "7a3f85dd81ed36b6d35526b9c9c550e677fb0ec88ff8be63cc892eb0a8e467bc",
+    "found": "7a3f85dd81ed36b6d35526b9c9c550e677fb0ec88ff8be63cc892eb0a8e467bc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 18,
+    "path": "./fu1/frontier/full_claude-opus-5-5/requests.json",
+    "expected": "e38abda613b16ccff44019699a912edc20a720f98f1e8740f8a9bd9c0c87f5d2",
+    "found": "e38abda613b16ccff44019699a912edc20a720f98f1e8740f8a9bd9c0c87f5d2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 19,
+    "path": "./fu1/frontier/full_claude-opus-5-5/results.jsonl",
+    "expected": "6c3b3862120c059d2e5752be7a0d62ce5cbc21bfba92a2abfd14e16380787d73",
+    "found": "6c3b3862120c059d2e5752be7a0d62ce5cbc21bfba92a2abfd14e16380787d73",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 20,
+    "path": "./fu1/frontier/full_claude-sonnet-5-5.log",
+    "expected": "38ea235efe33a072acc789ff2baf9c18fb43843757383d7853bb9f3ae616673f",
+    "found": "38ea235efe33a072acc789ff2baf9c18fb43843757383d7853bb9f3ae616673f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 21,
+    "path": "./fu1/frontier/full_claude-sonnet-5-5/batch_ids.json",
+    "expected": "8587f43e715e59aa2f624195083510673f4ac09672ade51cb9fead2edc223f32",
+    "found": "8587f43e715e59aa2f624195083510673f4ac09672ade51cb9fead2edc223f32",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 22,
+    "path": "./fu1/frontier/full_claude-sonnet-5-5/gen_frontier_claude-sonnet-5-5_s0_0.jsonl",
+    "expected": "534bc73564c1a2e22ffe1ab150decad4293fa8abaaae31fcb0d062b3fd59f3df",
+    "found": "534bc73564c1a2e22ffe1ab150decad4293fa8abaaae31fcb0d062b3fd59f3df",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 23,
+    "path": "./fu1/frontier/full_claude-sonnet-5-5/requests.json",
+    "expected": "e38abda613b16ccff44019699a912edc20a720f98f1e8740f8a9bd9c0c87f5d2",
+    "found": "e38abda613b16ccff44019699a912edc20a720f98f1e8740f8a9bd9c0c87f5d2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 24,
+    "path": "./fu1/frontier/full_claude-sonnet-5-5/results.jsonl",
+    "expected": "671ef34a6b98c7b09a4bdc698a0e1e82c9b4a77da11c9e2935dba230223d2605",
+    "found": "671ef34a6b98c7b09a4bdc698a0e1e82c9b4a77da11c9e2935dba230223d2605",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 25,
+    "path": "./fu1/frontier/verdicts/opus/verdicts_s0.jsonl",
+    "expected": "d6a1ed7922472177e358702fa794f94eaaa2baffadd8c30447062468e4c49813",
+    "found": "d6a1ed7922472177e358702fa794f94eaaa2baffadd8c30447062468e4c49813",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 26,
+    "path": "./fu1/frontier/verdicts/sonnet/verdicts_s0.jsonl",
+    "expected": "7f9e8f1fd82133d452ec007bb7c865e9bc9a8b8dc438fdc303d6f2b1b52520b2",
+    "found": "7f9e8f1fd82133d452ec007bb7c865e9bc9a8b8dc438fdc303d6f2b1b52520b2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 27,
+    "path": "./fu1/frontier_comparison.json",
+    "expected": "f7bca3eef57911073efffb9f9d8f5b13261da5ebfdec4f4623006b0af24a1d4d",
+    "found": "f7bca3eef57911073efffb9f9d8f5b13261da5ebfdec4f4623006b0af24a1d4d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 28,
+    "path": "./fu1/llm_comparison.json",
+    "expected": "afe15fb4a61271af6553a276eff6716360eda7f151146b7f46aad2e8dd09dd58",
+    "found": "afe15fb4a61271af6553a276eff6716360eda7f151146b7f46aad2e8dd09dd58",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 29,
+    "path": "./fu1/partB_decoder_scaling.json",
+    "expected": "dbc8ad082d8892077ac1150d3744095f4673a18fa1dbf2a765233f3287928d3e",
+    "found": "dbc8ad082d8892077ac1150d3744095f4673a18fa1dbf2a765233f3287928d3e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 30,
+    "path": "./fu1/partB_size_axis.json",
+    "expected": "2c3901864dfa99720b4815e685c787271caf45cca05e0e7576646286c7a8e347",
+    "found": "2c3901864dfa99720b4815e685c787271caf45cca05e0e7576646286c7a8e347",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 31,
+    "path": "./fu1/partB_training_counts.json",
+    "expected": "4c24041bddf43d9a11815a8839b1d1a8947c6f4f1ed4fe3eda3b672f00a4c45c",
+    "found": "4c24041bddf43d9a11815a8839b1d1a8947c6f4f1ed4fe3eda3b672f00a4c45c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 32,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_00.json",
+    "expected": "8f6f5e8c87852aa7ed838af29bfa16965e1ad78f9f936519a2cb39f2751d8588",
+    "found": "8f6f5e8c87852aa7ed838af29bfa16965e1ad78f9f936519a2cb39f2751d8588",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 33,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_01.json",
+    "expected": "4aa395019c15d56301a1431890716a115913f2fffc38aaa1e74017223fe3f8f6",
+    "found": "4aa395019c15d56301a1431890716a115913f2fffc38aaa1e74017223fe3f8f6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 34,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_02.json",
+    "expected": "a4f3cd77c5c7a569285454bdff86110d8e1df53b9cfe16e81cbbf2d8651825c7",
+    "found": "a4f3cd77c5c7a569285454bdff86110d8e1df53b9cfe16e81cbbf2d8651825c7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 35,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_03.json",
+    "expected": "cba88bcdc206cc2b6c8eee903c60062048df382e78bd5dd42ea3dae97d167c85",
+    "found": "cba88bcdc206cc2b6c8eee903c60062048df382e78bd5dd42ea3dae97d167c85",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 36,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_04.json",
+    "expected": "70ed76793ecc5b204dd19b0d5c05895813d512dde11200635cc4d789d3a8b2e7",
+    "found": "70ed76793ecc5b204dd19b0d5c05895813d512dde11200635cc4d789d3a8b2e7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 37,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_05.json",
+    "expected": "8c631d160b2d3ddbec9535e2a10c22420eb07d652aa985007ab9a2e466e31790",
+    "found": "8c631d160b2d3ddbec9535e2a10c22420eb07d652aa985007ab9a2e466e31790",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 38,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_06.json",
+    "expected": "91fa2c1a4151e794922c76e55204b09e62c69ae6cef7be8b24c955e35c5931d3",
+    "found": "91fa2c1a4151e794922c76e55204b09e62c69ae6cef7be8b24c955e35c5931d3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 39,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_07.json",
+    "expected": "219125addb4d853d93bb3697be00b644bdd8ada8e3e46c5714c2fd3338f2b7ec",
+    "found": "219125addb4d853d93bb3697be00b644bdd8ada8e3e46c5714c2fd3338f2b7ec",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 40,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_08.json",
+    "expected": "509d3ff3d9ca0d4f59b8116f75d30fadc5b280ffef423d8dcb4f27f5fa1b3f3b",
+    "found": "509d3ff3d9ca0d4f59b8116f75d30fadc5b280ffef423d8dcb4f27f5fa1b3f3b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 41,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_09.json",
+    "expected": "94b7304cc844ce8966b82b58160acf642837a7d7a82e5511887b957f927038cb",
+    "found": "94b7304cc844ce8966b82b58160acf642837a7d7a82e5511887b957f927038cb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 42,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_10.json",
+    "expected": "5bcf3a3bf285415c1e83df0a48a6705b71aa4f46a50b33b4fe83f17ae16ad1d9",
+    "found": "5bcf3a3bf285415c1e83df0a48a6705b71aa4f46a50b33b4fe83f17ae16ad1d9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 43,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_11.json",
+    "expected": "859d9635677c8358e82976a7dcc14ea600fe12733757a45fb2fb658fcfcf304f",
+    "found": "859d9635677c8358e82976a7dcc14ea600fe12733757a45fb2fb658fcfcf304f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 44,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s0_12.json",
+    "expected": "eb099ecc7c746ba15c24ee084b15698096029eee8e70d744a7facddbd813b62c",
+    "found": "eb099ecc7c746ba15c24ee084b15698096029eee8e70d744a7facddbd813b62c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 45,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_00.json",
+    "expected": "143a3328c7728fd100974bce7c71abdb59f8b80e372f17f8c0a60e04c54ca448",
+    "found": "143a3328c7728fd100974bce7c71abdb59f8b80e372f17f8c0a60e04c54ca448",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 46,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_01.json",
+    "expected": "c9906e90fccd59ede5a71c7c4cfdc50d893f326f7f172b7cf7e137018622e157",
+    "found": "c9906e90fccd59ede5a71c7c4cfdc50d893f326f7f172b7cf7e137018622e157",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 47,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_02.json",
+    "expected": "1d4e6725c383c7658a847a4ccba88b2fc24f04c82f150cc39958e2972811b949",
+    "found": "1d4e6725c383c7658a847a4ccba88b2fc24f04c82f150cc39958e2972811b949",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 48,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_03.json",
+    "expected": "8010b1b288dce9723bc9b95db7972e7bf0818fa4e380f08958dae296f57f6af9",
+    "found": "8010b1b288dce9723bc9b95db7972e7bf0818fa4e380f08958dae296f57f6af9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 49,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_04.json",
+    "expected": "b7ed381dd4ca424a91e6c8ceaa983d05598e4896ab4f60213ef5aab5b025b7a2",
+    "found": "b7ed381dd4ca424a91e6c8ceaa983d05598e4896ab4f60213ef5aab5b025b7a2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 50,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_05.json",
+    "expected": "11d7013136353f9c224a8a64fb0769f1079050578f6eae4fb631dd4a307175eb",
+    "found": "11d7013136353f9c224a8a64fb0769f1079050578f6eae4fb631dd4a307175eb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 51,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_06.json",
+    "expected": "141118c2d6e184260aaf417d9de210588875fdd68ead1caa83aba99238a2f5ec",
+    "found": "141118c2d6e184260aaf417d9de210588875fdd68ead1caa83aba99238a2f5ec",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 52,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_07.json",
+    "expected": "58d5fddf1b9afac86866396e6039a968c4ad5587857c14eaae839c8e23570918",
+    "found": "58d5fddf1b9afac86866396e6039a968c4ad5587857c14eaae839c8e23570918",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 53,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_08.json",
+    "expected": "d6e584198081dfa1b90131c3b0524631919b26fc15fa9b72517210b414c42342",
+    "found": "d6e584198081dfa1b90131c3b0524631919b26fc15fa9b72517210b414c42342",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 54,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_09.json",
+    "expected": "9ae12746d183418cc7633e117e10ee50e3ae612d9650d578970a6599212968d8",
+    "found": "9ae12746d183418cc7633e117e10ee50e3ae612d9650d578970a6599212968d8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 55,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_10.json",
+    "expected": "dd887d6da718a076bba59bff9ac6c9478cf4b7d81d7b61e008df0febf08bf9ed",
+    "found": "dd887d6da718a076bba59bff9ac6c9478cf4b7d81d7b61e008df0febf08bf9ed",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 56,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_11.json",
+    "expected": "151fae546da2a363628d185719b28289c5c8b6279506b323203f8386f8533aac",
+    "found": "151fae546da2a363628d185719b28289c5c8b6279506b323203f8386f8533aac",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 57,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s1_12.json",
+    "expected": "544beee0ee547b6168023ec21602c91f5658753cf3143e25a3889e5c77300bec",
+    "found": "544beee0ee547b6168023ec21602c91f5658753cf3143e25a3889e5c77300bec",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 58,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_00.json",
+    "expected": "dd03c9d869018ea03098e850b29810098dc52ba996d88dc3aea1e4a79affb615",
+    "found": "dd03c9d869018ea03098e850b29810098dc52ba996d88dc3aea1e4a79affb615",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 59,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_01.json",
+    "expected": "a79435f61b0e415cee31dc8c82250ee04016ee8ff7258e4004495d64e69886c4",
+    "found": "a79435f61b0e415cee31dc8c82250ee04016ee8ff7258e4004495d64e69886c4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 60,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_02.json",
+    "expected": "d5527ed39004e351e4bc250e436a8fa2f46b2fae5b854dac03402e5fe1136453",
+    "found": "d5527ed39004e351e4bc250e436a8fa2f46b2fae5b854dac03402e5fe1136453",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 61,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_03.json",
+    "expected": "ba9e471ec238f3807b1da2bc3d4e8e0cff1f2e44e570173c952f340d34c86bc9",
+    "found": "ba9e471ec238f3807b1da2bc3d4e8e0cff1f2e44e570173c952f340d34c86bc9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 62,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_04.json",
+    "expected": "0d9ea26da0a4d96fac2d0a67f13e6b86d6811f33c2913a40cdfc43590b9a664b",
+    "found": "0d9ea26da0a4d96fac2d0a67f13e6b86d6811f33c2913a40cdfc43590b9a664b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 63,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_05.json",
+    "expected": "aac2fc689ff0537f8a6ceefce29c97c3f2be1065e115df5d78c83abf5f8cbe3d",
+    "found": "aac2fc689ff0537f8a6ceefce29c97c3f2be1065e115df5d78c83abf5f8cbe3d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 64,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_06.json",
+    "expected": "d733b534eecbdcb230b56886ad461d9adce691584c54bf96a61a61e30f3e0b3c",
+    "found": "d733b534eecbdcb230b56886ad461d9adce691584c54bf96a61a61e30f3e0b3c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 65,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_07.json",
+    "expected": "f291d454f9df375969ca90359a86062eec51d77c4940e66b06fcaa4b6b570dc2",
+    "found": "f291d454f9df375969ca90359a86062eec51d77c4940e66b06fcaa4b6b570dc2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 66,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_08.json",
+    "expected": "e093e3ab31b1972d371445fff1b8f1546fd65d0bb5408bbc4374a59c4b7e7633",
+    "found": "e093e3ab31b1972d371445fff1b8f1546fd65d0bb5408bbc4374a59c4b7e7633",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 67,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_09.json",
+    "expected": "dcecb7a4b75b627761a260fb83b78992f51ef9b061c0390c4f39e44a7d67e43c",
+    "found": "dcecb7a4b75b627761a260fb83b78992f51ef9b061c0390c4f39e44a7d67e43c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 68,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_10.json",
+    "expected": "be80bfb6a6b9adbcf81947ecb29a84268beb38a30c5c1193adf1c6d4dadfe76e",
+    "found": "be80bfb6a6b9adbcf81947ecb29a84268beb38a30c5c1193adf1c6d4dadfe76e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 69,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_11.json",
+    "expected": "aaf15227f7e67dfe8d523ccfab69cdad3523b4d5ecd5ae8f95c936a900218ff4",
+    "found": "aaf15227f7e67dfe8d523ccfab69cdad3523b4d5ecd5ae8f95c936a900218ff4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 70,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s2_12.json",
+    "expected": "3d648770a9e739e809053bf5f9066b8ff320184c13f871872c6f828a2b693730",
+    "found": "3d648770a9e739e809053bf5f9066b8ff320184c13f871872c6f828a2b693730",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 71,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_00.json",
+    "expected": "a262af194fb277d3695b53ddc95490c9cc223a9d607537b589c44e627eee8f9b",
+    "found": "a262af194fb277d3695b53ddc95490c9cc223a9d607537b589c44e627eee8f9b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 72,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_01.json",
+    "expected": "6ce24b353b88ac901445e1c35d6aa1c49a787616bb2805ab3678e413ae4e10b3",
+    "found": "6ce24b353b88ac901445e1c35d6aa1c49a787616bb2805ab3678e413ae4e10b3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 73,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_02.json",
+    "expected": "4d6675ce2773be6584a582d0d5e75db9a9c4118068fced9af14475e569a91803",
+    "found": "4d6675ce2773be6584a582d0d5e75db9a9c4118068fced9af14475e569a91803",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 74,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_03.json",
+    "expected": "958e618875982f7c6930c88ac216dae3409f28e833be4b4813d81623fcb8aa1a",
+    "found": "958e618875982f7c6930c88ac216dae3409f28e833be4b4813d81623fcb8aa1a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 75,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_04.json",
+    "expected": "b6d17ec5a32c3af66ee03d22793b4696748805b3395482c036ea7e81d5f5f2c9",
+    "found": "b6d17ec5a32c3af66ee03d22793b4696748805b3395482c036ea7e81d5f5f2c9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 76,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_05.json",
+    "expected": "84e8564b7ff006a3c347265a6d1333e5f0e02d5bff6143cabedf3476772ca8bd",
+    "found": "84e8564b7ff006a3c347265a6d1333e5f0e02d5bff6143cabedf3476772ca8bd",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 77,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_06.json",
+    "expected": "7bb7223ec6e80dd28b3da3da4132f9b4a38f6992803a986f4f136afe35b22c1b",
+    "found": "7bb7223ec6e80dd28b3da3da4132f9b4a38f6992803a986f4f136afe35b22c1b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 78,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_07.json",
+    "expected": "2abd500516abec2228bf8ad5aa2ca9ac0b37ea8f8a395ddd505ea66fc3a7d0ee",
+    "found": "2abd500516abec2228bf8ad5aa2ca9ac0b37ea8f8a395ddd505ea66fc3a7d0ee",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 79,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_08.json",
+    "expected": "510e1deb2d36a50aae3793b59a27e90437b56a98fe8fb322f4e64ef266059534",
+    "found": "510e1deb2d36a50aae3793b59a27e90437b56a98fe8fb322f4e64ef266059534",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 80,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_09.json",
+    "expected": "99fdbae6266312aa8a732eef5409a34f9db273565e1d5396d5b3a0bbb7e82f9e",
+    "found": "99fdbae6266312aa8a732eef5409a34f9db273565e1d5396d5b3a0bbb7e82f9e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 81,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_10.json",
+    "expected": "a8d4af1c486854e3e3023b8d6a1c824b237fc647ff4f57873b97391db057b7be",
+    "found": "a8d4af1c486854e3e3023b8d6a1c824b237fc647ff4f57873b97391db057b7be",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 82,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_11.json",
+    "expected": "ce1b7a38643000e9cb5df383b3f5d891d280c35cef257ad9b041aadc38cfc860",
+    "found": "ce1b7a38643000e9cb5df383b3f5d891d280c35cef257ad9b041aadc38cfc860",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 83,
+    "path": "./fu1/qwen_match/done/qwen7b_T08_s3_12.json",
+    "expected": "0634b955b011403c0d5190a642a2a04009a621a9760a42f3b468d6f5af9ea668",
+    "found": "0634b955b011403c0d5190a642a2a04009a621a9760a42f3b468d6f5af9ea668",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 84,
+    "path": "./fu1/qwen_match/gen_qwen7b_s0.jsonl",
+    "expected": "e2e564c93f190dbf392270afe19d477129cab8a8a15087181e8600d46b4ca2ed",
+    "found": "e2e564c93f190dbf392270afe19d477129cab8a8a15087181e8600d46b4ca2ed",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 85,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_00.jsonl",
+    "expected": "e2ed91bc880f1f089efaaf4155a8cb11a6347d4cdda5e49e94c3d6c0fbf1aeaa",
+    "found": "e2ed91bc880f1f089efaaf4155a8cb11a6347d4cdda5e49e94c3d6c0fbf1aeaa",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 86,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_01.jsonl",
+    "expected": "06746f142e097044465077fc826942d3fadc928805f0c944eb10d98d0d8e84f1",
+    "found": "06746f142e097044465077fc826942d3fadc928805f0c944eb10d98d0d8e84f1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 87,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_02.jsonl",
+    "expected": "014c32e82ba940abdfac53ca5e65312e1d2ac171d9cb1f58ae3115bc775f61d2",
+    "found": "014c32e82ba940abdfac53ca5e65312e1d2ac171d9cb1f58ae3115bc775f61d2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 88,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_03.jsonl",
+    "expected": "03b54a6fb9660dae71f3fb7fffe4e3a5ce1a4d766b288df02d3b75a6dee66cc3",
+    "found": "03b54a6fb9660dae71f3fb7fffe4e3a5ce1a4d766b288df02d3b75a6dee66cc3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 89,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_04.jsonl",
+    "expected": "9b819bc08356493b8c2fa595d3d485f03f7fa8c96e470a38d8c95b51066ed36a",
+    "found": "9b819bc08356493b8c2fa595d3d485f03f7fa8c96e470a38d8c95b51066ed36a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 90,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_05.jsonl",
+    "expected": "91129308515fbe9ef9643497296d4156fdd73e1cb001fc5f77ec0c637409a6cf",
+    "found": "91129308515fbe9ef9643497296d4156fdd73e1cb001fc5f77ec0c637409a6cf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 91,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_06.jsonl",
+    "expected": "f49ad6ac05d836ea5a152fc4985eaf9a84b88aab32bccf2c3eb72859ff363227",
+    "found": "f49ad6ac05d836ea5a152fc4985eaf9a84b88aab32bccf2c3eb72859ff363227",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 92,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_07.jsonl",
+    "expected": "85764532c38073a5dee9af6667ff34074dfeadda3164ca30d4bdb303906847fc",
+    "found": "85764532c38073a5dee9af6667ff34074dfeadda3164ca30d4bdb303906847fc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 93,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_08.jsonl",
+    "expected": "a0ce7423bcd1ae13453abef02d169621a4ee442a850cd8bdec3f920201bbf4af",
+    "found": "a0ce7423bcd1ae13453abef02d169621a4ee442a850cd8bdec3f920201bbf4af",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 94,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_09.jsonl",
+    "expected": "1c0fdaea56cad5a5d50653c132b9718c80e4dbf80c6d5e4759848eacb62cc4a0",
+    "found": "1c0fdaea56cad5a5d50653c132b9718c80e4dbf80c6d5e4759848eacb62cc4a0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 95,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_10.jsonl",
+    "expected": "cdf961f5070da9f19fb2bc99a7be9567ac43fd53ebe35bff405744c4453fee65",
+    "found": "cdf961f5070da9f19fb2bc99a7be9567ac43fd53ebe35bff405744c4453fee65",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 96,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_11.jsonl",
+    "expected": "3fb2bf9bfcd3928616e6feb10ac7f758ba8cb397c5cf21ced34b2eec01892b15",
+    "found": "3fb2bf9bfcd3928616e6feb10ac7f758ba8cb397c5cf21ced34b2eec01892b15",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 97,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s0_12.jsonl",
+    "expected": "a0fb2e8c029a0b159eceb98b255e65342a5fa8121577ace6bc794c536a9faf4b",
+    "found": "a0fb2e8c029a0b159eceb98b255e65342a5fa8121577ace6bc794c536a9faf4b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 98,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_00.jsonl",
+    "expected": "87910596d87d695e11a4eca77de5fe09c30ef6c894ad77b6fc044a74a291bf53",
+    "found": "87910596d87d695e11a4eca77de5fe09c30ef6c894ad77b6fc044a74a291bf53",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 99,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_01.jsonl",
+    "expected": "8b9560547e11b5a38a11bfc6d3f4cdf4930bde138225f7d295c7b95b60ffd941",
+    "found": "8b9560547e11b5a38a11bfc6d3f4cdf4930bde138225f7d295c7b95b60ffd941",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 100,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_02.jsonl",
+    "expected": "0a41095e14fb43cb621fc7502c60a6f17fbef163a5cf78723c94e2b61b89b049",
+    "found": "0a41095e14fb43cb621fc7502c60a6f17fbef163a5cf78723c94e2b61b89b049",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 101,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_03.jsonl",
+    "expected": "6a8767377d4db48ae08b1efe316e197998f39943857d9c43998477be99b2b15d",
+    "found": "6a8767377d4db48ae08b1efe316e197998f39943857d9c43998477be99b2b15d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 102,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_04.jsonl",
+    "expected": "7eb75b3cba0284f23b2fc592a99580b837f0fab54cf9922736b0630aa120ae64",
+    "found": "7eb75b3cba0284f23b2fc592a99580b837f0fab54cf9922736b0630aa120ae64",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 103,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_05.jsonl",
+    "expected": "df8968468d18d0ff7dad7882b053d959d89de0687555c9c5d5b15c60a22f1888",
+    "found": "df8968468d18d0ff7dad7882b053d959d89de0687555c9c5d5b15c60a22f1888",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 104,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_06.jsonl",
+    "expected": "83d4061ba10602379f705e8d903a9acba560978a3e79969280a269316cdc894f",
+    "found": "83d4061ba10602379f705e8d903a9acba560978a3e79969280a269316cdc894f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 105,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_07.jsonl",
+    "expected": "608fd0511b828ec4cf038deef719ed1cfc4a68c9b45ff8c6068785c48267887d",
+    "found": "608fd0511b828ec4cf038deef719ed1cfc4a68c9b45ff8c6068785c48267887d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 106,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_08.jsonl",
+    "expected": "b0a32ddde48758378335a80561615dd2b50ef4d84129d2b82b0cd1dcb3b3b10d",
+    "found": "b0a32ddde48758378335a80561615dd2b50ef4d84129d2b82b0cd1dcb3b3b10d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 107,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_09.jsonl",
+    "expected": "60a0eda9954563108f5eedfd1ba1f38909d8500771a6b7190d7305d588e3c051",
+    "found": "60a0eda9954563108f5eedfd1ba1f38909d8500771a6b7190d7305d588e3c051",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 108,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_10.jsonl",
+    "expected": "5c0a29c10fc04ccc344a808b390a48a29d536b71cffbe73c526d5f90a47ffd5a",
+    "found": "5c0a29c10fc04ccc344a808b390a48a29d536b71cffbe73c526d5f90a47ffd5a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 109,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_11.jsonl",
+    "expected": "9c3a2ce7a9da2f54b5294ecd8d5fea0677eb17eca8cf19ec81a3b8bd680ac2c3",
+    "found": "9c3a2ce7a9da2f54b5294ecd8d5fea0677eb17eca8cf19ec81a3b8bd680ac2c3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 110,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s1_12.jsonl",
+    "expected": "6937acaf400876e72f60b759066dc783501f5332e14d5e31ace3b0ceadfd25fc",
+    "found": "6937acaf400876e72f60b759066dc783501f5332e14d5e31ace3b0ceadfd25fc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 111,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_00.jsonl",
+    "expected": "e6ab704f86bc935dd1254166422afb31c8797b6b93f1de6236551e47f80046fd",
+    "found": "e6ab704f86bc935dd1254166422afb31c8797b6b93f1de6236551e47f80046fd",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 112,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_01.jsonl",
+    "expected": "33ab825608eb00ce0d073c3cdf95abb5aa95f948192c24ec24b254e1f43b1348",
+    "found": "33ab825608eb00ce0d073c3cdf95abb5aa95f948192c24ec24b254e1f43b1348",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 113,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_02.jsonl",
+    "expected": "de99ef20e1ceaf3e11ad656fb92fc16810b67ab298e057f3339f4c73ba32ebac",
+    "found": "de99ef20e1ceaf3e11ad656fb92fc16810b67ab298e057f3339f4c73ba32ebac",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 114,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_03.jsonl",
+    "expected": "390184282c254e4adb48e32d76d0eb25b444c0b6af45845f87d0c865e090cfe6",
+    "found": "390184282c254e4adb48e32d76d0eb25b444c0b6af45845f87d0c865e090cfe6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 115,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_04.jsonl",
+    "expected": "aef813433a28aa41b9603d746b1694991abdbb996d5273890ba40ae2eeeb38de",
+    "found": "aef813433a28aa41b9603d746b1694991abdbb996d5273890ba40ae2eeeb38de",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 116,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_05.jsonl",
+    "expected": "a126604402ecb0a0ec99262dc76b89c09fc096ab7f1fab210885edd4c13be8c8",
+    "found": "a126604402ecb0a0ec99262dc76b89c09fc096ab7f1fab210885edd4c13be8c8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 117,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_06.jsonl",
+    "expected": "220626533c2238e3fa6a6b63136d8e9d69035e12cca95d599b02fb8c80b171ee",
+    "found": "220626533c2238e3fa6a6b63136d8e9d69035e12cca95d599b02fb8c80b171ee",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 118,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_07.jsonl",
+    "expected": "5d6ae851edd6c52546e2c89eac8c92dc9ef2152db2c4136ebb20f149ffe73bb2",
+    "found": "5d6ae851edd6c52546e2c89eac8c92dc9ef2152db2c4136ebb20f149ffe73bb2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 119,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_08.jsonl",
+    "expected": "2cccdc96c6429541d5d6fef96a1ae8b5e9a3707bd852c6bb2388806938f8df20",
+    "found": "2cccdc96c6429541d5d6fef96a1ae8b5e9a3707bd852c6bb2388806938f8df20",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 120,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_09.jsonl",
+    "expected": "42cbc1b77f12447b41e56d48e7324eac651c734d53a6a2004070deae041f017a",
+    "found": "42cbc1b77f12447b41e56d48e7324eac651c734d53a6a2004070deae041f017a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 121,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_10.jsonl",
+    "expected": "76150c6c39cfbcc32f0a92034dc5a031c96445ef20742825539d914dc07e3952",
+    "found": "76150c6c39cfbcc32f0a92034dc5a031c96445ef20742825539d914dc07e3952",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 122,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_11.jsonl",
+    "expected": "e6cff42cabea8e24046b6a92fe025b358728eabec922c30b1a4b89974d2abd9a",
+    "found": "e6cff42cabea8e24046b6a92fe025b358728eabec922c30b1a4b89974d2abd9a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 123,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s2_12.jsonl",
+    "expected": "988b71bf75e73a5195ec240f7deff1610b5b1014e80c40a15434a2465742197c",
+    "found": "988b71bf75e73a5195ec240f7deff1610b5b1014e80c40a15434a2465742197c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 124,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_00.jsonl",
+    "expected": "c44b119139db73229e94f42626e44710288f2237aaf86d29cc36fc5eaecff67f",
+    "found": "c44b119139db73229e94f42626e44710288f2237aaf86d29cc36fc5eaecff67f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 125,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_01.jsonl",
+    "expected": "fcbf09172b9fd88d81718678bc2e573bc6b2f14dc55e07e97370be96786dc228",
+    "found": "fcbf09172b9fd88d81718678bc2e573bc6b2f14dc55e07e97370be96786dc228",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 126,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_02.jsonl",
+    "expected": "0807de9174b00595c84e63d4b40458a3602f4ffaaf23d14348c7a700648a534d",
+    "found": "0807de9174b00595c84e63d4b40458a3602f4ffaaf23d14348c7a700648a534d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 127,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_03.jsonl",
+    "expected": "ededaa9591de8be8f6a51aa9acc586bbae23f58fe68f9e90fe0dd3540d4374a5",
+    "found": "ededaa9591de8be8f6a51aa9acc586bbae23f58fe68f9e90fe0dd3540d4374a5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 128,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_04.jsonl",
+    "expected": "913a7172aab8447191c7292f3babb0d9ccf3f451c102dfebde29316f1b55faf2",
+    "found": "913a7172aab8447191c7292f3babb0d9ccf3f451c102dfebde29316f1b55faf2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 129,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_05.jsonl",
+    "expected": "93a284441670675dac61a49766167d9abf73ebd9d0492c6b9d656c649c5779a4",
+    "found": "93a284441670675dac61a49766167d9abf73ebd9d0492c6b9d656c649c5779a4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 130,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_06.jsonl",
+    "expected": "4b1b3af9c7d9752199cb11274abb6b02865a969ed5394b3ca84247e738f40e6f",
+    "found": "4b1b3af9c7d9752199cb11274abb6b02865a969ed5394b3ca84247e738f40e6f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 131,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_07.jsonl",
+    "expected": "54ba44ad895c65a4cbe8ed2fc21b2952c326a3088efb3861bd05426aa8af895f",
+    "found": "54ba44ad895c65a4cbe8ed2fc21b2952c326a3088efb3861bd05426aa8af895f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 132,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_08.jsonl",
+    "expected": "c5d30d5b30122d9011c977885829b51bcee401d8ecb91274505dc0c90b431dd5",
+    "found": "c5d30d5b30122d9011c977885829b51bcee401d8ecb91274505dc0c90b431dd5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 133,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_09.jsonl",
+    "expected": "977143fc1cdb9ca41e8e925ed9a9749dfb60509132c985665ed72acab6c6d9d9",
+    "found": "977143fc1cdb9ca41e8e925ed9a9749dfb60509132c985665ed72acab6c6d9d9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 134,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_10.jsonl",
+    "expected": "dd0dd93c54a1981fc6a0d2ff3af675abf33edc70d8f09e7c4b1c25a52ec0fdda",
+    "found": "dd0dd93c54a1981fc6a0d2ff3af675abf33edc70d8f09e7c4b1c25a52ec0fdda",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 135,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_11.jsonl",
+    "expected": "ebe5f9db148f935158105d053d20309445075506b5bd7a0152fc4a6b4ac6eba4",
+    "found": "ebe5f9db148f935158105d053d20309445075506b5bd7a0152fc4a6b4ac6eba4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 136,
+    "path": "./fu1/qwen_match/out/qwen7b_T08_s3_12.jsonl",
+    "expected": "4612ac72e5157378bdfeca7926a7755fc6712e91db4b28e5073e3bb4e62c5f16",
+    "found": "4612ac72e5157378bdfeca7926a7755fc6712e91db4b28e5073e3bb4e62c5f16",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 137,
+    "path": "./fu1/qwen_match/sacct_jobs.psv",
+    "expected": "1e87536c39d20ee8ca0ed9ffc8e9dd0aa2108b7893d1d3b867ce2530dd643a20",
+    "found": "1e87536c39d20ee8ca0ed9ffc8e9dd0aa2108b7893d1d3b867ce2530dd643a20",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 138,
+    "path": "./fu1/qwen_match/slurm_qwen_match_4078561.log",
+    "expected": "161069badc0cc23058b13d7c068e45205f4333aa15fd78db9d68f5c9f1ae8983",
+    "found": "161069badc0cc23058b13d7c068e45205f4333aa15fd78db9d68f5c9f1ae8983",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 139,
+    "path": "./fu1/qwen_match/statements.jsonl",
+    "expected": "af91bc95fd15645171807614968f1318dd9f306669fad270fbdc9953939f049d",
+    "found": "af91bc95fd15645171807614968f1318dd9f306669fad270fbdc9953939f049d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 140,
+    "path": "./fu1/qwen_match/tasks.jsonl",
+    "expected": "eed9bf9c6695508c8a6456df9275998f48a0be39b1e96eceb783cb6835595e22",
+    "found": "eed9bf9c6695508c8a6456df9275998f48a0be39b1e96eceb783cb6835595e22",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 141,
+    "path": "./fu1/qwen_match/verdicts_qwen7b_s0.jsonl",
+    "expected": "5a2d0933f7e0be302499710f16af297b624cb315f911d065b67203e6c96dd744",
+    "found": "5a2d0933f7e0be302499710f16af297b624cb315f911d065b67203e6c96dd744",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 142,
+    "path": "./fu1/qwen_match/verify_4080695.log",
+    "expected": "f5aac4978a676e267535a8fc6ae0e3743eb39f0674100fe0ed0ba3a3efda90e9",
+    "found": "f5aac4978a676e267535a8fc6ae0e3743eb39f0674100fe0ed0ba3a3efda90e9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 143,
+    "path": "./fu1/qwen_match/worker_4078561_0.log",
+    "expected": "a5d8e4a08efe6d0561f614bc53f412c4ef31e2373a897283afb01a8160530d6d",
+    "found": "a5d8e4a08efe6d0561f614bc53f412c4ef31e2373a897283afb01a8160530d6d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 144,
+    "path": "./fu1/qwen_match/worker_4078561_1.log",
+    "expected": "174002836ecc830ccbf3fbfbb797554b9b80b3fb1c96631ab6424741bb912fac",
+    "found": "174002836ecc830ccbf3fbfbb797554b9b80b3fb1c96631ab6424741bb912fac",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 145,
+    "path": "./fu1/qwen_match/worker_4078561_2.log",
+    "expected": "0d74303aed79a163b77dcb33b5f6cc2ae4ae2266a929fe860e308cc3c96c4dd0",
+    "found": "0d74303aed79a163b77dcb33b5f6cc2ae4ae2266a929fe860e308cc3c96c4dd0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 146,
+    "path": "./fu1/qwen_match/worker_4078561_3.log",
+    "expected": "12488dc935cfec5f1ce10f0c218c7d9f938bbe7485e181b96c9dabc1337a286d",
+    "found": "12488dc935cfec5f1ce10f0c218c7d9f938bbe7485e181b96c9dabc1337a286d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 147,
+    "path": "./fu1/qwen_models/qwen_configs_and_sizes.txt",
+    "expected": "9133465c7c1f823fc26e7ecdcc3adaa7816d2d305475f4f2cf1b6e6fbc1d6856",
+    "found": "9133465c7c1f823fc26e7ecdcc3adaa7816d2d305475f4f2cf1b6e6fbc1d6856",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 148,
+    "path": "./fu1/reexec/problems.jsonl",
+    "expected": "bcc4358d97f9f550454ae25b42c426d7f98fab9c0f11de4afa562062e44d6b1b",
+    "found": "bcc4358d97f9f550454ae25b42c426d7f98fab9c0f11de4afa562062e44d6b1b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 149,
+    "path": "./fu1/statements_E.jsonl",
+    "expected": "c53a11119eebd73e1052d6f935c145e4e84cadf6ebabca9f356c9a405ba02a74",
+    "found": "c53a11119eebd73e1052d6f935c145e4e84cadf6ebabca9f356c9a405ba02a74",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 150,
+    "path": "./inherited/gate1/final/problems_E.jsonl",
+    "expected": "fc115f88dd809fc4e3be762c1b142fa8eb3b0bd7040ae13a8cd0e85d6aaad6af",
+    "found": "fc115f88dd809fc4e3be762c1b142fa8eb3b0bd7040ae13a8cd0e85d6aaad6af",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 151,
+    "path": "./p8scaling/logs/g31_r0_gen_s0_0.log",
+    "expected": "615f516b35dee9f2c49d356da3752032897f0f6e740a88bc8fe979316c843b54",
+    "found": "615f516b35dee9f2c49d356da3752032897f0f6e740a88bc8fe979316c843b54",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 152,
+    "path": "./p8scaling/logs/g31_r0_gen_s0_1.log",
+    "expected": "898c892cea3d068e5e070da80dc682f7e1f2a4a5620c1089db2bef6140fcbf10",
+    "found": "898c892cea3d068e5e070da80dc682f7e1f2a4a5620c1089db2bef6140fcbf10",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 153,
+    "path": "./p8scaling/logs/g31_r0_gen_s0_2.log",
+    "expected": "9ca1a830cf80268fa63ae922b7c46ee64a47b42819bd4740c158ffc407b6b11b",
+    "found": "9ca1a830cf80268fa63ae922b7c46ee64a47b42819bd4740c158ffc407b6b11b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 154,
+    "path": "./p8scaling/logs/g31_r0_gen_s0_3.log",
+    "expected": "4c717cdf988f3b351953b120e13ce1025e0c07b042b440cb62c9020a31db4e0e",
+    "found": "4c717cdf988f3b351953b120e13ce1025e0c07b042b440cb62c9020a31db4e0e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 155,
+    "path": "./p8scaling/logs/g31_r0_gen_s1_0.log",
+    "expected": "d589c00f1d899adf844fbe0bf2074e4f9065628a0a03b71ed99d4de2523a3933",
+    "found": "d589c00f1d899adf844fbe0bf2074e4f9065628a0a03b71ed99d4de2523a3933",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 156,
+    "path": "./p8scaling/logs/g31_r0_gen_s1_1.log",
+    "expected": "5697bb0bf92459eb3491656e123fe4071d977580b90f472c70342d00e2857f12",
+    "found": "5697bb0bf92459eb3491656e123fe4071d977580b90f472c70342d00e2857f12",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 157,
+    "path": "./p8scaling/logs/g31_r0_gen_s1_2.log",
+    "expected": "1b97ebdf53a030a52633511e63c7acf4b9c3391753413f29faccf79bdbb9f422",
+    "found": "1b97ebdf53a030a52633511e63c7acf4b9c3391753413f29faccf79bdbb9f422",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 158,
+    "path": "./p8scaling/logs/g31_r0_gen_s1_3.log",
+    "expected": "2d8b3e3c6a1470de10cf8da216f1cb60e98316ea05bac23dff308595358fbe25",
+    "found": "2d8b3e3c6a1470de10cf8da216f1cb60e98316ea05bac23dff308595358fbe25",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 159,
+    "path": "./p8scaling/logs/g31_r0_gen_s2_0.log",
+    "expected": "864d08a4d76e51ce781e3031806f9abc4cc08b9d8afa66a7af6b38b641938eca",
+    "found": "864d08a4d76e51ce781e3031806f9abc4cc08b9d8afa66a7af6b38b641938eca",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 160,
+    "path": "./p8scaling/logs/g31_r0_gen_s2_1.log",
+    "expected": "a7dfbd27e5271a5bccdeb489fa17602d9fcf97650aac1872f46d4f44d1dc5ea5",
+    "found": "a7dfbd27e5271a5bccdeb489fa17602d9fcf97650aac1872f46d4f44d1dc5ea5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 161,
+    "path": "./p8scaling/logs/g31_r0_gen_s2_2.log",
+    "expected": "fea8936594f51c3a9c7b9cedde567acdcacf0beb42cfd75b5f57067db0aab00c",
+    "found": "fea8936594f51c3a9c7b9cedde567acdcacf0beb42cfd75b5f57067db0aab00c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 162,
+    "path": "./p8scaling/logs/g31_r0_gen_s2_3.log",
+    "expected": "81e7b9e28a26ee9b57ee446b4b237d349ecf9f8067a7b992bd611e1833f4b0e7",
+    "found": "81e7b9e28a26ee9b57ee446b4b237d349ecf9f8067a7b992bd611e1833f4b0e7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 163,
+    "path": "./p8scaling/sacct_scaling.csv",
+    "expected": "fc3f4fe42dda57f03f9e7b03698ad2a9cad6af27868a4aa6eb3326a75944b5ea",
+    "found": "fc3f4fe42dda57f03f9e7b03698ad2a9cad6af27868a4aa6eb3326a75944b5ea",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 164,
+    "path": "./p8scaling/sacct_scaling_all_window.csv",
+    "expected": "b27371b02fd977034c811b45187e50930831d8d3147cc2c1eab878708f381b13",
+    "found": "b27371b02fd977034c811b45187e50930831d8d3147cc2c1eab878708f381b13",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 165,
+    "path": "./p8scaling/verdicts/r0/verdicts_s0.jsonl",
+    "expected": "17f03121193ad2639748533b123b21229e4c31a439b8d0092f54bef9415445a5",
+    "found": "17f03121193ad2639748533b123b21229e4c31a439b8d0092f54bef9415445a5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 166,
+    "path": "./p8scaling/verdicts/r0/verdicts_s1.jsonl",
+    "expected": "59eadf8f39b70e20f6dd2344b031c9de70c39fd91258b4638eb1bad1dc633eb1",
+    "found": "59eadf8f39b70e20f6dd2344b031c9de70c39fd91258b4638eb1bad1dc633eb1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 167,
+    "path": "./p8scaling/verdicts/r0/verdicts_s2.jsonl",
+    "expected": "243f393998fa74072a0d841db15cdaa8031e610e34fdfb31f0d0f8db3cd4e7a1",
+    "found": "243f393998fa74072a0d841db15cdaa8031e610e34fdfb31f0d0f8db3cd4e7a1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 168,
+    "path": "./p8scaling/verdicts/rscale_f0.0625/verdicts_s0.jsonl",
+    "expected": "539e176275d0e973e640dc8a0347923b59b018e97fc870533b18917f619933b4",
+    "found": "539e176275d0e973e640dc8a0347923b59b018e97fc870533b18917f619933b4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 169,
+    "path": "./p8scaling/verdicts/rscale_f0.0625/verdicts_s1.jsonl",
+    "expected": "24e485834a08fff308df0cc2551f398abef23bba7d6c71925624a80fcb6a8462",
+    "found": "24e485834a08fff308df0cc2551f398abef23bba7d6c71925624a80fcb6a8462",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 170,
+    "path": "./p8scaling/verdicts/rscale_f0.0625/verdicts_s2.jsonl",
+    "expected": "929989c28084b1ee31ec2052e5035fa462f53c55e8e89405e22f2b914b19d6ce",
+    "found": "929989c28084b1ee31ec2052e5035fa462f53c55e8e89405e22f2b914b19d6ce",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 171,
+    "path": "./p8scaling/verdicts/rscale_f0.125/verdicts_s0.jsonl",
+    "expected": "946899d61af3f2b807cb79d3b1ce6c9f4f5bc2e47173f96c65a5495442269898",
+    "found": "946899d61af3f2b807cb79d3b1ce6c9f4f5bc2e47173f96c65a5495442269898",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 172,
+    "path": "./p8scaling/verdicts/rscale_f0.125/verdicts_s1.jsonl",
+    "expected": "435f19e4b42d3a8e7df9858d2663e7b996dd2b1d861d744b67421d5c1aaea02d",
+    "found": "435f19e4b42d3a8e7df9858d2663e7b996dd2b1d861d744b67421d5c1aaea02d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 173,
+    "path": "./p8scaling/verdicts/rscale_f0.125/verdicts_s2.jsonl",
+    "expected": "bb09f1c9529d54f61965361d343cf3a34d2fd5fec64e2621c36bce66c88e57e0",
+    "found": "bb09f1c9529d54f61965361d343cf3a34d2fd5fec64e2621c36bce66c88e57e0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 174,
+    "path": "./p8scaling/verdicts/rscale_f0.25/verdicts_s0.jsonl",
+    "expected": "b69350e4c329ddd3e2c17d1a8aa6774542266b421772aa796a08c0fda929fefb",
+    "found": "b69350e4c329ddd3e2c17d1a8aa6774542266b421772aa796a08c0fda929fefb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 175,
+    "path": "./p8scaling/verdicts/rscale_f0.25/verdicts_s1.jsonl",
+    "expected": "e9f2a972015377a19fe9c5ec3887ca10e970a6727742503461976542748a1666",
+    "found": "e9f2a972015377a19fe9c5ec3887ca10e970a6727742503461976542748a1666",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 176,
+    "path": "./p8scaling/verdicts/rscale_f0.25/verdicts_s2.jsonl",
+    "expected": "2badfbde2e1eb5adc728c13d770531251dcf3e71e41bf78e5c4c0e6c68c488c6",
+    "found": "2badfbde2e1eb5adc728c13d770531251dcf3e71e41bf78e5c4c0e6c68c488c6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 177,
+    "path": "./p8scaling/verdicts/rscale_f0.5/verdicts_s0.jsonl",
+    "expected": "b9646832cca844711cf4ef5190068b0645768dde7b19fa180a5dd35586afca2c",
+    "found": "b9646832cca844711cf4ef5190068b0645768dde7b19fa180a5dd35586afca2c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 178,
+    "path": "./p8scaling/verdicts/rscale_f0.5/verdicts_s1.jsonl",
+    "expected": "1fa8628c35176b3921b071466608bd3e132c00dbed6c4f62b7084508b5a5d1d7",
+    "found": "1fa8628c35176b3921b071466608bd3e132c00dbed6c4f62b7084508b5a5d1d7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 179,
+    "path": "./p8scaling/verdicts/rscale_f0.5/verdicts_s2.jsonl",
+    "expected": "b3928df1c887555f95b148907ff6c9e1e95dd6106cbd0dce68d4e996ce69f0ba",
+    "found": "b3928df1c887555f95b148907ff6c9e1e95dd6106cbd0dce68d4e996ce69f0ba",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 180,
+    "path": "./p8scaling/verdicts/rscale_size_large_f0.25/verdicts_s0.jsonl",
+    "expected": "c0e524f6794b70478d3a99a75aac08c16b062c4748bebcd34e096f5a533cd5e1",
+    "found": "c0e524f6794b70478d3a99a75aac08c16b062c4748bebcd34e096f5a533cd5e1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 181,
+    "path": "./p8scaling/verdicts/rscale_size_large_f0.25/verdicts_s1.jsonl",
+    "expected": "1e2693d5253a294873527b5d3db1d078307782fe91605ab4a20bb956541cdb82",
+    "found": "1e2693d5253a294873527b5d3db1d078307782fe91605ab4a20bb956541cdb82",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 182,
+    "path": "./p8scaling/verdicts/rscale_size_large_f0.25/verdicts_s2.jsonl",
+    "expected": "dea0943a9ae8fd61c5465155121b671b5b5617012d76bf4c2e2029952fa3ad9b",
+    "found": "dea0943a9ae8fd61c5465155121b671b5b5617012d76bf4c2e2029952fa3ad9b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 183,
+    "path": "./p8scaling/verdicts/rscale_size_large_f1/verdicts_s0.jsonl",
+    "expected": "af637a40146049d44545126286b98fb6ad775f8ffdfa68604a6c89f8908a5c80",
+    "found": "af637a40146049d44545126286b98fb6ad775f8ffdfa68604a6c89f8908a5c80",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 184,
+    "path": "./p8scaling/verdicts/rscale_size_large_f1/verdicts_s1.jsonl",
+    "expected": "09c0f316f7bf189d6520f47a12e8859d51fbedd13dffa37dca62706698dde8d3",
+    "found": "09c0f316f7bf189d6520f47a12e8859d51fbedd13dffa37dca62706698dde8d3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 185,
+    "path": "./p8scaling/verdicts/rscale_size_large_f1/verdicts_s2.jsonl",
+    "expected": "badb0f3f18c70ce95ef55df68743d1dd7543c9f64176b9e3337ae2c2a67c35e4",
+    "found": "badb0f3f18c70ce95ef55df68743d1dd7543c9f64176b9e3337ae2c2a67c35e4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 186,
+    "path": "./p8scaling/verdicts/rscale_size_small_f0.25/verdicts_s0.jsonl",
+    "expected": "f755bdeb2bcf44ac0d250e0e4c7a47c1bc278883c2d2b49bdc9de2e6bffa789f",
+    "found": "f755bdeb2bcf44ac0d250e0e4c7a47c1bc278883c2d2b49bdc9de2e6bffa789f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 187,
+    "path": "./p8scaling/verdicts/rscale_size_small_f0.25/verdicts_s1.jsonl",
+    "expected": "199d7ab6f9516646afc74662b364b50b5d4c85d01feba3ffc9b4368474c3c129",
+    "found": "199d7ab6f9516646afc74662b364b50b5d4c85d01feba3ffc9b4368474c3c129",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 188,
+    "path": "./p8scaling/verdicts/rscale_size_small_f0.25/verdicts_s2.jsonl",
+    "expected": "8e9abeaf5e810b93732afe903dcf49f464643d8f77e313065f5aa6cedac5537c",
+    "found": "8e9abeaf5e810b93732afe903dcf49f464643d8f77e313065f5aa6cedac5537c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 189,
+    "path": "./p8scaling/verdicts/rscale_size_small_f1/verdicts_s0.jsonl",
+    "expected": "12b2370811843f5214aee7e1a31563fc53a06775cc171d705b78594276cd6031",
+    "found": "12b2370811843f5214aee7e1a31563fc53a06775cc171d705b78594276cd6031",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 190,
+    "path": "./p8scaling/verdicts/rscale_size_small_f1/verdicts_s1.jsonl",
+    "expected": "ec86eff9c4ce680c3b4513e1b32866ffdb8b0995a2918051f2068c0dc31fdd31",
+    "found": "ec86eff9c4ce680c3b4513e1b32866ffdb8b0995a2918051f2068c0dc31fdd31",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 191,
+    "path": "./p8scaling/verdicts/rscale_size_small_f1/verdicts_s2.jsonl",
+    "expected": "cf7572d12d63cf5c65a25d13ba3cc35877cfd7f5239e43fe827087631ded597a",
+    "found": "cf7572d12d63cf5c65a25d13ba3cc35877cfd7f5239e43fe827087631ded597a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 192,
+    "path": "./split/split_v2.json",
+    "expected": "2f15ecc7409e39d2fbf80a0f0c5380fadaaefbe3eb5799ad0b9ada0c91acee96",
+    "found": "2f15ecc7409e39d2fbf80a0f0c5380fadaaefbe3eb5799ad0b9ada0c91acee96",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 193,
+    "path": "./split/split_v2_sha256.txt",
+    "expected": "72fbd70617de4ba41db46b1fdcb3f1a21a8374f7337b646dad0010b43a776eb2",
+    "found": "72fbd70617de4ba41db46b1fdcb3f1a21a8374f7337b646dad0010b43a776eb2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 194,
+    "path": "./tables/problems.csv",
+    "expected": "e5dca29f13754bed4d75a7ce3667cab6d932ba52017a78e2e841efa5c76dadbf",
+    "found": "e5dca29f13754bed4d75a7ce3667cab6d932ba52017a78e2e841efa5c76dadbf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES.txt",
+    "line": 195,
+    "path": "./tables/programs.csv.gz",
+    "expected": "c15f42a6d8c32fdf073127fe625b0f4ae03216bdb944de3d8635b81f38479059",
+    "found": "c15f42a6d8c32fdf073127fe625b0f4ae03216bdb944de3d8635b81f38479059",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 1,
+    "path": "scripts/.gitkeep",
+    "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "found": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 2,
+    "path": "scripts/audit/a1_stage_split_24.py",
+    "expected": "a64bfc94c98c4014ebd79cdd26e093fd1691a577655e2a6eba2cee09244d3b76",
+    "found": "a64bfc94c98c4014ebd79cdd26e093fd1691a577655e2a6eba2cee09244d3b76",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 3,
+    "path": "scripts/audit/a5_build.py",
+    "expected": "29db5fbb979d0751ccb2f6735c42aa27f204745a97c627e6efa8c6674d2ac3ae",
+    "found": "29db5fbb979d0751ccb2f6735c42aa27f204745a97c627e6efa8c6674d2ac3ae",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 4,
+    "path": "scripts/audit/a5_build.sbatch",
+    "expected": "311ffd525c02236c7999d06e2defae55a869bf3c261c5f0881c698dc7f255ec3",
+    "found": "311ffd525c02236c7999d06e2defae55a869bf3c261c5f0881c698dc7f255ec3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 5,
+    "path": "scripts/audit/adj_s3.sbatch",
+    "expected": "cb2b3f8e181775cee8bafa6bc7c49869ddbea9925500c0a9c7478478b4f91464",
+    "found": "cb2b3f8e181775cee8bafa6bc7c49869ddbea9925500c0a9c7478478b4f91464",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 6,
+    "path": "scripts/audit/assemble_bundle_A2.sh",
+    "expected": "576c646da2c97d42fda62aeb6cd1d831cf9add33900ebbae08297bed26359556",
+    "found": "576c646da2c97d42fda62aeb6cd1d831cf9add33900ebbae08297bed26359556",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 7,
+    "path": "scripts/audit/assemble_bundle_A3.sh",
+    "expected": "9cb7c2fcd423347d8f941fc33f46d3f2d2fb4b29fa74db6f245417d67aa1fd20",
+    "found": "9cb7c2fcd423347d8f941fc33f46d3f2d2fb4b29fa74db6f245417d67aa1fd20",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 8,
+    "path": "scripts/audit/assemble_bundle_A4.sh",
+    "expected": "bcc219960e719879009a09017c851c050a4cedc94ed73b7ae8cc4b09de6e1244",
+    "found": "bcc219960e719879009a09017c851c050a4cedc94ed73b7ae8cc4b09de6e1244",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 9,
+    "path": "scripts/audit/assemble_bundle_A5.sh",
+    "expected": "15c61248738c38b8f04471e78c672f420cf7e7fa3dd4d2f7f5a35d72e3a82158",
+    "found": "15c61248738c38b8f04471e78c672f420cf7e7fa3dd4d2f7f5a35d72e3a82158",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 10,
+    "path": "scripts/audit/build_bundle_A1.py",
+    "expected": "f95771380f9a2db405b9664872e6e76d73a64cd49549eb6e32a17bca4b63292b",
+    "found": "f95771380f9a2db405b9664872e6e76d73a64cd49549eb6e32a17bca4b63292b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 11,
+    "path": "scripts/audit/build_bundle_A1.sbatch",
+    "expected": "1131f0ffaf9e8ef99e12f996bc1e35ef47d695d8673986534579db365278b92a",
+    "found": "1131f0ffaf9e8ef99e12f996bc1e35ef47d695d8673986534579db365278b92a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 12,
+    "path": "scripts/audit/build_bundle_A1_adjud.py",
+    "expected": "c81161a268968a2a546ace15dfca2e844a578335af3c26672192053ed0a38bee",
+    "found": "c81161a268968a2a546ace15dfca2e844a578335af3c26672192053ed0a38bee",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 13,
+    "path": "scripts/audit/build_bundle_A1_adjud_gate4.py",
+    "expected": "331957eb9f78257c39cedd1228c805a6ff16d971a68dda0954b4bc15cf67cbf6",
+    "found": "331957eb9f78257c39cedd1228c805a6ff16d971a68dda0954b4bc15cf67cbf6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 14,
+    "path": "scripts/audit/build_bundle_A1_extra.py",
+    "expected": "fb0cd4b66b73df10ab8c22706094c7cbc6ad81efe28d05d2221314ee6c90eda1",
+    "found": "fb0cd4b66b73df10ab8c22706094c7cbc6ad81efe28d05d2221314ee6c90eda1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 15,
+    "path": "scripts/audit/build_bundle_A1_failing_alone.py",
+    "expected": "ceb58631baa756c366aab9199a607b3668afc9d9f28bc8eecd1e059ba220778b",
+    "found": "ceb58631baa756c366aab9199a607b3668afc9d9f28bc8eecd1e059ba220778b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 16,
+    "path": "scripts/audit/build_bundle_A1_v2.py",
+    "expected": "0e52421f33739543d61501de87d4963193929a1b8e2d49b68acf5a1ed5c83f93",
+    "found": "0e52421f33739543d61501de87d4963193929a1b8e2d49b68acf5a1ed5c83f93",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 17,
+    "path": "scripts/audit/build_bundle_A1_v3.py",
+    "expected": "95d3a9c3545eed498fc448839fb8d67bf84acfbe57ce181af2d903d28c2e3142",
+    "found": "95d3a9c3545eed498fc448839fb8d67bf84acfbe57ce181af2d903d28c2e3142",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 18,
+    "path": "scripts/audit/build_bundle_A2.py",
+    "expected": "7f3659bb0ca323bffc29e5c52421baa90716be23acd18d3176b32e6fb062c44d",
+    "found": "7f3659bb0ca323bffc29e5c52421baa90716be23acd18d3176b32e6fb062c44d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 19,
+    "path": "scripts/audit/build_bundle_A2.sbatch",
+    "expected": "2d2d11bb1bbc9fb379819154377b35b1ca369a1f1ac71aab7a60c3366cda0547",
+    "found": "2d2d11bb1bbc9fb379819154377b35b1ca369a1f1ac71aab7a60c3366cda0547",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 20,
+    "path": "scripts/audit/build_bundle_A2_author_checks.py",
+    "expected": "6b80a8a20f1d5836a923ea9b7c5d9842401c5d5c5a9a9e2208df29e89de30a51",
+    "found": "6b80a8a20f1d5836a923ea9b7c5d9842401c5d5c5a9a9e2208df29e89de30a51",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 21,
+    "path": "scripts/audit/build_reexec_fu1.py",
+    "expected": "e33d23b800c5146ba361c307dfd2780bc484207fd5604da6d2caeb089f52e22b",
+    "found": "e33d23b800c5146ba361c307dfd2780bc484207fd5604da6d2caeb089f52e22b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 22,
+    "path": "scripts/audit/gate1_controls_portable.py",
+    "expected": "c784f5fc9a6f42997e280575085bdeef86600287f6541bceef6a596c6e464fd7",
+    "found": "c784f5fc9a6f42997e280575085bdeef86600287f6541bceef6a596c6e464fd7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 23,
+    "path": "scripts/audit/leg0_container.sh",
+    "expected": "4ed10b1ac2c516a53d1aa9ea8c9b4cd6d0dc6fbb6f51302cdf8264724e0ed1b8",
+    "found": "4ed10b1ac2c516a53d1aa9ea8c9b4cd6d0dc6fbb6f51302cdf8264724e0ed1b8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 24,
+    "path": "scripts/audit/leg0_detail.py",
+    "expected": "6a382e323c66e7e7c55d9cd30b12e01cb0c137143ffdb0b61c757eeb48dd9914",
+    "found": "6a382e323c66e7e7c55d9cd30b12e01cb0c137143ffdb0b61c757eeb48dd9914",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 25,
+    "path": "scripts/audit/leg0_fu1.py",
+    "expected": "e77dd162373d6006bc99d164a2790a85d548207a307958b168d82877e6adee9b",
+    "found": "e77dd162373d6006bc99d164a2790a85d548207a307958b168d82877e6adee9b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 26,
+    "path": "scripts/audit/leg0_p5.py",
+    "expected": "24ce01f3f420bd5c6260d7eeb85ddc2172ba4197ae150d78f6e2e1015cc388c3",
+    "found": "24ce01f3f420bd5c6260d7eeb85ddc2172ba4197ae150d78f6e2e1015cc388c3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 27,
+    "path": "scripts/audit/leg0_p7.py",
+    "expected": "37226c59c1edc2c798f6514330f9e1185480205d2fbb6bed66b3f5251a90e7ed",
+    "found": "37226c59c1edc2c798f6514330f9e1185480205d2fbb6bed66b3f5251a90e7ed",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 28,
+    "path": "scripts/audit/leg0_p8.py",
+    "expected": "49ebbcae89c45472671b4dd6eec386818035dea4756c2cb9f16facefed1ae5b4",
+    "found": "49ebbcae89c45472671b4dd6eec386818035dea4756c2cb9f16facefed1ae5b4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 29,
+    "path": "scripts/audit/leg0_pairs_check.py",
+    "expected": "bd4fa5e686adb02e0139ad7418ea3631479b950217872e90e96c8aa95eb7a4e1",
+    "found": "bd4fa5e686adb02e0139ad7418ea3631479b950217872e90e96c8aa95eb7a4e1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 30,
+    "path": "scripts/audit/leg0_rerun.py",
+    "expected": "f4fb77cf86b4d5e581a6b39474c6f5d8e0399226f79abbb7830f80aca63c287e",
+    "found": "f4fb77cf86b4d5e581a6b39474c6f5d8e0399226f79abbb7830f80aca63c287e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 31,
+    "path": "scripts/audit/leg0_variants.py",
+    "expected": "7cd0ceb334abdd085e74c571509bc396df0897820151a3917eaeacde04732faa",
+    "found": "7cd0ceb334abdd085e74c571509bc396df0897820151a3917eaeacde04732faa",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 32,
+    "path": "scripts/calibration/calibrate_a.sbatch",
+    "expected": "e284801c46fc779bc58d2e240b9ee0dff5d11a0a83931ac59430a098cb17c693",
+    "found": "e284801c46fc779bc58d2e240b9ee0dff5d11a0a83931ac59430a098cb17c693",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 33,
+    "path": "scripts/calibration/calibrate_b.sbatch",
+    "expected": "d4a40d8aa49f0780156d181430d66efae6c56f0ae304a82ca4229a2c5e45f87e",
+    "found": "d4a40d8aa49f0780156d181430d66efae6c56f0ae304a82ca4229a2c5e45f87e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 34,
+    "path": "scripts/calibration/diag_fast.py",
+    "expected": "61766fda3691f7a515b63ff5d3ab0dc529a6044be72812b7c367c5d59e5ae3b9",
+    "found": "61766fda3691f7a515b63ff5d3ab0dc529a6044be72812b7c367c5d59e5ae3b9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 35,
+    "path": "scripts/calibration/diag_refs.py",
+    "expected": "c5f6d35da8bf7c0a15159d17064c2e5da26f76ab81c5fbd928b7ea386f1b40cb",
+    "found": "c5f6d35da8bf7c0a15159d17064c2e5da26f76ab81c5fbd928b7ea386f1b40cb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 36,
+    "path": "scripts/calibration/fetch_inputs.py",
+    "expected": "68fe74bb0bda0b0d1610ec6ca071b64bccf73e8f82f116f288562f4d8ffc8c6f",
+    "found": "68fe74bb0bda0b0d1610ec6ca071b64bccf73e8f82f116f288562f4d8ffc8c6f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 37,
+    "path": "scripts/calibration/gen_bench.py",
+    "expected": "e0c392692334a40d18cad851d3a567c2031cb43fa79d8c964d0c6c0f6fea628f",
+    "found": "e0c392692334a40d18cad851d3a567c2031cb43fa79d8c964d0c6c0f6fea628f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 38,
+    "path": "scripts/calibration/summarise_calibration.py",
+    "expected": "9cd6b5bab28b167b68f174c9d27d8498089b6da21c029acaceffd4d6a46853b2",
+    "found": "9cd6b5bab28b167b68f174c9d27d8498089b6da21c029acaceffd4d6a46853b2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 39,
+    "path": "scripts/calibration/verify_bench.py",
+    "expected": "328276ebf0e6e8c47d3b18c12fc92e92b81fb39626040affcf8251c9e515dc1f",
+    "found": "328276ebf0e6e8c47d3b18c12fc92e92b81fb39626040affcf8251c9e515dc1f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 40,
+    "path": "scripts/calibration/verify_fast.py",
+    "expected": "78e9b604c99c808b7217917d75a0368642efb2f954ffc663f58ef3afa51dd971",
+    "found": "78e9b604c99c808b7217917d75a0368642efb2f954ffc663f58ef3afa51dd971",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 41,
+    "path": "scripts/calibration/verify_fast.sbatch",
+    "expected": "a485f2d74dcbb17ab6a18c5b6321ee1824232b3c8b7c55ddd136b00d06b230ac",
+    "found": "a485f2d74dcbb17ab6a18c5b6321ee1824232b3c8b7c55ddd136b00d06b230ac",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 42,
+    "path": "scripts/calibration/verify_fast2.sbatch",
+    "expected": "082b4d8d192e992d54c9e456a8e507caf56aea6096ce7dbc4c07eb101ccd61c5",
+    "found": "082b4d8d192e992d54c9e456a8e507caf56aea6096ce7dbc4c07eb101ccd61c5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 43,
+    "path": "scripts/calibration/verify_fast3.sbatch",
+    "expected": "b7d50f44c4c4ba713911e25945e65cd5204fc87fdeed4d28152eca884ac82e59",
+    "found": "b7d50f44c4c4ba713911e25945e65cd5204fc87fdeed4d28152eca884ac82e59",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 44,
+    "path": "scripts/calibration/verify_fast_bench.py",
+    "expected": "8299299f73230c27a74814239fc5b7e85bb4eac824071ad3301d58087a1d8cbc",
+    "found": "8299299f73230c27a74814239fc5b7e85bb4eac824071ad3301d58087a1d8cbc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 45,
+    "path": "scripts/calibration/verify_fast_bench2.py",
+    "expected": "e3a7d7aec0e855a4d82881b3cc0204bb6650c79b1c6ff6b8dde98762048bacb8",
+    "found": "e3a7d7aec0e855a4d82881b3cc0204bb6650c79b1c6ff6b8dde98762048bacb8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 46,
+    "path": "scripts/calibration/verify_scaling.py",
+    "expected": "6c9795ebf9b1ebbdd1949b1d3608dab479ac90538202024c4455b3c92c54d2ea",
+    "found": "6c9795ebf9b1ebbdd1949b1d3608dab479ac90538202024c4455b3c92c54d2ea",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 47,
+    "path": "scripts/calibration/verify_scaling.sbatch",
+    "expected": "647867c3b587bd08bdf98f6a10a1db0a1d59231ae372f8b1724f4e4c8f8f7470",
+    "found": "647867c3b587bd08bdf98f6a10a1db0a1d59231ae372f8b1724f4e4c8f8f7470",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 48,
+    "path": "scripts/gate1/controls.py",
+    "expected": "c302bbea5ac5aedd61f789e4c7c0b9fe1c29eb447cd08658fcfa313708a6513c",
+    "found": "c302bbea5ac5aedd61f789e4c7c0b9fe1c29eb447cd08658fcfa313708a6513c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 49,
+    "path": "scripts/gate1/controls.sbatch",
+    "expected": "a338427ffd712bfa04ca1fd1b7d3919eeef0af6835e5392c95d7cf30b8fbad71",
+    "found": "a338427ffd712bfa04ca1fd1b7d3919eeef0af6835e5392c95d7cf30b8fbad71",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 50,
+    "path": "scripts/gate1/controls_report.py",
+    "expected": "8db2f91b563469ba49772f6b8a50b0c0b94569672b2c7d533985c6312deca120",
+    "found": "8db2f91b563469ba49772f6b8a50b0c0b94569672b2c7d533985c6312deca120",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 51,
+    "path": "scripts/gate1/dedup.py",
+    "expected": "4dc351e8099f9a354c7c9194ac0a7912ca18bdb0152e57fe6544a515467e5f86",
+    "found": "4dc351e8099f9a354c7c9194ac0a7912ca18bdb0152e57fe6544a515467e5f86",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 52,
+    "path": "scripts/gate1/dedup.sbatch",
+    "expected": "bfbbb88a65c6d50571815d024034a22cd0ddb6939c01306e6e41eee1955aefef",
+    "found": "bfbbb88a65c6d50571815d024034a22cd0ddb6939c01306e6e41eee1955aefef",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 53,
+    "path": "scripts/gate1/download.py",
+    "expected": "5cf61e026d2a3a6d9b25c01c0c73515edadc279816c6e680fdf7facaa54323e5",
+    "found": "5cf61e026d2a3a6d9b25c01c0c73515edadc279816c6e680fdf7facaa54323e5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 54,
+    "path": "scripts/gate1/normalise.py",
+    "expected": "aa7982898b6f131ee95a5d6031564c0cffa3f6bed1b51127cebf164f0af265ad",
+    "found": "aa7982898b6f131ee95a5d6031564c0cffa3f6bed1b51127cebf164f0af265ad",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 55,
+    "path": "scripts/gate1/normalise.sbatch",
+    "expected": "74ffe12841a9739f6fd9b7ddcbb55458767c6f4c5db299b9faac427be1a702e9",
+    "found": "74ffe12841a9739f6fd9b7ddcbb55458767c6f4c5db299b9faac427be1a702e9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 56,
+    "path": "scripts/gate1/recover.py",
+    "expected": "0c2ec2cf895db9d8792a5ae0f9c41fba11aac3754dc2d719dd7f6271f87dcb21",
+    "found": "0c2ec2cf895db9d8792a5ae0f9c41fba11aac3754dc2d719dd7f6271f87dcb21",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 57,
+    "path": "scripts/gate1/recover.sbatch",
+    "expected": "d15472ba6b12a7bad11e810041f1ba31bf6dcaab2b22d787d78a2f50aff3f928",
+    "found": "d15472ba6b12a7bad11e810041f1ba31bf6dcaab2b22d787d78a2f50aff3f928",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 58,
+    "path": "scripts/gate1/recover_apply.py",
+    "expected": "d433eecd16d313b606a3967faad11ca72700bb0f61e9d17fe5d711e9267749fd",
+    "found": "d433eecd16d313b606a3967faad11ca72700bb0f61e9d17fe5d711e9267749fd",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 59,
+    "path": "scripts/gate1/sample_hints.py",
+    "expected": "a69dc9d4d0a80d97d750b92c830ab0d7ae155e4cc4ba77492469fa4e3720e1bb",
+    "found": "a69dc9d4d0a80d97d750b92c830ab0d7ae155e4cc4ba77492469fa4e3720e1bb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 60,
+    "path": "scripts/gate1/strata.py",
+    "expected": "1b8890486670f177ddfa062d393f389e6a05f5f96b96ccac9d00eb6b7ff48e51",
+    "found": "1b8890486670f177ddfa062d393f389e6a05f5f96b96ccac9d00eb6b7ff48e51",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 61,
+    "path": "scripts/gate1/strengthen.py",
+    "expected": "48593dfb7fa76d67e0fab5c2cdf3cc25774b5d6e58516f5882f1bcbb882d2cc9",
+    "found": "48593dfb7fa76d67e0fab5c2cdf3cc25774b5d6e58516f5882f1bcbb882d2cc9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 62,
+    "path": "scripts/gate1/strengthen.sbatch",
+    "expected": "2feb0ba8612e6e58296a14a82d778e52f09eca08a415d88cd2aa89205527e9b3",
+    "found": "2feb0ba8612e6e58296a14a82d778e52f09eca08a415d88cd2aa89205527e9b3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 63,
+    "path": "scripts/gate1/strengthen_report.py",
+    "expected": "0e42f310d2f4e0106cd4b43e130ffc35b2d18a5467d7f1bc3ec56fe46530a6be",
+    "found": "0e42f310d2f4e0106cd4b43e130ffc35b2d18a5467d7f1bc3ec56fe46530a6be",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 64,
+    "path": "scripts/gate1/tally_reasons.py",
+    "expected": "21a6188be89404dc823cc670ed6d9cb9615a4d6defb081b772389b0da037b157",
+    "found": "21a6188be89404dc823cc670ed6d9cb9615a4d6defb081b772389b0da037b157",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 65,
+    "path": "scripts/gate11/gate11_variants.py",
+    "expected": "ddd08791f9acf38842ff8af9bbe0ceb2db0a628ea22b92536fc175f924b834c8",
+    "found": "ddd08791f9acf38842ff8af9bbe0ceb2db0a628ea22b92536fc175f924b834c8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 66,
+    "path": "scripts/gate11/gate11_variants.sbatch",
+    "expected": "53ec6dd2e1df4996ce1337e23958c9e310252eedd494fd0eb442dbf58fcf8103",
+    "found": "53ec6dd2e1df4996ce1337e23958c9e310252eedd494fd0eb442dbf58fcf8103",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 67,
+    "path": "scripts/gate12/gate12_prep.py",
+    "expected": "1285197f98810922c4cc21bd7cc71608e1c24aa8b51db83cb1095f542abbc7aa",
+    "found": "1285197f98810922c4cc21bd7cc71608e1c24aa8b51db83cb1095f542abbc7aa",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 68,
+    "path": "scripts/gate12/gate12_prep.sbatch",
+    "expected": "adfff84576dd385d776d108276bca82bf4d470af79981829942faece1c0cc443",
+    "found": "adfff84576dd385d776d108276bca82bf4d470af79981829942faece1c0cc443",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 69,
+    "path": "scripts/gate12/gate12_score.py",
+    "expected": "dceeabb0222f96c3e24d23c9cc874606500409f0d960f87305fd15342520082c",
+    "found": "dceeabb0222f96c3e24d23c9cc874606500409f0d960f87305fd15342520082c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 70,
+    "path": "scripts/gate12/gate12_score.sbatch",
+    "expected": "4dcc806c1ea299ad2837dc02c0a7497069f38df2a1737aed02a83f296dd07c2e",
+    "found": "4dcc806c1ea299ad2837dc02c0a7497069f38df2a1737aed02a83f296dd07c2e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 71,
+    "path": "scripts/gate12b/gate12b_prep.py",
+    "expected": "57133f99427a444d553fd71c43f6806bc7350bc1d327efce4007676f29324686",
+    "found": "57133f99427a444d553fd71c43f6806bc7350bc1d327efce4007676f29324686",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 72,
+    "path": "scripts/gate12b/gate12b_prep.sbatch",
+    "expected": "efa8d0f6ac032a45bd57bc2b4c2b34c9cead3563da849ca534f2985d1e2c3bdc",
+    "found": "efa8d0f6ac032a45bd57bc2b4c2b34c9cead3563da849ca534f2985d1e2c3bdc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 73,
+    "path": "scripts/gate12b/gate12b_score.sbatch",
+    "expected": "382cd2a71ee817677b04c6e3c4b07ea60ef769c3065d92a36654ec0cf3f9540d",
+    "found": "382cd2a71ee817677b04c6e3c4b07ea60ef769c3065d92a36654ec0cf3f9540d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 74,
+    "path": "scripts/gate13/build_gate13_report.py",
+    "expected": "d27795d554feea28a1cb396bbbd5b8cc6ce2595bef5b86bd186389617a8f2df8",
+    "found": "d27795d554feea28a1cb396bbbd5b8cc6ce2595bef5b86bd186389617a8f2df8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 75,
+    "path": "scripts/gate13/gate13.sbatch",
+    "expected": "798f56f4df4f9308482f926a608d863bb8bca82e75c8f8facd1c158723b80c7f",
+    "found": "798f56f4df4f9308482f926a608d863bb8bca82e75c8f8facd1c158723b80c7f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 76,
+    "path": "scripts/gate13/gate13_analyse.py",
+    "expected": "4b1c325f4d9de47ac2e9faccea75212a9ccab47b87cdce1921ce49039cbf7d40",
+    "found": "4b1c325f4d9de47ac2e9faccea75212a9ccab47b87cdce1921ce49039cbf7d40",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 77,
+    "path": "scripts/gate13/gate13_arms.py",
+    "expected": "f92557a9ea8a65ea34877af23ab85f0a21112552e2eafa87f056b60db7f43239",
+    "found": "f92557a9ea8a65ea34877af23ab85f0a21112552e2eafa87f056b60db7f43239",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 78,
+    "path": "scripts/gate13/gate13_report_template.md",
+    "expected": "d96f3450f143b200ac0e5d44eaf22e22d9ec703d29927d8ed56e626fbd77fbbd",
+    "found": "d96f3450f143b200ac0e5d44eaf22e22d9ec703d29927d8ed56e626fbd77fbbd",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 79,
+    "path": "scripts/gate13/gate13b_analyse.py",
+    "expected": "261bfa568c4feb150dd102947cc27b62bfdfbfa458eadc876c8272f1a8363d4b",
+    "found": "261bfa568c4feb150dd102947cc27b62bfdfbfa458eadc876c8272f1a8363d4b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 80,
+    "path": "scripts/gate13/gate13c.sbatch",
+    "expected": "b084374f5d945e8487df93e774a17b917cd2741286f3f8dbbf9caa544eace74f",
+    "found": "b084374f5d945e8487df93e774a17b917cd2741286f3f8dbbf9caa544eace74f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 81,
+    "path": "scripts/gate13/gate13c_analyse.py",
+    "expected": "efb1c491096045528668aa357ec6c2643e8d1baad8f2406e968d1c43b624e615",
+    "found": "efb1c491096045528668aa357ec6c2643e8d1baad8f2406e968d1c43b624e615",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 82,
+    "path": "scripts/gate13/gate13c_prep.py",
+    "expected": "ec01ef92d8653609569f7beadb48bb0ab2cf3e68d95aface1b3dfdb78f52da5a",
+    "found": "ec01ef92d8653609569f7beadb48bb0ab2cf3e68d95aface1b3dfdb78f52da5a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 83,
+    "path": "scripts/gate15/gate15_subsets.py",
+    "expected": "062a8562bdf555ada0839b3d09d6dd26b6bc489584410cfcb8cdae6b40e4afb7",
+    "found": "062a8562bdf555ada0839b3d09d6dd26b6bc489584410cfcb8cdae6b40e4afb7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 84,
+    "path": "scripts/gate16/gate16.sbatch",
+    "expected": "e6df08dafa90f887f672939c779f8acae8d3273cb662b887b5b0f4d8107d625f",
+    "found": "e6df08dafa90f887f672939c779f8acae8d3273cb662b887b5b0f4d8107d625f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 85,
+    "path": "scripts/gate16/gate16_analyse.py",
+    "expected": "0b787c59947cdbd01b83a333570a5dc94e93e597f95578b6160babc561b827dd",
+    "found": "0b787c59947cdbd01b83a333570a5dc94e93e597f95578b6160babc561b827dd",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 86,
+    "path": "scripts/gate16/gate16_scaling.py",
+    "expected": "dae274cfb4590471d6fd25b6a6d149ac01f937049a580cdc198eea5b13bf03c1",
+    "found": "dae274cfb4590471d6fd25b6a6d149ac01f937049a580cdc198eea5b13bf03c1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 87,
+    "path": "scripts/gate17/gate17_analyse.py",
+    "expected": "e12415aa8286ade789546f92585e00b01736fff0b090c58f40481972f67eb870",
+    "found": "e12415aa8286ade789546f92585e00b01736fff0b090c58f40481972f67eb870",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 88,
+    "path": "scripts/gate17/gate17_extract.py",
+    "expected": "3f4e6055e5d67aabbc4f03bf071de9916643e65ef12af1d98bc20e43ecd89d1e",
+    "found": "3f4e6055e5d67aabbc4f03bf071de9916643e65ef12af1d98bc20e43ecd89d1e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 89,
+    "path": "scripts/gate17/gate17_extract.sbatch",
+    "expected": "7e06c6bf2b89a681f08639d2038db6b406e7d1406b178d908be4a26a3a0a7769",
+    "found": "7e06c6bf2b89a681f08639d2038db6b406e7d1406b178d908be4a26a3a0a7769",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 90,
+    "path": "scripts/gate17/gate17_heads.py",
+    "expected": "a44d4ba794df3b2bac0d374a3d312d5210d3b2d8dad3f23d86071787878084b0",
+    "found": "a44d4ba794df3b2bac0d374a3d312d5210d3b2d8dad3f23d86071787878084b0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 91,
+    "path": "scripts/gate17/gate17_heads.sbatch",
+    "expected": "06558abd8f5e9443a3034573d2c0d3799f9da880df45f287e54c4fbd23cf7eb1",
+    "found": "06558abd8f5e9443a3034573d2c0d3799f9da880df45f287e54c4fbd23cf7eb1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 92,
+    "path": "scripts/gate17/gate17_keys.py",
+    "expected": "6695e99fefeca3708f4b89e5a98b2d0e6def0a95277677838bb0e9e5e200175c",
+    "found": "6695e99fefeca3708f4b89e5a98b2d0e6def0a95277677838bb0e9e5e200175c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 93,
+    "path": "scripts/gate17/gate17_smoke.sbatch",
+    "expected": "dafc989437239122402b9974e2a69e9d0156a01758503aa4a8ccaf6308449a5e",
+    "found": "dafc989437239122402b9974e2a69e9d0156a01758503aa4a8ccaf6308449a5e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 94,
+    "path": "scripts/gate18/gate18_analyse.py",
+    "expected": "d1e802815e38f906e3c6ab259c3c7c934d1b2ce34cb4c450c7dd8c8c2dae9307",
+    "found": "d1e802815e38f906e3c6ab259c3c7c934d1b2ce34cb4c450c7dd8c8c2dae9307",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 95,
+    "path": "scripts/gate18/gate18_cost.py",
+    "expected": "26fab465aa218cd79d191f306221ab012c69a39fe315b2eb7443537a150f57a4",
+    "found": "26fab465aa218cd79d191f306221ab012c69a39fe315b2eb7443537a150f57a4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 96,
+    "path": "scripts/gate19/gate19.sbatch",
+    "expected": "c1646e4ca745d6b82f68ef1cb66ff0fd02c8fda9c20ef33ca913c0ed9bc4d185",
+    "found": "c1646e4ca745d6b82f68ef1cb66ff0fd02c8fda9c20ef33ca913c0ed9bc4d185",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 97,
+    "path": "scripts/gate19/gate19_finalise.py",
+    "expected": "570be0d4002ce8fea5d30b3c0f25b07d92f2526d105b672305f4b41e49873612",
+    "found": "570be0d4002ce8fea5d30b3c0f25b07d92f2526d105b672305f4b41e49873612",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 98,
+    "path": "scripts/gate19/gate19_prep.py",
+    "expected": "9f28c654b67d2d30d827afbc32d38afb493cf2c8ad65268543a2408df6b131ad",
+    "found": "9f28c654b67d2d30d827afbc32d38afb493cf2c8ad65268543a2408df6b131ad",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 99,
+    "path": "scripts/gate19/gate19_score_tlm.py",
+    "expected": "7a5e2ef892033196fe0c54ca2bff5421c5ac39962bdc7e71536ba724f91bd409",
+    "found": "7a5e2ef892033196fe0c54ca2bff5421c5ac39962bdc7e71536ba724f91bd409",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 100,
+    "path": "scripts/gate2/check.sbatch",
+    "expected": "ed7e97e556faf828d1f3d25eb7079aa844c8bd323a7451fa3bef1a1e9c3b3757",
+    "found": "ed7e97e556faf828d1f3d25eb7079aa844c8bd323a7451fa3bef1a1e9c3b3757",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 101,
+    "path": "scripts/gate2/check_complete.py",
+    "expected": "2fdad6f4ed1c8bc306c05642ae264a1d52c431777826af0a5a2186ed0d383927",
+    "found": "2fdad6f4ed1c8bc306c05642ae264a1d52c431777826af0a5a2186ed0d383927",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 102,
+    "path": "scripts/gate2/gen_node.sbatch",
+    "expected": "bd3928e45670339890d74ab6d9ccf0e6bca41141c3273369d2ad1be1848be435",
+    "found": "bd3928e45670339890d74ab6d9ccf0e6bca41141c3273369d2ad1be1848be435",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 103,
+    "path": "scripts/gate2/gen_worker.py",
+    "expected": "9719b4483eacb7d99407bdfdcb890f078429be0dc09b04dd0016f5a7fd50aaa9",
+    "found": "9719b4483eacb7d99407bdfdcb890f078429be0dc09b04dd0016f5a7fd50aaa9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 104,
+    "path": "scripts/gate2/lineages.json",
+    "expected": "50fd657d9546bfcebd33e57d1941cd9cd17124d577c71addbdfcc468780cec10",
+    "found": "50fd657d9546bfcebd33e57d1941cd9cd17124d577c71addbdfcc468780cec10",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 105,
+    "path": "scripts/gate2/make_tasks.py",
+    "expected": "98bbc8893adc17b01541da692d965950a95a67d709c4331728dda0a123b98f97",
+    "found": "98bbc8893adc17b01541da692d965950a95a67d709c4331728dda0a123b98f97",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 106,
+    "path": "scripts/gate2/progress.py",
+    "expected": "8b27ea8e01d8888e46d9a02f6bc42b45511a563238fc09d36a532fc8a5b2acd9",
+    "found": "8b27ea8e01d8888e46d9a02f6bc42b45511a563238fc09d36a532fc8a5b2acd9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 107,
+    "path": "scripts/gate2/requeue.py",
+    "expected": "221e6bdd0c72f64c38ae415c51ba84d40ea313a259ebf745d51bce74fdc89560",
+    "found": "221e6bdd0c72f64c38ae415c51ba84d40ea313a259ebf745d51bce74fdc89560",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 108,
+    "path": "scripts/gate2/requeue.sbatch",
+    "expected": "629fb580921fe16ea0ed8affca18574f50363b6255d9c852cf68381d42558f70",
+    "found": "629fb580921fe16ea0ed8affca18574f50363b6255d9c852cf68381d42558f70",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 109,
+    "path": "scripts/gate2/verify_gate2.py",
+    "expected": "628de99f4c9d985765b7145d2e1578cdbcf40462754e990bfddbde30addf2491",
+    "found": "628de99f4c9d985765b7145d2e1578cdbcf40462754e990bfddbde30addf2491",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 110,
+    "path": "scripts/gate2/verify_node.sbatch",
+    "expected": "d19922fbdf3318241f0b67c34e7c555014e6f5183910f0a7d7a38800d37b2436",
+    "found": "d19922fbdf3318241f0b67c34e7c555014e6f5183910f0a7d7a38800d37b2436",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 111,
+    "path": "scripts/gate20/gate20.sbatch",
+    "expected": "2d1021caea7f9308107c3a264bacf0eade79f2efe67f4ce0565568156be48f87",
+    "found": "2d1021caea7f9308107c3a264bacf0eade79f2efe67f4ce0565568156be48f87",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 112,
+    "path": "scripts/gate20/gate20_run.py",
+    "expected": "57fbebb1242593c310a178b70bc65cd75d14dd421f0304716d5ed43772c59dae",
+    "found": "57fbebb1242593c310a178b70bc65cd75d14dd421f0304716d5ed43772c59dae",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 113,
+    "path": "scripts/gate21/gate21_analyse.py",
+    "expected": "b917782c59501da05e891aa7aeed9c489aac21a8b8aeb39be19b1c9a3591812c",
+    "found": "b917782c59501da05e891aa7aeed9c489aac21a8b8aeb39be19b1c9a3591812c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 114,
+    "path": "scripts/gate21/p5_common.py",
+    "expected": "e38f2139bd0e2138d3f54741d8369b513d4ee2622000d46d2771f636754bc936",
+    "found": "e38f2139bd0e2138d3f54741d8369b513d4ee2622000d46d2771f636754bc936",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 115,
+    "path": "scripts/gate22/gate22_analyse.py",
+    "expected": "e3590519a6cb34f7e3dee1bca101d4f73aede9222767085c26915a026b3fc3f0",
+    "found": "e3590519a6cb34f7e3dee1bca101d4f73aede9222767085c26915a026b3fc3f0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 116,
+    "path": "scripts/gate23/gate23_analyse.py",
+    "expected": "d34e8d37126230cb94e695d489d60f26d08f784fccdf4e14abac68635f33a49a",
+    "found": "d34e8d37126230cb94e695d489d60f26d08f784fccdf4e14abac68635f33a49a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 117,
+    "path": "scripts/gate23/gate23_extract.py",
+    "expected": "dbec3d01e30216ce8447ac1169c8c5137f7c955c65d7552fb14dc0ae247d9b2c",
+    "found": "dbec3d01e30216ce8447ac1169c8c5137f7c955c65d7552fb14dc0ae247d9b2c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 118,
+    "path": "scripts/gate23/gate23_judge.py",
+    "expected": "cf31c95ab924d8dc7812cdde6178eee5cb826a2f5ba87f7ee5c573c4e61a2411",
+    "found": "cf31c95ab924d8dc7812cdde6178eee5cb826a2f5ba87f7ee5c573c4e61a2411",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 119,
+    "path": "scripts/gate23/gate23_pairwise.py",
+    "expected": "4058f076ee73bb30b0a772081763be6f1e9b946f4f65700ffea8bafc437e457e",
+    "found": "4058f076ee73bb30b0a772081763be6f1e9b946f4f65700ffea8bafc437e457e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 120,
+    "path": "scripts/gate23/gate23_sample.py",
+    "expected": "b1344920cdf8ebe1428373620c0ebd41f56d16b3949b5c1c8a370138059d2f6c",
+    "found": "b1344920cdf8ebe1428373620c0ebd41f56d16b3949b5c1c8a370138059d2f6c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 121,
+    "path": "scripts/gate24/gate24.sbatch",
+    "expected": "51318b14e5c493bd2491ba95e2cf9d71d73a7aa88497a7b589615cb3779af788",
+    "found": "51318b14e5c493bd2491ba95e2cf9d71d73a7aa88497a7b589615cb3779af788",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 122,
+    "path": "scripts/gate24/gate24_inventory.py",
+    "expected": "a7d08ae2480da71d3ddb61789a03107c2c552611729771ef009e259ddf9a76cf",
+    "found": "a7d08ae2480da71d3ddb61789a03107c2c552611729771ef009e259ddf9a76cf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 123,
+    "path": "scripts/gate25/gate25.sbatch",
+    "expected": "760e90aa6a650ad1e0a5481d329e2ba2f3ab29dee847633e767b890375da91cd",
+    "found": "760e90aa6a650ad1e0a5481d329e2ba2f3ab29dee847633e767b890375da91cd",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 124,
+    "path": "scripts/gate25/gate25_analyse.py",
+    "expected": "efafa36ddeb0638b8d0696139d888f269b63372f8bef41ceb30aa416fc0c1bf3",
+    "found": "efafa36ddeb0638b8d0696139d888f269b63372f8bef41ceb30aa416fc0c1bf3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 125,
+    "path": "scripts/gate25/gate25_score.py",
+    "expected": "c62be750f597c5d6f665de09eaf598d0354e42e1080e9f10b8767df329916378",
+    "found": "c62be750f597c5d6f665de09eaf598d0354e42e1080e9f10b8767df329916378",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 126,
+    "path": "scripts/gate26/gate26.sbatch",
+    "expected": "fe3a65478820d0ddfc7a908c77b7d130dc61ff15165ae02fca79da81374c1529",
+    "found": "fe3a65478820d0ddfc7a908c77b7d130dc61ff15165ae02fca79da81374c1529",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 127,
+    "path": "scripts/gate26/gate26_analyse.py",
+    "expected": "915d610f380e4d4e6f5cc74251c328d0fcb2e2430a8b08050e480553276ad224",
+    "found": "915d610f380e4d4e6f5cc74251c328d0fcb2e2430a8b08050e480553276ad224",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 128,
+    "path": "scripts/gate26/gate26_merge_onebody.py",
+    "expected": "a059637e38d00039fa3aa08815deeb7a2138892a6ddca84d82a96f2d988a8be6",
+    "found": "a059637e38d00039fa3aa08815deeb7a2138892a6ddca84d82a96f2d988a8be6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 129,
+    "path": "scripts/gate26/gate26_onebody.py",
+    "expected": "a8d6aa5483118d98cbd10a1ea91aa6717ce335a4c2889e69f3ffd4515b1793e5",
+    "found": "a8d6aa5483118d98cbd10a1ea91aa6717ce335a4c2889e69f3ffd4515b1793e5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 130,
+    "path": "scripts/gate26/gate26_parse.py",
+    "expected": "ddf5e5cc1bdf9229201453453e0b7bd08f18718c96c0d0954f58b08f4e220856",
+    "found": "ddf5e5cc1bdf9229201453453e0b7bd08f18718c96c0d0954f58b08f4e220856",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 131,
+    "path": "scripts/gate26/gate26_score.py",
+    "expected": "1a2453ae06bca76c2bf4cfdc30c4c184b8549df1470bbc697156e0b718723535",
+    "found": "1a2453ae06bca76c2bf4cfdc30c4c184b8549df1470bbc697156e0b718723535",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 132,
+    "path": "scripts/gate27/gate27_analyse.py",
+    "expected": "39c24b212cf710b59da5d695441c6649aed177540dfc134d020aae8c13e33b64",
+    "found": "39c24b212cf710b59da5d695441c6649aed177540dfc134d020aae8c13e33b64",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 133,
+    "path": "scripts/gate27/gate27_data.py",
+    "expected": "2334708d8c35b5d62321e7fb1eca41dd4894000c61c94cf16be102234748626b",
+    "found": "2334708d8c35b5d62321e7fb1eca41dd4894000c61c94cf16be102234748626b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 134,
+    "path": "scripts/gate27/gate27_data.sbatch",
+    "expected": "1c963a5ce35f2a4e2a26ebcae91bbaa2453d488a0981536d8d1f969915514839",
+    "found": "1c963a5ce35f2a4e2a26ebcae91bbaa2453d488a0981536d8d1f969915514839",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 135,
+    "path": "scripts/gate27/gate27_extract.sbatch",
+    "expected": "ec49ea2ba455ed06d42f3910f91756422d83f3a4fe4cce56f9d70525646586b2",
+    "found": "ec49ea2ba455ed06d42f3910f91756422d83f3a4fe4cce56f9d70525646586b2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 136,
+    "path": "scripts/gate27/gate27_train.py",
+    "expected": "0def9bbbc6c06194389871f3eb07cbf3f6d5bee0008fda408d440061c3b7a3de",
+    "found": "0def9bbbc6c06194389871f3eb07cbf3f6d5bee0008fda408d440061c3b7a3de",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 137,
+    "path": "scripts/gate27/gate27_train.sbatch",
+    "expected": "7026df8e9299ddbf65bebfe2507e57492ca296cb21b249175dd10cb1ee7d5cba",
+    "found": "7026df8e9299ddbf65bebfe2507e57492ca296cb21b249175dd10cb1ee7d5cba",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 138,
+    "path": "scripts/gate28/gate28.sbatch",
+    "expected": "0ec941a7cb377b40ddfce09fbfed1941c21c82060e4acee26b2daafc50469c01",
+    "found": "0ec941a7cb377b40ddfce09fbfed1941c21c82060e4acee26b2daafc50469c01",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 139,
+    "path": "scripts/gate28/gate28_novelty.py",
+    "expected": "b1e9591b14441bbe287252b7e8d4713b3871f1c7f7cf9df7a63b12ee80eec91c",
+    "found": "b1e9591b14441bbe287252b7e8d4713b3871f1c7f7cf9df7a63b12ee80eec91c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 140,
+    "path": "scripts/gate29/gate29_analyse.py",
+    "expected": "68f0af1ec10270d81755bbf307bd2b06a7afcf2e97274c7a6d686ab63b4b6f40",
+    "found": "68f0af1ec10270d81755bbf307bd2b06a7afcf2e97274c7a6d686ab63b4b6f40",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 141,
+    "path": "scripts/gate29/gate29_baselines.py",
+    "expected": "d82fff7dcb3ed882e2bd3b1f5e89e1a575b23af087cd3b9e44e9f1818f84d538",
+    "found": "d82fff7dcb3ed882e2bd3b1f5e89e1a575b23af087cd3b9e44e9f1818f84d538",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 142,
+    "path": "scripts/gate29/gate29_baselines.sbatch",
+    "expected": "a1349d648fd39b624a23cc2b22a0c7c311633c95f2d69219e3056e033765ffc7",
+    "found": "a1349d648fd39b624a23cc2b22a0c7c311633c95f2d69219e3056e033765ffc7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 143,
+    "path": "scripts/gate29/gate29_featurize.py",
+    "expected": "5f323b7fdf27b2bcb788c754695c04306d95a2544a7c0869731d2540aa248bd2",
+    "found": "5f323b7fdf27b2bcb788c754695c04306d95a2544a7c0869731d2540aa248bd2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 144,
+    "path": "scripts/gate29/gate29_featurize.sbatch",
+    "expected": "3b783e7f174de0ca42cd7a3b2b439b3138d3c2772e4c311264830021d8b7561b",
+    "found": "3b783e7f174de0ca42cd7a3b2b439b3138d3c2772e4c311264830021d8b7561b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 145,
+    "path": "scripts/gate29/gate29_generate.py",
+    "expected": "905fbc5c91c908ed8aa272f934b7e4e50d7b515802ad36946b2d7514bbeedc9c",
+    "found": "905fbc5c91c908ed8aa272f934b7e4e50d7b515802ad36946b2d7514bbeedc9c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 146,
+    "path": "scripts/gate29/gate29_generate.sbatch",
+    "expected": "49531e99890946c3a0be9dd082a38137b6263b5b7410669013c84a629cce643d",
+    "found": "49531e99890946c3a0be9dd082a38137b6263b5b7410669013c84a629cce643d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 147,
+    "path": "scripts/gate29/gate29_model.py",
+    "expected": "929c9827d3dee5bb6cd9d58d4e94e6f23bb0197fc5e5f7b5b48543f8512ca5ab",
+    "found": "929c9827d3dee5bb6cd9d58d4e94e6f23bb0197fc5e5f7b5b48543f8512ca5ab",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 148,
+    "path": "scripts/gate29/gate29_novelty_hits.py",
+    "expected": "07e42f87cc12df2c0b017bc7d17ed922579406d664c549b198cfc9dd7e3e827e",
+    "found": "07e42f87cc12df2c0b017bc7d17ed922579406d664c549b198cfc9dd7e3e827e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 149,
+    "path": "scripts/gate29/gate29_novelty_hits.sbatch",
+    "expected": "26bd01423e716a36e16ecd33751c05e4c243e77b17352f931f943552a9dc4057",
+    "found": "26bd01423e716a36e16ecd33751c05e4c243e77b17352f931f943552a9dc4057",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 150,
+    "path": "scripts/gate29/gate29_prep.py",
+    "expected": "3bd100084dc0fead332a9a0800751b68537ffdb480ceb3f1bd721db339b54f1e",
+    "found": "3bd100084dc0fead332a9a0800751b68537ffdb480ceb3f1bd721db339b54f1e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 151,
+    "path": "scripts/gate29/gate29_prep.sbatch",
+    "expected": "51f1ed3fa99c7032f6a58979e0a07e4da44cf3598808bf38e8992a189f8f18f8",
+    "found": "51f1ed3fa99c7032f6a58979e0a07e4da44cf3598808bf38e8992a189f8f18f8",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 152,
+    "path": "scripts/gate29/gate29_rerank.sbatch",
+    "expected": "e336277675394f96945b8af478d5618e57a5be73a50789d783242fdf89bb8dc3",
+    "found": "e336277675394f96945b8af478d5618e57a5be73a50789d783242fdf89bb8dc3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 153,
+    "path": "scripts/gate29/gate29_rerank_prep.py",
+    "expected": "a725b0cf317af7189667aa9c11042ed7196b6eb626604cf662727407295675ce",
+    "found": "a725b0cf317af7189667aa9c11042ed7196b6eb626604cf662727407295675ce",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 154,
+    "path": "scripts/gate29/gate29_rerank_score.py",
+    "expected": "eda403d336da4af2cdf6f0d15f7b1453b67d5220a32cdba1f2a10f60fd286cdf",
+    "found": "eda403d336da4af2cdf6f0d15f7b1453b67d5220a32cdba1f2a10f60fd286cdf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 155,
+    "path": "scripts/gate29/gate29_smoke.sbatch",
+    "expected": "53e79333bcc46b7dd5728b48da9b2b8bb3c9ea50d4c91b0ebb382d0f671e45fe",
+    "found": "53e79333bcc46b7dd5728b48da9b2b8bb3c9ea50d4c91b0ebb382d0f671e45fe",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 156,
+    "path": "scripts/gate29/gate29_train.py",
+    "expected": "67a7073bc40bb0ae45b0c8aa5f0f93ac70a88ab4f58b0b15e89c384f911474cf",
+    "found": "67a7073bc40bb0ae45b0c8aa5f0f93ac70a88ab4f58b0b15e89c384f911474cf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 157,
+    "path": "scripts/gate29/gate29_train.sbatch",
+    "expected": "ba16151f37d3cac6455268595cd2cd360ce480006d680f5fb0ce5cc1d204240c",
+    "found": "ba16151f37d3cac6455268595cd2cd360ce480006d680f5fb0ce5cc1d204240c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 158,
+    "path": "scripts/gate29/gate29_verify.py",
+    "expected": "6b53e5563ab0fc2eca24542a25fb42335666fef9597a9bf673fc52da7e096378",
+    "found": "6b53e5563ab0fc2eca24542a25fb42335666fef9597a9bf673fc52da7e096378",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 159,
+    "path": "scripts/gate29/gate29_verify.sbatch",
+    "expected": "ce1204d5ab70506fb2ea06b193ef0c15ced2b31b5c2cb6de76da707a951aa821",
+    "found": "ce1204d5ab70506fb2ea06b193ef0c15ced2b31b5c2cb6de76da707a951aa821",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 160,
+    "path": "scripts/gate29/gate29_vtest.py",
+    "expected": "2736deb804c78be98d1859c11485f00b8881d1b2944d3edbf4e2a870d689ccdc",
+    "found": "2736deb804c78be98d1859c11485f00b8881d1b2944d3edbf4e2a870d689ccdc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 161,
+    "path": "scripts/gate29/gate29_vtest.sbatch",
+    "expected": "3a2223d0b8e36882fcff154a51098cdfa51036c6f72ae38cd10638d0226755bc",
+    "found": "3a2223d0b8e36882fcff154a51098cdfa51036c6f72ae38cd10638d0226755bc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 162,
+    "path": "scripts/gate3/clonotype_levels.py",
+    "expected": "4f4e6ad9a1b216b1893c6bda3c6459fa45e14f23e69b7d83e4289246a1cd9428",
+    "found": "4f4e6ad9a1b216b1893c6bda3c6459fa45e14f23e69b7d83e4289246a1cd9428",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 163,
+    "path": "scripts/gate3/gate3.py",
+    "expected": "3e3dc2cb21c60c932630b7831841f1615af75ad7ce4942ce4aaaf94945ad9253",
+    "found": "3e3dc2cb21c60c932630b7831841f1615af75ad7ce4942ce4aaaf94945ad9253",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 164,
+    "path": "scripts/gate3/gate3.sbatch",
+    "expected": "08849b8fbf28cfc8277276fde0f04eb53c2ad93f6187e180c74b3d9504370483",
+    "found": "08849b8fbf28cfc8277276fde0f04eb53c2ad93f6187e180c74b3d9504370483",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 165,
+    "path": "scripts/gate30/gate30_calib_prep.py",
+    "expected": "737b4d7811bd0fa5694266008c677d557abad4183852c27cc50eaa43e994fbe5",
+    "found": "737b4d7811bd0fa5694266008c677d557abad4183852c27cc50eaa43e994fbe5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 166,
+    "path": "scripts/gate30/gate30_calib_verify.sbatch",
+    "expected": "5a9edcf23b917e00885255597d31a9ba2e588d9f0383d16fd5c8a2023bed7be2",
+    "found": "5a9edcf23b917e00885255597d31a9ba2e588d9f0383d16fd5c8a2023bed7be2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 167,
+    "path": "scripts/gate30/gate30_claude_generate.py",
+    "expected": "c79f9bc2e33b09b9204947c964648c827f24dcff2ca6f7f44d82dfdc57600cdc",
+    "found": "c79f9bc2e33b09b9204947c964648c827f24dcff2ca6f7f44d82dfdc57600cdc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 168,
+    "path": "scripts/gate30/gate30_split.py",
+    "expected": "882cd0cbec80d8a3fe37e7ac4cc42018dd41ba170cdea0e952a0be62766e8128",
+    "found": "882cd0cbec80d8a3fe37e7ac4cc42018dd41ba170cdea0e952a0be62766e8128",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 169,
+    "path": "scripts/gate31/decoder_eval.sbatch",
+    "expected": "dc941b0eeb683957ca31cae8ac2eedadc427ff4c1e96b9b3a93a7d44f13cec06",
+    "found": "dc941b0eeb683957ca31cae8ac2eedadc427ff4c1e96b9b3a93a7d44f13cec06",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 170,
+    "path": "scripts/gate31/decoder_round.sbatch",
+    "expected": "657cd666e71b9b0502b19454c6ad290dae7c98e639dbabd781d7676d8ce9ca0d",
+    "found": "657cd666e71b9b0502b19454c6ad290dae7c98e639dbabd781d7676d8ce9ca0d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 171,
+    "path": "scripts/gate31/feat_all.sbatch",
+    "expected": "687c554159c42120da8daa0cf6d67e563bbe3b9978415476f21ba1bfda930bf4",
+    "found": "687c554159c42120da8daa0cf6d67e563bbe3b9978415476f21ba1bfda930bf4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 172,
+    "path": "scripts/gate31/frontier_gen.py",
+    "expected": "e255b831b38153740f628a3de3b688e99ef8dbf1a58d9ff0060414d0f0eeeb7f",
+    "found": "e255b831b38153740f628a3de3b688e99ef8dbf1a58d9ff0060414d0f0eeeb7f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 173,
+    "path": "scripts/gate31/loop/an.sbatch",
+    "expected": "941e3b5277079ef968ee9d484bb288639ae4c8ab789872a913625776999d31bf",
+    "found": "941e3b5277079ef968ee9d484bb288639ae4c8ab789872a913625776999d31bf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 174,
+    "path": "scripts/gate31/loop/cap.sbatch",
+    "expected": "7f39275f6024448a7babe3f9e61100769375d868270b353c9a4970b044ba4362",
+    "found": "7f39275f6024448a7babe3f9e61100769375d868270b353c9a4970b044ba4362",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 175,
+    "path": "scripts/gate31/loop/dec.sbatch",
+    "expected": "52e9d0138973801efc774f1d9d9478caca83891ff7d7011737607872e0d7ef46",
+    "found": "52e9d0138973801efc774f1d9d9478caca83891ff7d7011737607872e0d7ef46",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 176,
+    "path": "scripts/gate31/loop/dhgen.sbatch",
+    "expected": "18291c69da59a4780cfebbc944fff7a47b621a7c44984c8381e1120da869ead9",
+    "found": "18291c69da59a4780cfebbc944fff7a47b621a7c44984c8381e1120da869ead9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 177,
+    "path": "scripts/gate31/loop/dhver.sbatch",
+    "expected": "3efa1266c9568dd74287da64af25c19a20d31236eeab0427230eb988f6e8cfb7",
+    "found": "3efa1266c9568dd74287da64af25c19a20d31236eeab0427230eb988f6e8cfb7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 178,
+    "path": "scripts/gate31/loop/feat.sbatch",
+    "expected": "cf345cc820a682dec570717f2b0046f38b452d973c1492bd3d785397838e5383",
+    "found": "cf345cc820a682dec570717f2b0046f38b452d973c1492bd3d785397838e5383",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 179,
+    "path": "scripts/gate31/loop/gen.sbatch",
+    "expected": "d46b4143d08ea7fba72ceaa646820bffd1445055c700e154b80aba95bf01ebb4",
+    "found": "d46b4143d08ea7fba72ceaa646820bffd1445055c700e154b80aba95bf01ebb4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 180,
+    "path": "scripts/gate31/loop/grid_dec.sbatch",
+    "expected": "a59b517d57c6bf2baa81250f3495593c4bc7a882d4fa73e12ebdbda7d7525b2e",
+    "found": "a59b517d57c6bf2baa81250f3495593c4bc7a882d4fa73e12ebdbda7d7525b2e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 181,
+    "path": "scripts/gate31/loop/grid_dec_arms.txt",
+    "expected": "21091f91c315e2cd18c4236285cb9346834560ddb51a5906bf02e9eda25f9815",
+    "found": "21091f91c315e2cd18c4236285cb9346834560ddb51a5906bf02e9eda25f9815",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 182,
+    "path": "scripts/gate31/loop/grid_tlm.sbatch",
+    "expected": "ecfc0efdaa4209e65dafe710cd59d77bfa6309afe84e313f7ded863f10f1cb00",
+    "found": "ecfc0efdaa4209e65dafe710cd59d77bfa6309afe84e313f7ded863f10f1cb00",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 183,
+    "path": "scripts/gate31/loop/grid_tlm_arms.txt",
+    "expected": "9dbd9f9bcbd79fe7c3e92ee8454b504c695e983cfd5cf7a4e9585abb9b343515",
+    "found": "9dbd9f9bcbd79fe7c3e92ee8454b504c695e983cfd5cf7a4e9585abb9b343515",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 184,
+    "path": "scripts/gate31/loop/jobs_since_marker.sh",
+    "expected": "4ddbb69c3a2ed0cc4fff46dc5e9030bd1f84f08c23966c9cb1ab9e86d8755d5a",
+    "found": "4ddbb69c3a2ed0cc4fff46dc5e9030bd1f84f08c23966c9cb1ab9e86d8755d5a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 185,
+    "path": "scripts/gate31/loop/lists.sh",
+    "expected": "ce0bce71dae457cbbee6edddd34f60c4154a5c5bf83da93e565e2bf5be386c70",
+    "found": "ce0bce71dae457cbbee6edddd34f60c4154a5c5bf83da93e565e2bf5be386c70",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 186,
+    "path": "scripts/gate31/loop/mk.sbatch",
+    "expected": "fc2e37a60adbc136d1f63077fc2bbf0ab1ddf43948680ba4970aa28ac8d1dd80",
+    "found": "fc2e37a60adbc136d1f63077fc2bbf0ab1ddf43948680ba4970aa28ac8d1dd80",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 187,
+    "path": "scripts/gate31/loop/post.sbatch",
+    "expected": "7e88e4bf92f6e1e5c2749aabd64b1d306c0411571033e1cdd0838e4ef8571b68",
+    "found": "7e88e4bf92f6e1e5c2749aabd64b1d306c0411571033e1cdd0838e4ef8571b68",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 188,
+    "path": "scripts/gate31/loop/prepcheck.sbatch",
+    "expected": "9af27bbf1fb8dad53e2b3fa3c8d1a708455b8ea7d505cdfb62fb5ac564796576",
+    "found": "9af27bbf1fb8dad53e2b3fa3c8d1a708455b8ea7d505cdfb62fb5ac564796576",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 189,
+    "path": "scripts/gate31/loop/prop.sbatch",
+    "expected": "ae361dcf320594d9a0dda712e9a0a1bcee703ba4cb29585bac2e5c757fb40be1",
+    "found": "ae361dcf320594d9a0dda712e9a0a1bcee703ba4cb29585bac2e5c757fb40be1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 190,
+    "path": "scripts/gate31/loop/s1.sbatch",
+    "expected": "e77c09d745cd8e5735d4413a6ca89b8f4935635425beb4cef5ecedf30c5f0bf5",
+    "found": "e77c09d745cd8e5735d4413a6ca89b8f4935635425beb4cef5ecedf30c5f0bf5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 191,
+    "path": "scripts/gate31/loop/s1ver.sbatch",
+    "expected": "50356c3bd8097d5d8b5e3186954df8108b494c06e09f15b0aca0702f9d9f6a1a",
+    "found": "50356c3bd8097d5d8b5e3186954df8108b494c06e09f15b0aca0702f9d9f6a1a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 192,
+    "path": "scripts/gate31/loop/s2.sbatch",
+    "expected": "6eafe4190257d2059a4abcfa2e1f1820f47d4a3861eca7523f074f6e2a2b628b",
+    "found": "6eafe4190257d2059a4abcfa2e1f1820f47d4a3861eca7523f074f6e2a2b628b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 193,
+    "path": "scripts/gate31/loop/s2ver.sbatch",
+    "expected": "12d729b9f1924dbe169887b4ef0bb3387c06794450513557f7c5b73f77e91d3e",
+    "found": "12d729b9f1924dbe169887b4ef0bb3387c06794450513557f7c5b73f77e91d3e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 194,
+    "path": "scripts/gate31/loop/scaling_dec.sbatch",
+    "expected": "a4a2d03e1c11033ca2809f06d4a37349d6926f9400bfba47622414aec1dde910",
+    "found": "a4a2d03e1c11033ca2809f06d4a37349d6926f9400bfba47622414aec1dde910",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 195,
+    "path": "scripts/gate31/loop/scaling_prepcheck.sbatch",
+    "expected": "28ef1c12fc4fa93fbc3c08ce139d50191134254c7ed8e32a7a2de05ba2cb7266",
+    "found": "28ef1c12fc4fa93fbc3c08ce139d50191134254c7ed8e32a7a2de05ba2cb7266",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 196,
+    "path": "scripts/gate31/loop/scaling_size.sbatch",
+    "expected": "7f19dab302fa205706a9c08927f3386c69a4ff0e5d947eeea23d210da2392b6f",
+    "found": "7f19dab302fa205706a9c08927f3386c69a4ff0e5d947eeea23d210da2392b6f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 197,
+    "path": "scripts/gate31/loop/scanfeat.sbatch",
+    "expected": "dd83af5c0d33a40d599053d738948d4ff6e5d0a9d408b7d66ddf97d0ef5f4fa5",
+    "found": "dd83af5c0d33a40d599053d738948d4ff6e5d0a9d408b7d66ddf97d0ef5f4fa5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 198,
+    "path": "scripts/gate31/loop/smoke.sbatch",
+    "expected": "59028222aea05c4cb96ce9c1f9bfea43887352a1ec75aae24dd1fb91dc2a8cfc",
+    "found": "59028222aea05c4cb96ce9c1f9bfea43887352a1ec75aae24dd1fb91dc2a8cfc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 199,
+    "path": "scripts/gate31/loop/stage_tlm.sbatch",
+    "expected": "592a594da3cdf14f8c3890f8e3634116bb7d1dcde72e89c1bd17ce12d1c115ff",
+    "found": "592a594da3cdf14f8c3890f8e3634116bb7d1dcde72e89c1bd17ce12d1c115ff",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 200,
+    "path": "scripts/gate31/loop/submit_loop.sh",
+    "expected": "2382484d45d55b4f6c62bbf9838888d4406bee750a3c5d07b258d925a32797bc",
+    "found": "2382484d45d55b4f6c62bbf9838888d4406bee750a3c5d07b258d925a32797bc",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 201,
+    "path": "scripts/gate31/loop/tlm.sbatch",
+    "expected": "2d0528dcb3dbebbf5eaecde4607a70ccb4cc344138ec90627d44c92384c0a8af",
+    "found": "2d0528dcb3dbebbf5eaecde4607a70ccb4cc344138ec90627d44c92384c0a8af",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 202,
+    "path": "scripts/gate31/loop/ver.sbatch",
+    "expected": "6b4f87ec94f3f87389cceff7a31ffb1b503dc5c7cda55ff867a39a08720237f6",
+    "found": "6b4f87ec94f3f87389cceff7a31ffb1b503dc5c7cda55ff867a39a08720237f6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 203,
+    "path": "scripts/gate31/p8_arms.py",
+    "expected": "991798adaaec8efbe2d805f42d90d9e2db6c192533374ce6025f8850622d4c67",
+    "found": "991798adaaec8efbe2d805f42d90d9e2db6c192533374ce6025f8850622d4c67",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 204,
+    "path": "scripts/gate31/p8_assay.py",
+    "expected": "642e61739b0f5e4fed084f35156a022496bb6bfb845ecfb1651262e691d46717",
+    "found": "642e61739b0f5e4fed084f35156a022496bb6bfb845ecfb1651262e691d46717",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 205,
+    "path": "scripts/gate31/p8_dec_grid_analyse.py",
+    "expected": "0a0a7f8d33bdc3c2e9df56d8b203719741aa3be701ee6e2f078e441717be008d",
+    "found": "0a0a7f8d33bdc3c2e9df56d8b203719741aa3be701ee6e2f078e441717be008d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 206,
+    "path": "scripts/gate31/p8_dec_model.py",
+    "expected": "4c42b3f4320799630230298256ff053280db6a262d3befcfa58f0a112771c850",
+    "found": "4c42b3f4320799630230298256ff053280db6a262d3befcfa58f0a112771c850",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 207,
+    "path": "scripts/gate31/p8_dec_train.py",
+    "expected": "54cbc1a6427064002665ae3bc31a6aa318f34de944a1799fd57cdf8a140b4827",
+    "found": "54cbc1a6427064002665ae3bc31a6aa318f34de944a1799fd57cdf8a140b4827",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 208,
+    "path": "scripts/gate31/p8_fig9_numbers.py",
+    "expected": "a31a2bc130a64fb04353da4030d74699df47a0a6e32fa03b45a6bf9f6eeee253",
+    "found": "a31a2bc130a64fb04353da4030d74699df47a0a6e32fa03b45a6bf9f6eeee253",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 209,
+    "path": "scripts/gate31/p8_frontier_compare.py",
+    "expected": "3dcb62207d880c26e38a963cd95bf63b0205122e0a95fdcb762d1e0f37bc2db5",
+    "found": "3dcb62207d880c26e38a963cd95bf63b0205122e0a95fdcb762d1e0f37bc2db5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 210,
+    "path": "scripts/gate31/p8_gen_worker.py",
+    "expected": "a283f5786607f4fad14bac5a6a682bc09b5b8de3ed382466f5ad251a5cc529ec",
+    "found": "a283f5786607f4fad14bac5a6a682bc09b5b8de3ed382466f5ad251a5cc529ec",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 211,
+    "path": "scripts/gate31/p8_generate.py",
+    "expected": "404f84bd32603c24182c5cdc9600567961645251c29bc0ba83dbab91f451fe26",
+    "found": "404f84bd32603c24182c5cdc9600567961645251c29bc0ba83dbab91f451fe26",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 212,
+    "path": "scripts/gate31/p8_hits_queue.py",
+    "expected": "c91ca02f508cc9b13529888df9738bd82d52b59910c2f7b0379a437aa66f9b61",
+    "found": "c91ca02f508cc9b13529888df9738bd82d52b59910c2f7b0379a437aa66f9b61",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 213,
+    "path": "scripts/gate31/p8_llm_compare.py",
+    "expected": "ca9545d5c1fd1177e41f29fd4e50866751d091a15beb133537a1e2a6c9f052b6",
+    "found": "ca9545d5c1fd1177e41f29fd4e50866751d091a15beb133537a1e2a6c9f052b6",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 214,
+    "path": "scripts/gate31/p8_make_tasks.py",
+    "expected": "3c7f7479f80c45fdc856f0681634dcb8618bd03cac2cbbffad20c80a2d821648",
+    "found": "3c7f7479f80c45fdc856f0681634dcb8618bd03cac2cbbffad20c80a2d821648",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 215,
+    "path": "scripts/gate31/p8_next_round.py",
+    "expected": "bc81c95b54709886216839e6d557ecac002ddf9c136670afffca51d7c329aed7",
+    "found": "bc81c95b54709886216839e6d557ecac002ddf9c136670afffca51d7c329aed7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 216,
+    "path": "scripts/gate31/p8_prep.py",
+    "expected": "eadd45398b6fb2b7777f6e971807c749913b64f6975aa95321fcf7398796efd0",
+    "found": "eadd45398b6fb2b7777f6e971807c749913b64f6975aa95321fcf7398796efd0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 217,
+    "path": "scripts/gate31/p8_r0_analyse.py",
+    "expected": "083bfc7ab1f13e8e1ad706fdd81d51de022d2dbae3e331de41de3f66bc2dc93a",
+    "found": "083bfc7ab1f13e8e1ad706fdd81d51de022d2dbae3e331de41de3f66bc2dc93a",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 218,
+    "path": "scripts/gate31/p8_refs.py",
+    "expected": "ea1f319c05539bd56bdbb8d1543088489d084a1380121773ff5ff0beef4dc9b5",
+    "found": "ea1f319c05539bd56bdbb8d1543088489d084a1380121773ff5ff0beef4dc9b5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 219,
+    "path": "scripts/gate31/p8_round_analyse.py",
+    "expected": "4723299c1afe684d6539f6d16c1e6922ff22a092720e48173c20c08013febb58",
+    "found": "4723299c1afe684d6539f6d16c1e6922ff22a092720e48173c20c08013febb58",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 220,
+    "path": "scripts/gate31/p8_scaling_a.py",
+    "expected": "f81fc35bc5867f178b3cb2b1b2d087ce5c7743d2f5d6ec61bbd51763b722cb3f",
+    "found": "f81fc35bc5867f178b3cb2b1b2d087ce5c7743d2f5d6ec61bbd51763b722cb3f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 221,
+    "path": "scripts/gate31/p8_scaling_b.py",
+    "expected": "ef2d9bc2017b8cb47bc84918ef318e39490638d0c1012be553f55b4d8b7bf572",
+    "found": "ef2d9bc2017b8cb47bc84918ef318e39490638d0c1012be553f55b4d8b7bf572",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 222,
+    "path": "scripts/gate31/p8_scaling_size.py",
+    "expected": "64a0b2616375e77cfa6fce8f249f05e3a5cc6222659b5f221d9354e108be218f",
+    "found": "64a0b2616375e77cfa6fce8f249f05e3a5cc6222659b5f221d9354e108be218f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 223,
+    "path": "scripts/gate31/p8_scan.py",
+    "expected": "829de82d5ad0363b85dba3507dc704602b8fddd2f04fc21e4a37971892854d60",
+    "found": "829de82d5ad0363b85dba3507dc704602b8fddd2f04fc21e4a37971892854d60",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 224,
+    "path": "scripts/gate31/p8_titration_analyse.py",
+    "expected": "d3a86c05bcb78aae35ab5868ea9018ab53973cab531ebc03597995f12ac9469d",
+    "found": "d3a86c05bcb78aae35ab5868ea9018ab53973cab531ebc03597995f12ac9469d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 225,
+    "path": "scripts/gate31/p8_verify_staged.py",
+    "expected": "fac4d0fa229710d55e514b54c453cd90922a94a2bbbd23bbc6a5ebea981d936d",
+    "found": "fac4d0fa229710d55e514b54c453cd90922a94a2bbbd23bbc6a5ebea981d936d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 226,
+    "path": "scripts/gate31/qwen_match/make_tasks.py",
+    "expected": "200beaa12c929ee5e66929a95507e960aee567ea01c356f3adcdae8fb072dea3",
+    "found": "200beaa12c929ee5e66929a95507e960aee567ea01c356f3adcdae8fb072dea3",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 227,
+    "path": "scripts/gate31/qwen_match/qwen_match.sbatch",
+    "expected": "b6ae35b8f41a518c9070e52e9c7e706d9dc8f54bc536a7770f588776f05d5c8c",
+    "found": "b6ae35b8f41a518c9070e52e9c7e706d9dc8f54bc536a7770f588776f05d5c8c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 228,
+    "path": "scripts/gate31/qwen_match/qwen_worker.py",
+    "expected": "c7115c26ee1e952c37e3b77219c998cc1a453e46fad8beccd3117b7ca64c108d",
+    "found": "c7115c26ee1e952c37e3b77219c998cc1a453e46fad8beccd3117b7ca64c108d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 229,
+    "path": "scripts/gate31/qwen_match/to_verify_format.py",
+    "expected": "cca1c48cd4b7fb2ac30a903543e3997940f69ea12992147ad2b019529de008fe",
+    "found": "cca1c48cd4b7fb2ac30a903543e3997940f69ea12992147ad2b019529de008fe",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 230,
+    "path": "scripts/gate31/qwen_match/verify_cpu.sbatch",
+    "expected": "78d631eb6da43c3d9c9cae960b984cd930e242ffb88577e1cccd9379e7826cfe",
+    "found": "78d631eb6da43c3d9c9cae960b984cd930e242ffb88577e1cccd9379e7826cfe",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 231,
+    "path": "scripts/gate31/r0_tlm.sbatch",
+    "expected": "3f5b958e5b9a4c6267dc573e340f8fa0bb05734e69859f60be60919706ee9349",
+    "found": "3f5b958e5b9a4c6267dc573e340f8fa0bb05734e69859f60be60919706ee9349",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 232,
+    "path": "scripts/gate31/r1_gen.sbatch",
+    "expected": "79af797d65f25807df01f934d586388badb1128467791b45b772a3f8b0dd4c57",
+    "found": "79af797d65f25807df01f934d586388badb1128467791b45b772a3f8b0dd4c57",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 233,
+    "path": "scripts/gate31/r1_label_summary.py",
+    "expected": "031896b8a5cdfe0e0576676131dac5899393b01aea42ea1ccbbfb0ad32528ffa",
+    "found": "031896b8a5cdfe0e0576676131dac5899393b01aea42ea1ccbbfb0ad32528ffa",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 234,
+    "path": "scripts/gate31/r1_verify.sbatch",
+    "expected": "b6c25a277fe43ebbfba43e581d3b795622121394c8a54aaa5c6ca44ebc5ac7c7",
+    "found": "b6c25a277fe43ebbfba43e581d3b795622121394c8a54aaa5c6ca44ebc5ac7c7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 235,
+    "path": "scripts/gate31/stmts_all.py",
+    "expected": "86badcad9d9b562d56a742772f16760e621292581812ebb7e302e9fe82d60a29",
+    "found": "86badcad9d9b562d56a742772f16760e621292581812ebb7e302e9fe82d60a29",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 236,
+    "path": "scripts/gate4/addenda.sbatch",
+    "expected": "a0962f701a17db3dc496281442450a95e0c8b5bc58947e3804a30852038b2c10",
+    "found": "a0962f701a17db3dc496281442450a95e0c8b5bc58947e3804a30852038b2c10",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 237,
+    "path": "scripts/gate4/analyse.sbatch",
+    "expected": "b1aa33dd9fb2b2dbace362333e1b48e414471f9956c0bf5cb82ae0a30ec2890d",
+    "found": "b1aa33dd9fb2b2dbace362333e1b48e414471f9956c0bf5cb82ae0a30ec2890d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 238,
+    "path": "scripts/gate4/dms_alt_split.py",
+    "expected": "29e15d2b31ff32d78307fd1c53d1f8f91e6fd3ec21dbb95877439493a8a7ad3d",
+    "found": "29e15d2b31ff32d78307fd1c53d1f8f91e6fd3ec21dbb95877439493a8a7ad3d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 239,
+    "path": "scripts/gate4/dms_alt_split.sbatch",
+    "expected": "81a8c6bc4b351c7d1c152142569b9d711749ac2a10976d8a728cf73af3bdb499",
+    "found": "81a8c6bc4b351c7d1c152142569b9d711749ac2a10976d8a728cf73af3bdb499",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 240,
+    "path": "scripts/gate4/dms_analyse.py",
+    "expected": "7a4018d2ab1692b57fbdebb6f259d9e1eaab7683109b013de2616d95ae6a26eb",
+    "found": "7a4018d2ab1692b57fbdebb6f259d9e1eaab7683109b013de2616d95ae6a26eb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 241,
+    "path": "scripts/gate4/dms_analyse.sbatch",
+    "expected": "1d6a268eef937f47bca0633a7fb7689440794ad70bf5eb9e9ae74105e9eb468c",
+    "found": "1d6a268eef937f47bca0633a7fb7689440794ad70bf5eb9e9ae74105e9eb468c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 242,
+    "path": "scripts/gate4/dms_propose.py",
+    "expected": "e73dfa3fc6537a3ae558d8530a3349161e6b6c3d7a5922039b368b39991ba9d2",
+    "found": "e73dfa3fc6537a3ae558d8530a3349161e6b6c3d7a5922039b368b39991ba9d2",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 243,
+    "path": "scripts/gate4/dms_propose.sbatch",
+    "expected": "7e5a163f7f3c7956ac35070620eb7f183af22e1e6bc2b8e13f6492d7042dd931",
+    "found": "7e5a163f7f3c7956ac35070620eb7f183af22e1e6bc2b8e13f6492d7042dd931",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 244,
+    "path": "scripts/gate4/dms_verify.py",
+    "expected": "537a3605e1061a4c6d5515fe5c96afd896c70293973e2ad37299b39f7435f47e",
+    "found": "537a3605e1061a4c6d5515fe5c96afd896c70293973e2ad37299b39f7435f47e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 245,
+    "path": "scripts/gate4/dms_verify.sbatch",
+    "expected": "f4ce0ca5001e08c1400bf6e2b57330cf663c21e35c2c37162229e5b0a652f14f",
+    "found": "f4ce0ca5001e08c1400bf6e2b57330cf663c21e35c2c37162229e5b0a652f14f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 246,
+    "path": "scripts/gate4/propose.sbatch",
+    "expected": "b61039de8f032af940ce0edad11b13606f29de2c0bcd83c4f01ea1cb97566576",
+    "found": "b61039de8f032af940ce0edad11b13606f29de2c0bcd83c4f01ea1cb97566576",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 247,
+    "path": "scripts/gate4/scan_analyse.py",
+    "expected": "01ed6e650e4bb479646ec0d6f1b21e7661063df132822087cc40012218552670",
+    "found": "01ed6e650e4bb479646ec0d6f1b21e7661063df132822087cc40012218552670",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 248,
+    "path": "scripts/gate4/scan_propose.py",
+    "expected": "e3dda5616ea7db00fe10cc8daf2eb200facb80ae806621ca04f8e1429938d073",
+    "found": "e3dda5616ea7db00fe10cc8daf2eb200facb80ae806621ca04f8e1429938d073",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 249,
+    "path": "scripts/gate4/scan_verify.py",
+    "expected": "4a30db3b8031b17eb250dc0f5262d65a2ebb3e8103834c0d16564a03c3ba19b0",
+    "found": "4a30db3b8031b17eb250dc0f5262d65a2ebb3e8103834c0d16564a03c3ba19b0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 250,
+    "path": "scripts/gate4/verifier_error_strata.py",
+    "expected": "a535a231c7fda59763b12736dac423d6aef8934a4a8380e2d82a18603934a9c7",
+    "found": "a535a231c7fda59763b12736dac423d6aef8934a4a8380e2d82a18603934a9c7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 251,
+    "path": "scripts/gate4/verify_scan.sbatch",
+    "expected": "a2ce39b2269acb3bae325256d5b4e667e086d76b48be54880a3f228999782d7b",
+    "found": "a2ce39b2269acb3bae325256d5b4e667e086d76b48be54880a3f228999782d7b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 252,
+    "path": "scripts/gate5/gate5_adjudicate.py",
+    "expected": "31a58bc854e3e23ca2ec783bd0d1f3434975e45b2aab7ae54e11249936386bd1",
+    "found": "31a58bc854e3e23ca2ec783bd0d1f3434975e45b2aab7ae54e11249936386bd1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 253,
+    "path": "scripts/gate5/gate5_adjudicate.sbatch",
+    "expected": "1b992364d0a8155179d7fe28f56afdd742598bdd13567a9e849640e56d786802",
+    "found": "1b992364d0a8155179d7fe28f56afdd742598bdd13567a9e849640e56d786802",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 254,
+    "path": "scripts/gate5/gate5_analyse.py",
+    "expected": "ada00b9898b40e44bdde77bcf6b1301cf3113e9eb606b16ef8fd84bdc745bfd0",
+    "found": "ada00b9898b40e44bdde77bcf6b1301cf3113e9eb606b16ef8fd84bdc745bfd0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 255,
+    "path": "scripts/gate5/gate5_analyse.sbatch",
+    "expected": "ccba40e135347ecc351e53e5dba7736f17580cecc3d2d2c42df722171ac0f35d",
+    "found": "ccba40e135347ecc351e53e5dba7736f17580cecc3d2d2c42df722171ac0f35d",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 256,
+    "path": "scripts/gate5/gate5_analyse2.sbatch",
+    "expected": "711fdac7ff765d820789f497dfde71651bf4ca5354fe0eec9dca5e6d6aafd789",
+    "found": "711fdac7ff765d820789f497dfde71651bf4ca5354fe0eec9dca5e6d6aafd789",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 257,
+    "path": "scripts/gate5/gate5_analyse3.sbatch",
+    "expected": "d5cf57a33730bddbf63eabfed2e3873d22f531e1194eab7a6968c93797b62434",
+    "found": "d5cf57a33730bddbf63eabfed2e3873d22f531e1194eab7a6968c93797b62434",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 258,
+    "path": "scripts/gate5/gate5_build_verify.py",
+    "expected": "3e73efbb6a90e33c05fe886900607e50cc04672542b11ce84336386c38be10a1",
+    "found": "3e73efbb6a90e33c05fe886900607e50cc04672542b11ce84336386c38be10a1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 259,
+    "path": "scripts/gate5/gate5_dry.sbatch",
+    "expected": "68e143c89d34a4f55fa41ad9e55afab8a371dcfda15734f8f9da7c60889c2851",
+    "found": "68e143c89d34a4f55fa41ad9e55afab8a371dcfda15734f8f9da7c60889c2851",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 260,
+    "path": "scripts/gate5/gate5_test.sbatch",
+    "expected": "8aeb4babbd694a88458ae50cb8c34f00af2bfa5e9791f431b3ac91d723c22617",
+    "found": "8aeb4babbd694a88458ae50cb8c34f00af2bfa5e9791f431b3ac91d723c22617",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 261,
+    "path": "scripts/gate5/gate5_topup.py",
+    "expected": "f8bee2ee45a11c15507ab9b6ae876c79caa640a757a3d7bf406b64be3c4befc1",
+    "found": "f8bee2ee45a11c15507ab9b6ae876c79caa640a757a3d7bf406b64be3c4befc1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 262,
+    "path": "scripts/gate5/gate5_topup.sbatch",
+    "expected": "82f57fa4bdb62237917363fd97d6c5608cfa53aa371df1a0ad0d8613823355e7",
+    "found": "82f57fa4bdb62237917363fd97d6c5608cfa53aa371df1a0ad0d8613823355e7",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 263,
+    "path": "scripts/gate5/gate5_topup3.py",
+    "expected": "5671af5f82b4ef64aace4cd80d65bcfe84d03076f24340fb5ea02974a2eb8953",
+    "found": "5671af5f82b4ef64aace4cd80d65bcfe84d03076f24340fb5ea02974a2eb8953",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 264,
+    "path": "scripts/gate5/gate5_topup3.sbatch",
+    "expected": "65fe6251261b64e483e5e0b3a123c841e050bd84a1894b33dcaac5680784abe9",
+    "found": "65fe6251261b64e483e5e0b3a123c841e050bd84a1894b33dcaac5680784abe9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 265,
+    "path": "scripts/gate5/gate5_verify.sbatch",
+    "expected": "11dbf5c08ae6d24b9b9680069975826e043556c4686f3f76815236679cf410fb",
+    "found": "11dbf5c08ae6d24b9b9680069975826e043556c4686f3f76815236679cf410fb",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 266,
+    "path": "scripts/gate6/gate6.sbatch",
+    "expected": "27bdcb723cf23a77a51ee9a462aaa7998bb7861e234a4a70e9c89176be1cd4ea",
+    "found": "27bdcb723cf23a77a51ee9a462aaa7998bb7861e234a4a70e9c89176be1cd4ea",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 267,
+    "path": "scripts/gate6/gate6_embed_split.py",
+    "expected": "1812ce352a777c97eb460828e6df3dbd91512603748fbe1464a18631ce37f6b9",
+    "found": "1812ce352a777c97eb460828e6df3dbd91512603748fbe1464a18631ce37f6b9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 268,
+    "path": "scripts/gate6/gate6b.sbatch",
+    "expected": "4169d7c204c82b15bb72780263c854fc2e0de0d1e93cb30d3587eca8db9139d4",
+    "found": "4169d7c204c82b15bb72780263c854fc2e0de0d1e93cb30d3587eca8db9139d4",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 269,
+    "path": "scripts/gate6/gate6b_independent_leakage.py",
+    "expected": "3f5bf43d61715dd6a26b60d2285e06ef3cd72b2c95bed35a1c64e024c215bf00",
+    "found": "3f5bf43d61715dd6a26b60d2285e06ef3cd72b2c95bed35a1c64e024c215bf00",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 270,
+    "path": "scripts/gate6/gate6c.sbatch",
+    "expected": "f769652a27b0ad87672611b7474f4ab3eafb60fcc7ea3c9f5cbc5dbd217b7e19",
+    "found": "f769652a27b0ad87672611b7474f4ab3eafb60fcc7ea3c9f5cbc5dbd217b7e19",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 271,
+    "path": "scripts/gate6/gate6c_sample_pairs.py",
+    "expected": "d43d8a6a47382989a9e582ce1ab3a608bbd27aa8f2865cd3c56a2828cda518b9",
+    "found": "d43d8a6a47382989a9e582ce1ab3a608bbd27aa8f2865cd3c56a2828cda518b9",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 272,
+    "path": "scripts/gate6/gate6d_split_v2.py",
+    "expected": "8db99626aa777335c3310d8a08cdd9de803500f973d8534b9f86abb823929d4f",
+    "found": "8db99626aa777335c3310d8a08cdd9de803500f973d8534b9f86abb823929d4f",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 273,
+    "path": "scripts/gate7/gate7_analyse.py",
+    "expected": "b8d45207e70ed8a3cf70c62cee7543b7cfc854a0f7e95baed938519569b1c507",
+    "found": "b8d45207e70ed8a3cf70c62cee7543b7cfc854a0f7e95baed938519569b1c507",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 274,
+    "path": "scripts/gate7/gate7_analyse.sbatch",
+    "expected": "d0827891ca59e10e68e8b4d2569f1aa21d33f7f687b8cc687142a4cea1599066",
+    "found": "d0827891ca59e10e68e8b4d2569f1aa21d33f7f687b8cc687142a4cea1599066",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 275,
+    "path": "scripts/gate7/gate7_dry.sbatch",
+    "expected": "72aaa7dd6bd26e9bad714315ba9c46e54f710c528f3b54484d5b7f8697ec19fe",
+    "found": "72aaa7dd6bd26e9bad714315ba9c46e54f710c528f3b54484d5b7f8697ec19fe",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 276,
+    "path": "scripts/gate7/gate7_run.py",
+    "expected": "3a4c33b10c65cc39ab21d7df8b3b2336a3bd1151b6d5a565162e9519a06f3846",
+    "found": "3a4c33b10c65cc39ab21d7df8b3b2336a3bd1151b6d5a565162e9519a06f3846",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 277,
+    "path": "scripts/gate7/gate7_run.sbatch",
+    "expected": "e11fdca093756ab9f17ba075d1ca62e837a459a588833fa529004b8cad4fe6e1",
+    "found": "e11fdca093756ab9f17ba075d1ca62e837a459a588833fa529004b8cad4fe6e1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 278,
+    "path": "scripts/gate8/gate8_extract.py",
+    "expected": "1985fdb6b421c04a5524d9007afcdc388f749cf3288c608a2ac8a78ab886c7df",
+    "found": "1985fdb6b421c04a5524d9007afcdc388f749cf3288c608a2ac8a78ab886c7df",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 279,
+    "path": "scripts/gate8/gate8_extract.sbatch",
+    "expected": "450674284a21393f1034a4b86b70da0716911c869ee10e1a5e6d69d7749465ad",
+    "found": "450674284a21393f1034a4b86b70da0716911c869ee10e1a5e6d69d7749465ad",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 280,
+    "path": "scripts/gate9/gate9.sbatch",
+    "expected": "f41d40809812496104c9163a2a3b411ca4bd952319c6c08a756e5c4c7f653a5e",
+    "found": "f41d40809812496104c9163a2a3b411ca4bd952319c6c08a756e5c4c7f653a5e",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 281,
+    "path": "scripts/gate9/gate9_heads.py",
+    "expected": "e428c0e327a0dcccc2e2c996a7a7d0f7ec0829cc7a232b89e51cc6f9de683c04",
+    "found": "e428c0e327a0dcccc2e2c996a7a7d0f7ec0829cc7a232b89e51cc6f9de683c04",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 282,
+    "path": "scripts/gate9/gate9c.sbatch",
+    "expected": "62cb74b6a4696dc19e94f189a082de60fa376c632704dca4e3e42a53853aed57",
+    "found": "62cb74b6a4696dc19e94f189a082de60fa376c632704dca4e3e42a53853aed57",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 283,
+    "path": "scripts/sandbox/sandbox_pool.py",
+    "expected": "04bbfea8164d10a750ba26e72b118f8ff09f40c40ec199e59eb8cc892aa7a30b",
+    "found": "04bbfea8164d10a750ba26e72b118f8ff09f40c40ec199e59eb8cc892aa7a30b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 284,
+    "path": "scripts/sandbox/sandbox_tests.py",
+    "expected": "c4cfa83a9c4365e497b5cd64ce5133bfa2731e9483828a8207b218d5178c97c5",
+    "found": "c4cfa83a9c4365e497b5cd64ce5133bfa2731e9483828a8207b218d5178c97c5",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 285,
+    "path": "scripts/sandbox/sandbox_worker.py",
+    "expected": "ca7fa0ed4fc62259618b3b8ce17897cbbf2b1d35f95af01f79c3063d218d7dcf",
+    "found": "ca7fa0ed4fc62259618b3b8ce17897cbbf2b1d35f95af01f79c3063d218d7dcf",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 286,
+    "path": "scripts/sandbox/verify_fast.py",
+    "expected": "f3e2a0e913a067c49baeb88db9b307fdfea6db7289796edaf601e0a34c5f8a1c",
+    "found": "f3e2a0e913a067c49baeb88db9b307fdfea6db7289796edaf601e0a34c5f8a1c",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 287,
+    "path": "scripts/screen/gen_screen.py",
+    "expected": "12c2c86362acbd1c61f850dab6adc15133bb5c6d36c3d95fa7dab82266e24236",
+    "found": "12c2c86362acbd1c61f850dab6adc15133bb5c6d36c3d95fa7dab82266e24236",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 288,
+    "path": "scripts/screen/screen_analyse.py",
+    "expected": "7e5e7af0d452ef559f1894db777e520e73e690fdf9f05b56e77e546f1226b771",
+    "found": "7e5e7af0d452ef559f1894db777e520e73e690fdf9f05b56e77e546f1226b771",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 289,
+    "path": "scripts/screen/screen_gen.sbatch",
+    "expected": "603ab47d5122b1b5644c0ea889489ed1d700ab3f5fadb40559f556da7021e7e1",
+    "found": "603ab47d5122b1b5644c0ea889489ed1d700ab3f5fadb40559f556da7021e7e1",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 290,
+    "path": "scripts/screen/screen_gen_extra.sbatch",
+    "expected": "24cf68109f745b969adff291899f5379efbfa1c2be02ab46642a0ddeb3acb4a0",
+    "found": "24cf68109f745b969adff291899f5379efbfa1c2be02ab46642a0ddeb3acb4a0",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 291,
+    "path": "scripts/screen/screen_verify.sbatch",
+    "expected": "85c36d94dd6538907a23bc2c106bf7d4eb02a0a3ec0823e706a9e19201536427",
+    "found": "85c36d94dd6538907a23bc2c106bf7d4eb02a0a3ec0823e706a9e19201536427",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 292,
+    "path": "scripts/screen/stage_models.py",
+    "expected": "acfe1d58ad4c09c6ebbc24a334244961bf9e36267e4b2a47ec807a3f0ed03a1b",
+    "found": "acfe1d58ad4c09c6ebbc24a334244961bf9e36267e4b2a47ec807a3f0ed03a1b",
+    "match": true
+  },
+  {
+    "manifest": "HASHES_SCRIPTS.txt",
+    "line": 293,
+    "path": "scripts/screen/verify_samples.py",
+    "expected": "e4b54f2b91dea0d963bdd35532610a6551c8e8549c85b1a6f9b7d93784832fd1",
+    "found": "e4b54f2b91dea0d963bdd35532610a6551c8e8549c85b1a6f9b7d93784832fd1",
+    "match": true
+  }
+]

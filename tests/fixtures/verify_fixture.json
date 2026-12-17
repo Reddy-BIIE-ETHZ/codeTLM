@@ -1,0 +1,30 @@
+{
+ "problems": [
+  "code_contests:train:00031:74",
+  "taco:train:00000:558",
+  "code_contests:train:00036:67"
+ ],
+ "programs": [
+  "code_contests:train:00031:74|phi4|9",
+  "code_contests:train:00031:74|phi4|3",
+  "code_contests:train:00031:74|phi4|14",
+  "code_contests:train:00031:74|qwen32b|2",
+  "code_contests:train:00031:74|qwen15b|1",
+  "code_contests:train:00031:74|qwen32b|5",
+  "taco:train:00000:558|phi4|3",
+  "taco:train:00000:558|qwen7b|8",
+  "taco:train:00000:558|phi4|6",
+  "taco:train:00000:558|qwen15b|10",
+  "taco:train:00000:558|deepseek67b|4",
+  "taco:train:00000:558|qwen32b|5",
+  "code_contests:train:00036:67|yicoder9b|12",
+  "code_contests:train:00036:67|yicoder9b|2",
+  "code_contests:train:00036:67|phi4|0",
+  "code_contests:train:00036:67|qwen32b|9",
+  "code_contests:train:00036:67|granite8b|5",
+  "code_contests:train:00036:67|phi4|7"
+ ],
+ "decoder_problem_text_of": "code_contests:train:00002:322",
+ "decoder_memory_tokens": 48,
+ "built_from": "research checkpoints gate13 (Lock heads), gate27 (per-test heads), gate31/r0 (27.6M decoder, split v3, seed 0); features: layer 18 of Qwen2.5-Coder-7B, mean over tokens without the first"
+}

@@ -1,0 +1,70 @@
+panel,item,value,source,plotted
+a,"codeTLM decoder (27.6M), easy stratum (n = 100), pass@16",0.1757,fig9_numbers.json (pass@16_by_stratum; mean of 3 seeds),yes
+a,"Qwen-7B, matched sampler, easy stratum (n = 100), pass@16",0.9796,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Sonnet 5.5, easy stratum (n = 100), pass@16",0.9700,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Opus 5.5, easy stratum (n = 100), pass@16",0.9800,fig9_numbers.json (pass@16_by_stratum),yes
+a,"codeTLM decoder (27.6M), medium stratum (n = 120), pass@16",0.0124,fig9_numbers.json (pass@16_by_stratum; mean of 3 seeds),yes
+a,"Qwen-7B, matched sampler, medium stratum (n = 120), pass@16",0.4731,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Sonnet 5.5, medium stratum (n = 120), pass@16",0.9583,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Opus 5.5, medium stratum (n = 120), pass@16",0.9417,fig9_numbers.json (pass@16_by_stratum),yes
+a,"codeTLM decoder (27.6M), hard stratum (n = 120), pass@16",0.0001,fig9_numbers.json (pass@16_by_stratum; mean of 3 seeds),yes
+a,"Qwen-7B, matched sampler, hard stratum (n = 120), pass@16",0.0700,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Sonnet 5.5, hard stratum (n = 120), pass@16",0.8917,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Opus 5.5, hard stratum (n = 120), pass@16",0.8750,fig9_numbers.json (pass@16_by_stratum),yes
+a,"codeTLM decoder (27.6M), unsolved stratum (n = 120), pass@16",0.0000,fig9_numbers.json (pass@16_by_stratum; mean of 3 seeds),yes
+a,"Qwen-7B, matched sampler, unsolved stratum (n = 120), pass@16",0.0040,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Sonnet 5.5, unsolved stratum (n = 120), pass@16",0.5500,fig9_numbers.json (pass@16_by_stratum),yes
+a,"Opus 5.5, unsolved stratum (n = 120), pass@16",0.5917,fig9_numbers.json (pass@16_by_stratum),yes
+b,"codeTLM decoder, k = 1",0.0054,fig9_data.csv; GPU-s per problem 0.00437 (0.00437 GPU-s per sample),yes
+b,"codeTLM decoder, k = 4",0.0115,fig9_data.csv; GPU-s per problem 0.01748 (0.00437 GPU-s per sample),yes
+b,"codeTLM decoder, k = 16",0.0219,fig9_data.csv; GPU-s per problem 0.06992 (0.00437 GPU-s per sample),yes
+b,"codeTLM decoder, k = 100",0.0409,fig9_data.csv; GPU-s per problem 0.437 (0.00437 GPU-s per sample),yes
+b,"codeTLM decoder, k = 1000",0.0662,fig9_data.csv; GPU-s per problem 4.37 (0.00437 GPU-s per sample),yes
+b,"Qwen-7B matched, k = 1",0.0770,fig9_data.csv; GPU-s per problem 0.553 (0.553 GPU-s per sample),yes
+b,"Qwen-7B matched, k = 4",0.1527,fig9_data.csv; GPU-s per problem 2.212 (0.553 GPU-s per sample),yes
+b,"Qwen-7B matched, k = 16",0.2249,fig9_data.csv; GPU-s per problem 8.848 (0.553 GPU-s per sample),yes
+b,"Qwen-7B matched, k = 100",0.3143,fig9_data.csv; GPU-s per problem 55.3 (0.553 GPU-s per sample),yes
+b,"Qwen2.5-Coder-1.5B (table, 1,861 problems), k = 1",0.0338,llm_comparison.json; GPU-s per problem 0.5707 (0.5707 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-1.5B (table, 1,861 problems), k = 4",0.0759,llm_comparison.json; GPU-s per problem 2.283 (0.5707 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-1.5B (table, 1,861 problems), k = 16",0.1290,llm_comparison.json; GPU-s per problem 9.13 (0.5707 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-7B (table, 1,861 problems), k = 1",0.0783,llm_comparison.json; GPU-s per problem 1.189 (1.189 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-7B (table, 1,861 problems), k = 4",0.1563,llm_comparison.json; GPU-s per problem 4.755 (1.189 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-7B (table, 1,861 problems), k = 16",0.2461,llm_comparison.json; GPU-s per problem 19.02 (1.189 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-32B (table, 1,861 problems), k = 1",0.1286,llm_comparison.json; GPU-s per problem 3.753 (3.753 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-32B (table, 1,861 problems), k = 4",0.2401,llm_comparison.json; GPU-s per problem 15.01 (3.753 GPU-s per sample),ST6
+b,"Qwen2.5-Coder-32B (table, 1,861 problems), k = 16",0.3332,llm_comparison.json; GPU-s per problem 60.05 (3.753 GPU-s per sample),ST6
+c,"27.6M parameters, 378 problems, 2.12e+15 FLOPs",0.0013,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"27.6M parameters, 1163 problems, 7.02e+15 FLOPs",0.0062,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"27.6M parameters, 1930 problems, 1.14e+16 FLOPs",0.0187,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"27.6M parameters, 3387 problems, 1.97e+16 FLOPs",0.0297,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"27.6M parameters, 6222 problems, 3.61e+16 FLOPs",0.0843,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"7.5M parameters, 1930 problems, 3.09e+15 FLOPs",0.0052,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"7.5M parameters, 6222 problems, 9.81e+15 FLOPs",0.0328,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"92M parameters, 1930 problems, 3.78e+16 FLOPs",0.0225,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"92M parameters, 6222 problems, 1.2e+17 FLOPs",0.0928,fig9_data.csv panel b (equal-weighted pass@100) and the FLOPs of partB json,yes
+c,"Qwen2.5-Coder 1.5B (table, population-weighted pass@16), 5.09e+22 FLOPs",0.1290,fig9_data.csv panel c,ST6
+c,"Qwen2.5-Coder 7B (table, population-weighted pass@16), 2.51e+23 FLOPs",0.2461,fig9_data.csv panel c,ST6
+c,"Qwen2.5-Coder 32B (table, population-weighted pass@16), 1.08e+24 FLOPs",0.3332,fig9_data.csv panel c,ST6
+c,"Qwen2.5-Coder-7B, matched sampler on E, population-weighted pass@16 (95% interval 0.2077 to 0.2436)",0.2249,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 27.6M parameters, f0.0625 of the data, population-weighted pass@16",0.00019,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 27.6M parameters, f0.125 of the data, population-weighted pass@16",0.00168,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 27.6M parameters, f0.25 of the data, population-weighted pass@16",0.00426,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 27.6M parameters, f0.5 of the data, population-weighted pass@16",0.00824,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 27.6M parameters, f1 of the data, population-weighted pass@16",0.02193,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 7.5M parameters, f0.25 of the data, population-weighted pass@16",0.00139,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 91.8M parameters, f0.25 of the data, population-weighted pass@16",0.00542,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 7.5M parameters, f1 of the data, population-weighted pass@16",0.00678,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 91.8M parameters, f1 of the data, population-weighted pass@16",0.02564,fig9_data.csv panel c,ST6
+c,"codeTLM decoder, 92M parameters, full data (fixed-data size arm), population-weighted pass@16",0.02564,fig9_data.csv panel c,ST6
+d,"Haiku 5.5, hard stratum (n = 10): problems solved",8 of 10,gate30_report.md,yes
+d,"Haiku 5.5, unsolved (0/112) stratum (n = 10): problems solved",4 of 10,gate30_report.md,yes
+d,"Haiku 5.5: batch cost per program (USD, estimate, not an invoice)",0.0007,gate30_report.md,no (caption only)
+d,"Sonnet 5.5, hard stratum (n = 10): problems solved",8 of 10,gate30_report.md,yes
+d,"Sonnet 5.5, unsolved (0/112) stratum (n = 10): problems solved",4 of 10,gate30_report.md,yes
+d,"Sonnet 5.5: batch cost per program (USD, estimate, not an invoice)",0.0063,gate30_report.md,no (caption only)
+d,"Opus 5.5, hard stratum (n = 10): problems solved",7 of 10,gate30_report.md,yes
+d,"Opus 5.5, unsolved (0/112) stratum (n = 10): problems solved",3 of 10,gate30_report.md,yes
+d,"Opus 5.5: batch cost per program (USD, estimate, not an invoice)",0.0181,gate30_report.md,no (caption only)
+d,"Fable 5.2, hard stratum (n = 10): problems solved",7 of 10,gate30_report.md,yes
+d,"Fable 5.2, unsolved (0/112) stratum (n = 10): problems solved",3 of 10,gate30_report.md,yes
+d,"Fable 5.2: batch cost per program (USD, estimate, not an invoice)",0.0269,gate30_report.md,no (caption only)

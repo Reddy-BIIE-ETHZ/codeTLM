@@ -1,0 +1,140 @@
+{
+ "rows": [
+  {
+   "stratum": "24",
+   "sampled": 3000,
+   "adjudicated": 2745,
+   "not_equivalent": 713,
+   "no_input": 255,
+   "ci": [
+    0.24368480620009278,
+    0.2764767047432806
+   ]
+  },
+  {
+   "stratum": "full",
+   "sampled": 3000,
+   "adjudicated": 2527,
+   "not_equivalent": 400,
+   "no_input": 473,
+   "ci": [
+    0.14457862892110693,
+    0.17303966848636423
+   ]
+  },
+  {
+   "stratum": "control",
+   "sampled": 500,
+   "adjudicated": 419,
+   "not_equivalent": 1,
+   "no_input": 81,
+   "ci": [
+    0.00042141311771510826,
+    0.013393689275237713
+   ]
+  },
+  {
+   "stratum": "A, Jaccard below 0.8",
+   "sampled": 5899,
+   "adjudicated": 5177,
+   "not_equivalent": 1090,
+   "no_input": 722,
+   "ci": [
+    0.19965740621426728,
+    0.22186515104747187
+   ]
+  },
+  {
+   "stratum": "A, Jaccard from 0.8",
+   "sampled": 101,
+   "adjudicated": 95,
+   "not_equivalent": 23,
+   "no_input": 6,
+   "ci": [
+    0.16708723217598367,
+    0.3371700845813331
+   ]
+  },
+  {
+   "stratum": "A, tests: generated",
+   "sampled": 1140,
+   "adjudicated": 743,
+   "not_equivalent": 205,
+   "no_input": 397,
+   "ci": [
+    0.24498357594492226,
+    0.309138743968698
+   ]
+  },
+  {
+   "stratum": "A, tests: generated+strengthened",
+   "sampled": 2548,
+   "adjudicated": 2542,
+   "not_equivalent": 490,
+   "no_input": 6,
+   "ci": [
+    0.17789493336446413,
+    0.20855550408616122
+   ]
+  },
+  {
+   "stratum": "A, tests: public",
+   "sampled": 20,
+   "adjudicated": 14,
+   "not_equivalent": 8,
+   "no_input": 6,
+   "ci": [
+    0.3259026690286935,
+    0.7861949006959947
+   ]
+  },
+  {
+   "stratum": "A, tests: public+private",
+   "sampled": 105,
+   "adjudicated": 17,
+   "not_equivalent": 7,
+   "no_input": 88,
+   "ci": [
+    0.21610786039131383,
+    0.6399492561448445
+   ]
+  },
+  {
+   "stratum": "A, tests: public+private+strengthened",
+   "sampled": 430,
+   "adjudicated": 430,
+   "not_equivalent": 57,
+   "no_input": 0,
+   "ci": [
+    0.10373727945441913,
+    0.1678862808496181
+   ]
+  },
+  {
+   "stratum": "A, tests: unlabelled",
+   "sampled": 376,
+   "adjudicated": 146,
+   "not_equivalent": 88,
+   "no_input": 230,
+   "ci": [
+    0.5217108448064934,
+    0.6785005784564722
+   ]
+  },
+  {
+   "stratum": "A, tests: unlabelled+strengthened",
+   "sampled": 1381,
+   "adjudicated": 1380,
+   "not_equivalent": 258,
+   "no_input": 1,
+   "ci": [
+    0.16726529465754625,
+    0.2083857914205136
+   ]
+  }
+ ],
+ "seen": {
+  "24": 120414,
+  "full": 42280
+ }
+}

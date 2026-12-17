@@ -1,0 +1,67 @@
+panel,item,value,source,plotted
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.2500 to 0.2688",0,fig2g_nearest_training_problem.csv (0.000% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.2688 to 0.2876",0,fig2g_nearest_training_problem.csv (0.000% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.2876 to 0.3064",0,fig2g_nearest_training_problem.csv (0.000% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.3064 to 0.3252",2,fig2g_nearest_training_problem.csv (0.107% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.3252 to 0.3440",3,fig2g_nearest_training_problem.csv (0.161% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.3440 to 0.3628",7,fig2g_nearest_training_problem.csv (0.376% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.3628 to 0.3816",8,fig2g_nearest_training_problem.csv (0.430% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.3816 to 0.4004",19,fig2g_nearest_training_problem.csv (1.021% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.4004 to 0.4192",31,fig2g_nearest_training_problem.csv (1.666% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.4192 to 0.4380",48,fig2g_nearest_training_problem.csv (2.579% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.4380 to 0.4568",70,fig2g_nearest_training_problem.csv (3.761% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.4568 to 0.4756",84,fig2g_nearest_training_problem.csv (4.514% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.4756 to 0.4944",89,fig2g_nearest_training_problem.csv (4.782% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.4944 to 0.5132",123,fig2g_nearest_training_problem.csv (6.609% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.5132 to 0.5320",141,fig2g_nearest_training_problem.csv (7.577% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.5320 to 0.5508",154,fig2g_nearest_training_problem.csv (8.275% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.5508 to 0.5696",161,fig2g_nearest_training_problem.csv (8.651% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.5696 to 0.5884",144,fig2g_nearest_training_problem.csv (7.738% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.5884 to 0.6072",167,fig2g_nearest_training_problem.csv (8.974% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.6072 to 0.6260",154,fig2g_nearest_training_problem.csv (8.275% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.6260 to 0.6448",129,fig2g_nearest_training_problem.csv (6.932% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.6448 to 0.6636",134,fig2g_nearest_training_problem.csv (7.200% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.6636 to 0.6824",107,fig2g_nearest_training_problem.csv (5.750% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.6824 to 0.7012",86,fig2g_nearest_training_problem.csv (4.621% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine 0.7012 to 0.7200",0,fig2g_nearest_training_problem.csv (0.000% of 1861),yes
+a,"Qwen2.5-Coder-7B (split encoder), nearest-training cosine: median / maximum",0.5682 / 0.6998,fig2g_nearest_training_problem.csv,no
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7000 to 0.7108",7,fig2g_nearest_training_problem.csv (0.376% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7108 to 0.7216",18,fig2g_nearest_training_problem.csv (0.967% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7216 to 0.7324",44,fig2g_nearest_training_problem.csv (2.364% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7324 to 0.7432",36,fig2g_nearest_training_problem.csv (1.934% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7432 to 0.7540",61,fig2g_nearest_training_problem.csv (3.278% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7540 to 0.7648",92,fig2g_nearest_training_problem.csv (4.944% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7648 to 0.7756",94,fig2g_nearest_training_problem.csv (5.051% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7756 to 0.7864",113,fig2g_nearest_training_problem.csv (6.072% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7864 to 0.7972",165,fig2g_nearest_training_problem.csv (8.866% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.7972 to 0.8080",170,fig2g_nearest_training_problem.csv (9.135% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8080 to 0.8188",166,fig2g_nearest_training_problem.csv (8.920% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8188 to 0.8296",182,fig2g_nearest_training_problem.csv (9.780% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8296 to 0.8404",141,fig2g_nearest_training_problem.csv (7.577% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8404 to 0.8512",172,fig2g_nearest_training_problem.csv (9.242% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8512 to 0.8620",132,fig2g_nearest_training_problem.csv (7.093% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8620 to 0.8728",91,fig2g_nearest_training_problem.csv (4.890% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8728 to 0.8836",76,fig2g_nearest_training_problem.csv (4.084% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8836 to 0.8944",39,fig2g_nearest_training_problem.csv (2.096% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.8944 to 0.9052",27,fig2g_nearest_training_problem.csv (1.451% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.9052 to 0.9160",12,fig2g_nearest_training_problem.csv (0.645% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.9160 to 0.9268",0,fig2g_nearest_training_problem.csv (0.000% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.9268 to 0.9376",6,fig2g_nearest_training_problem.csv (0.322% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.9376 to 0.9484",2,fig2g_nearest_training_problem.csv (0.107% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.9484 to 0.9592",2,fig2g_nearest_training_problem.csv (0.107% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine 0.9592 to 0.9700",0,fig2g_nearest_training_problem.csv (0.000% of 1861),yes
+b,"BAAI/bge-base-en-v1.5, nearest-training cosine: median / maximum",0.8152 / 0.9578,fig2g_nearest_training_problem.csv,no
+old b (not drawn),"BAAI/bge-base-en-v1.5, share of held-out problems at or above cosine 0.95",0.0005,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"BAAI/bge-base-en-v1.5, share of held-out problems at or above cosine 0.92",0.0054,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"BAAI/bge-base-en-v1.5, share of held-out problems at or above cosine 0.90",0.0161,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"BAAI/bge-base-en-v1.5, share of held-out problems at or above cosine 0.88",0.0602,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"BAAI/bge-base-en-v1.5, share of held-out problems at or above cosine 0.86",0.1478,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"BAAI/bge-base-en-v1.5, share of held-out problems at or above cosine 0.85",0.2166,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"Qwen2.5-Coder-7B, share of held-out problems at or above cosine 0.70",0.0000,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"Qwen2.5-Coder-7B, share of held-out problems at or above cosine 0.65",0.1569,figS3_leakage_by_threshold_v2.csv,no
+old b (not drawn),"Qwen2.5-Coder-7B, share of held-out problems at or above cosine 0.60",0.3563,figS3_leakage_by_threshold_v2.csv,no
+c,similar-problem rank 1st: runs passing every test of the other problem / runs,8378 / 30294 = 0.276556,figS7_neighbour_panel.csv,yes
+c,similar-problem rank 2nd–5th: runs passing every test of the other problem / runs,515 / 121176 = 0.004250,figS7_neighbour_panel.csv,yes
+c,similar-problem rank 6th–10th: runs passing every test of the other problem / runs,179 / 151470 = 0.001182,figS7_neighbour_panel.csv,yes
+c,similar-problem rank 11th–20th: runs passing every test of the other problem / runs,116 / 302940 = 0.000383,figS7_neighbour_panel.csv,yes
+c,random unrelated problem: runs passing every test of the other problem / runs,20 / 605880 = 0.000033,figS7_neighbour_panel.csv,yes

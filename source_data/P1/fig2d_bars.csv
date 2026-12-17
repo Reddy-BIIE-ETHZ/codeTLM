@@ -1,0 +1,8 @@
+bar,segment,count,share_of_bar,denominator,note
+variants,binder,19495236,0.2493,78184337,alternatives at every position of 30294 reference binders
+variants,partial binder,16931504,0.2166,78184337,alternatives at every position of 30294 reference binders
+variants,non-binder,41757597,0.5341,78184337,alternatives at every position of 30294 reference binders
+positions,essential,2465490,0.5910,4171438,classified positions of 4969097; essential = every substitution fails every test (1369490) + some tests pass (1096000)
+positions,interface,885074,0.2122,4171438,classified positions of 4969097; essential = every substitution fails every test (1369490) + some tests pass (1096000)
+positions,neutral,820874,0.1968,4171438,classified positions of 4969097; essential = every substitution fails every test (1369490) + some tests pass (1096000)
+positions,unclassified (not drawn),797659,0.1605,4969097,fewer than 5 alternatives classified

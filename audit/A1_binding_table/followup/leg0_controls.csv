@@ -1,0 +1,16 @@
+row,kind,programs_or_pairs_different,verdicts_compared,verdict_differences
+tally,adj4_p,0,20,0
+tally,adj4_v,0,20,0
+tally,adj5_p,0,20,0
+tally,adj5_v,0,20,0
+tally,adj_p,0,20,0
+tally,adj_v,0,20,0
+tally,det,0,560,0
+tally,gen,4,19780,212
+tally,mut,0,2240,0
+tally,ref,0,2800,0
+tally,shuf,0,560,0
+difference,gen,"('code_contests:train:00028:182', 'qwen7b', 4)",rrrrrrrrrrrrrrrrrrrrrrtrrrrrrrrrrrrrrrrr,tttttttttttrtttttttttttttttrrrttttrrtrtt
+difference,gen,"('code_contests:train:00033:18', 'qwen32b', 9)",tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt,rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+difference,gen,"('code_contests:train:00033:18', 'qwen32b', 15)",tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt,rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+difference,gen,"('code_contests:test:00000:19', 'qwen15b', 5)",tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt,rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr

@@ -1,0 +1,37 @@
+{
+  "compared": 400,
+  "same": 400,
+  "class_differences": [],
+  "differences_with_timeout": 0,
+  "differences_without_timeout": 0,
+  "programs_with_timeout_letter": 23,
+  "letter_counts": {
+    "p": 9824,
+    "r": 1259,
+    "w": 3804,
+    "t": 254
+  },
+  "full_vs_recorded_independent_differences": [],
+  "per_class": {
+    "0": {
+      "compared": 100,
+      "same": 100
+    },
+    "1": {
+      "compared": 100,
+      "same": 100
+    },
+    "2": {
+      "compared": 100,
+      "same": 100
+    },
+    "3": {
+      "compared": 100,
+      "same": 100
+    }
+  },
+  "class0_kinds": {
+    "syntax": 100
+  },
+  "historical_letters_supplied": 0
+}

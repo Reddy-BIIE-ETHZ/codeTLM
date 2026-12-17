@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codetlm"
+version = "1.0.0"
+description = "codeTLM: a thermodynamic language model for code (problem and program scored as a pair on frozen Qwen2.5-Coder-7B)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sai T. Reddy" }, { name = "Evangelos Stamkopoulos" }, { name = "Th\u00e9o Schifferli" }, { name = "Thomas Bikias" }]
+dependencies = ["torch>=2.3", "safetensors>=0.4", "huggingface_hub>=0.24", "tokenizers>=0.19,<1.0", "numpy>=1.26"]
+
+[project.optional-dependencies]
+encoder = ["transformers>=4.45"]
+data = ["datasets>=2.20", "pyarrow>=15"]
+verify = ["pyarrow>=15"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

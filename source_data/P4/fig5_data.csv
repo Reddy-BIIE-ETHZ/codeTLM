@@ -1,0 +1,77 @@
+panel,series,problems,programs,encoder_params,value,lo,hi,plotted,source
+a,cap 1,251,251,,0.6140,0.6020,0.6260,yes,gate16
+a,cap 1,500,500,,0.6240,0.6120,0.6350,yes,gate16
+a,cap 1,1000,1000,,0.6300,0.6170,0.6410,yes,gate16
+a,cap 1,2000,2000,,0.6420,0.6300,0.6540,yes,gate16
+a,cap 1,4000,4000,,0.6540,0.6420,0.6650,yes,gate16
+a,cap 1,5808,5808,,0.6540,0.6430,0.6670,yes,gate16
+a,cap 2,251,470,,0.6230,0.6100,0.6360,no,gate16
+a,cap 2,500,941,,0.6300,0.6180,0.6410,no,gate16
+a,cap 2,1000,1904,,0.6440,0.6310,0.6560,no,gate16
+a,cap 2,2000,3809,,0.6510,0.6380,0.6620,no,gate16
+a,cap 2,4000,7614,,0.6550,0.6430,0.6690,no,gate16
+a,cap 2,5808,11067,,0.6590,0.6470,0.6720,no,gate16
+a,cap 4,251,847,,0.6240,0.6120,0.6360,yes,gate16
+a,cap 4,500,1717,,0.6340,0.6220,0.6460,yes,gate16
+a,cap 4,1000,3548,,0.6430,0.6310,0.6550,yes,gate16
+a,cap 4,2000,7121,,0.6490,0.6360,0.6620,yes,gate16
+a,cap 4,4000,14176,,0.6500,0.6370,0.6630,yes,gate16
+a,cap 4,5808,20586,,0.6520,0.6400,0.6640,yes,gate16
+a,cap 8,251,1486,,0.6320,0.6190,0.6450,no,gate16
+a,cap 8,500,3059,,0.6420,0.6280,0.6530,no,gate16
+a,cap 8,1000,6483,,0.6500,0.6370,0.6620,no,gate16
+a,cap 8,2000,12949,,0.6500,0.6370,0.6630,no,gate16
+a,cap 8,4000,25608,,0.6530,0.6410,0.6660,no,gate16
+a,cap 8,5808,36973,,0.6520,0.6390,0.6650,no,gate16
+a,cap 16,251,2448,,0.6350,0.6230,0.6470,yes,gate16
+a,cap 16,500,5095,,0.6420,0.6310,0.6550,yes,gate16
+a,cap 16,1000,11243,,0.6540,0.6410,0.6660,yes,gate16
+a,cap 16,2000,22001,,0.6510,0.6380,0.6630,yes,gate16
+a,cap 16,4000,42864,,0.6520,0.6390,0.6650,yes,gate16
+a,cap 16,5808,61514,,0.6510,0.6380,0.6630,yes,gate16
+a,"frozen Qwen-7B, no training",0,,,0.5680,0.5550,0.5810,yes (dotted line),gate13 reference arm
+b,cap 1,251,251,,0.6140,0.6020,0.6260,yes,gate16; x = programs
+b,cap 1,500,500,,0.6240,0.6120,0.6350,yes,gate16; x = programs
+b,cap 1,1000,1000,,0.6300,0.6170,0.6410,yes,gate16; x = programs
+b,cap 1,2000,2000,,0.6420,0.6300,0.6540,yes,gate16; x = programs
+b,cap 1,4000,4000,,0.6540,0.6420,0.6650,yes,gate16; x = programs
+b,cap 1,5808,5808,,0.6540,0.6430,0.6670,yes,gate16; x = programs
+b,cap 2,251,470,,0.6230,0.6100,0.6360,no,gate16; x = programs
+b,cap 2,500,941,,0.6300,0.6180,0.6410,no,gate16; x = programs
+b,cap 2,1000,1904,,0.6440,0.6310,0.6560,no,gate16; x = programs
+b,cap 2,2000,3809,,0.6510,0.6380,0.6620,no,gate16; x = programs
+b,cap 2,4000,7614,,0.6550,0.6430,0.6690,no,gate16; x = programs
+b,cap 2,5808,11067,,0.6590,0.6470,0.6720,no,gate16; x = programs
+b,cap 4,251,847,,0.6240,0.6120,0.6360,yes,gate16; x = programs
+b,cap 4,500,1717,,0.6340,0.6220,0.6460,yes,gate16; x = programs
+b,cap 4,1000,3548,,0.6430,0.6310,0.6550,yes,gate16; x = programs
+b,cap 4,2000,7121,,0.6490,0.6360,0.6620,yes,gate16; x = programs
+b,cap 4,4000,14176,,0.6500,0.6370,0.6630,yes,gate16; x = programs
+b,cap 4,5808,20586,,0.6520,0.6400,0.6640,yes,gate16; x = programs
+b,cap 8,251,1486,,0.6320,0.6190,0.6450,no,gate16; x = programs
+b,cap 8,500,3059,,0.6420,0.6280,0.6530,no,gate16; x = programs
+b,cap 8,1000,6483,,0.6500,0.6370,0.6620,no,gate16; x = programs
+b,cap 8,2000,12949,,0.6500,0.6370,0.6630,no,gate16; x = programs
+b,cap 8,4000,25608,,0.6530,0.6410,0.6660,no,gate16; x = programs
+b,cap 8,5808,36973,,0.6520,0.6390,0.6650,no,gate16; x = programs
+b,cap 16,251,2448,,0.6350,0.6230,0.6470,yes,gate16; x = programs
+b,cap 16,500,5095,,0.6420,0.6310,0.6550,yes,gate16; x = programs
+b,cap 16,1000,11243,,0.6540,0.6410,0.6660,yes,gate16; x = programs
+b,cap 16,2000,22001,,0.6510,0.6380,0.6630,yes,gate16; x = programs
+b,cap 16,4000,42864,,0.6520,0.6390,0.6650,yes,gate16; x = programs
+b,cap 16,5808,61514,,0.6510,0.6380,0.6630,yes,gate16; x = programs
+c,no training (frozen encoder),0,,1500000000,0.5480,0.5480,0.5480,yes,gate17 (7B: gate13 reference arm; 1.5B and 32B: no interval)
+c,"codeTLM, 251 problems",251,,1500000000,0.5920,0.5810,0.6040,yes,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 1,000 problems",1000,,1500000000,0.6090,0.5970,0.6210,no,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 4,000 problems",4000,,1500000000,0.6210,0.6090,0.6330,no,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 5,808 problems",5808,,1500000000,0.6200,0.6080,0.6330,yes,"gate17, cap 4; 3 seeds"
+c,no training (frozen encoder),0,,7000000000,0.5680,0.5550,0.5810,yes,gate17 (7B: gate13 reference arm; 1.5B and 32B: no interval)
+c,"codeTLM, 251 problems",251,,7000000000,0.6240,0.6120,0.6370,yes,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 1,000 problems",1000,,7000000000,0.6430,0.6300,0.6540,no,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 4,000 problems",4000,,7000000000,0.6500,0.6370,0.6620,no,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 5,808 problems",5808,,7000000000,0.6520,0.6390,0.6640,yes,"gate17, cap 4; 3 seeds"
+c,no training (frozen encoder),0,,32000000000,0.5650,0.5650,0.5650,yes,gate17 (7B: gate13 reference arm; 1.5B and 32B: no interval)
+c,"codeTLM, 251 problems",251,,32000000000,0.6080,0.5960,0.6200,yes,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 1,000 problems",1000,,32000000000,0.6280,0.6160,0.6400,no,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 4,000 problems",4000,,32000000000,0.6380,0.6250,0.6490,no,"gate17, cap 4; 3 seeds"
+c,"codeTLM, 5,808 problems",5808,,32000000000,0.6400,0.6280,0.6520,yes,"gate17, cap 4; 3 seeds"

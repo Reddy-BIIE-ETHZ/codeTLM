@@ -1,0 +1,9 @@
+{
+ "qwen32b":     {"model": "Qwen/Qwen2.5-Coder-32B", "kind": "base", "ppb": 2,  "rate": 724},
+ "phi4":        {"model": "microsoft/phi-4", "kind": "chat", "ppb": 4,  "rate": 1918},
+ "yicoder9b":   {"model": "01-ai/Yi-Coder-9B-Chat", "kind": "chat", "ppb": 4,  "rate": 2145},
+ "granite8b":   {"model": "ibm-granite/granite-8b-code-instruct-4k", "kind": "chat", "ppb": 4,  "rate": 2253},
+ "qwen7b":      {"model": "Qwen/Qwen2.5-Coder-7B", "kind": "base", "ppb": 8,  "rate": 2833},
+ "deepseek67b": {"model": "deepseek-ai/deepseek-coder-6.7b-instruct", "kind": "chat", "ppb": 4,  "rate": 2992},
+ "qwen15b":     {"model": "Qwen/Qwen2.5-Coder-1.5B", "kind": "base", "ppb": 16, "rate": 6104}
+}

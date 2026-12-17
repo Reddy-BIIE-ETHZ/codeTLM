@@ -1,0 +1,5 @@
+control,definition,passing_every_test,n,share,ci_lo,ci_hi
+reference programs,references that pass every test (all problems that have a reference),30364,38220,0.7945,0.7904,0.7985
+shuffled references,references with shuffled tokens that pass every test,0,8635,0.0000,0.0000,0.0004
+"mutants, suite as published",mutants of the first reference that pass every test (the certified problems of the table),3884,27430,0.1416,0.1375,0.1458
+"mutants, suite strengthened",the same mutants after the suites were strengthened,3745,27430,0.1365,0.1325,0.1406

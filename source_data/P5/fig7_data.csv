@@ -1,0 +1,80 @@
+panel,series,value_or_median,lo_or_q25,hi_or_q75,plotted,source
+a,TLM – Qwen-7B (1-body),0.3761,0.2191,0.4800,ST4,"gate23 sample of 300 problems, 299 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.3508 to 0.3932; audit A4 follow-up 2, F2-4 PASS"
+a,TLM – execution agreement,0.2877,0.1569,0.4035,yes,"gate23 sample of 300 problems, 299 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.2620 to 0.3113; audit A4 follow-up 2, F2-4 PASS"
+a,TLM – visible examples,0.1714,0.0587,0.2863,ST4,"gate23 sample of 300 problems, 226 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1466 to 0.1876; audit A4 follow-up 2, F2-4 PASS"
+a,TLM – Sonnet 5.5,0.2985,0.1672,0.4029,yes,"gate23 sample of 300 problems, 299 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.2759 to 0.3299; audit A4 follow-up 2, F2-4 PASS"
+a,TLM – Opus 5.5,0.2247,0.1011,0.3591,yes,"gate23 sample of 300 problems, 297 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1988 to 0.2641; audit A4 follow-up 2, F2-4 PASS"
+a,TLM – Fable 5.2,0.2022,0.0787,0.3236,yes,"gate23 sample of 300 problems, 281 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1750 to 0.2263; audit A4 follow-up 2, F2-4 PASS"
+a,Qwen-7B (1-body) – execution agreement,0.0727,-0.0497,0.1959,no,"gate23 sample of 300 problems, 299 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.0470 to 0.0953; audit A4 follow-up 2, F2-4 PASS"
+a,Qwen-7B (1-body) – visible examples,0.1003,0.0223,0.1930,no,"gate23 sample of 300 problems, 226 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.0821 to 0.1269; audit A4 follow-up 2, F2-4 PASS"
+a,Qwen-7B (1-body) – Sonnet 5.5,0.1897,0.0849,0.2885,no,"gate23 sample of 300 problems, 299 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1743 to 0.1989; audit A4 follow-up 2, F2-4 PASS"
+a,Qwen-7B (1-body) – Opus 5.5,0.1610,0.0473,0.2652,no,"gate23 sample of 300 problems, 297 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1355 to 0.1826; audit A4 follow-up 2, F2-4 PASS"
+a,Qwen-7B (1-body) – Fable 5.2,0.1552,0.0536,0.2545,no,"gate23 sample of 300 problems, 281 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1345 to 0.1781; audit A4 follow-up 2, F2-4 PASS"
+a,execution agreement – visible examples,0.1982,0.0460,0.4540,no,"gate23 sample of 300 problems, 226 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1490 to 0.2386; audit A4 follow-up 2, F2-4 PASS"
+a,execution agreement – Sonnet 5.5,0.2595,0.1378,0.4255,no,"gate23 sample of 300 problems, 299 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.2369 to 0.3005; audit A4 follow-up 2, F2-4 PASS"
+a,execution agreement – Opus 5.5,0.1996,0.0497,0.3987,no,"gate23 sample of 300 problems, 297 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1639 to 0.2344; audit A4 follow-up 2, F2-4 PASS"
+a,execution agreement – Fable 5.2,0.1651,0.0321,0.3721,no,"gate23 sample of 300 problems, 281 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.1329 to 0.2061; audit A4 follow-up 2, F2-4 PASS"
+a,visible examples – Sonnet 5.5,0.3449,0.2276,0.5397,no,"gate23 sample of 300 problems, 226 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.3041 to 0.3804; audit A4 follow-up 2, F2-4 PASS"
+a,visible examples – Opus 5.5,0.3962,0.2525,0.6218,no,"gate23 sample of 300 problems, 226 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.3672 to 0.4357; audit A4 follow-up 2, F2-4 PASS"
+a,visible examples – Fable 5.2,0.5152,0.2994,0.7015,no,"gate23 sample of 300 problems, 219 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.4582 to 0.5679; audit A4 follow-up 2, F2-4 PASS"
+a,Sonnet 5.5 – Opus 5.5,0.5141,0.3426,0.6770,yes,"gate23 sample of 300 problems, 297 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.4729 to 0.5601; audit A4 follow-up 2, F2-4 PASS"
+a,Sonnet 5.5 – Fable 5.2,0.4945,0.3438,0.6878,yes,"gate23 sample of 300 problems, 281 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.4597 to 0.5313; audit A4 follow-up 2, F2-4 PASS"
+a,Opus 5.5 – Fable 5.2,0.5699,0.4164,0.7527,yes,"gate23 sample of 300 problems, 281 with variation; interquartile range over problems; bootstrap 95% interval of the median 0.5227 to 0.6126; audit A4 follow-up 2, F2-4 PASS"
+a,gate 22: tlm and onebody,0.355,0.201,0.476,no,"gate22_tables.md, 1,150-problem pool, 1144 problems with variation"
+a,gate 22: tlm and agreement,0.273,0.143,0.395,no,"gate22_tables.md, 1,150-problem pool, 1144 problems with variation"
+a,gate 22: tlm and visible,0.162,0.064,0.293,no,"gate22_tables.md, 1,150-problem pool, 831 problems with variation"
+a,gate 22: onebody and agreement,0.079,-0.041,0.184,no,"gate22_tables.md, 1,150-problem pool, 1144 problems with variation"
+a,gate 22: onebody and visible,0.100,0.005,0.192,no,"gate22_tables.md, 1,150-problem pool, 831 problems with variation"
+a,gate 22: agreement and visible,0.193,0.043,0.451,no,"gate22_tables.md, 1,150-problem pool, 831 problems with variation"
+b,"Qwen-7B (1-body), partner filter alone",1.53,,,yes,"gate22_tables.md, q = 0.05"
+b,"Qwen-7B (1-body), + codeTLM",4.67,4.08,5.37,yes,"gate22_tables.md, q = 0.05; observed over predicted 0.63; correct programs kept 595"
+b,"Qwen-7B (1-body), independent product",7.47,,,S7,"gate22_tables.md, q = 0.05"
+b,"execution agreement, partner filter alone",4.08,,,yes,"gate22_tables.md, q = 0.05"
+b,"execution agreement, + codeTLM",11.86,10.10,14.28,yes,"gate22_tables.md, q = 0.05; observed over predicted 0.59; correct programs kept 587"
+b,"execution agreement, independent product",19.99,,,S7,"gate22_tables.md, q = 0.05"
+b,"visible examples, partner filter alone",12.32,,,yes,"gate22_tables.md, q = 0.05"
+b,"visible examples, + codeTLM",23.98,21.04,27.65,yes,"gate22_tables.md, q = 0.05; observed over predicted 0.40; correct programs kept 3543"
+b,"visible examples, independent product",60.34,,,S7,"gate22_tables.md, q = 0.05"
+b,"execution agreement + Qwen-7B (1-body), observed",5.68,4.78,6.80,S7,"gate22_tables.md, q = 0.05; product 6.22; observed over predicted 0.91"
+b,"tlm and agreement at q = 0.10, observed",10.70,9.44,12.15,S7,gate22_tables.md; product 17.66; observed over predicted 0.61
+b,"tlm and agreement at q = 0.20, observed",6.94,6.35,7.57,S7,gate22_tables.md; product 10.25; observed over predicted 0.68
+b,"tlm and agreement at q = 0.30, observed",4.81,4.50,5.13,S7,gate22_tables.md; product 6.48; observed over predicted 0.74
+b,"tlm and agreement at q = 0.50, observed",2.78,2.67,2.88,S7,gate22_tables.md; product 3.37; observed over predicted 0.83
+b,"tlm and onebody at q = 0.10, observed",4.32,3.94,4.78,S7,gate22_tables.md; product 7.49; observed over predicted 0.58
+b,"tlm and onebody at q = 0.20, observed",3.38,3.16,3.62,S7,gate22_tables.md; product 5.03; observed over predicted 0.67
+b,"tlm and onebody at q = 0.30, observed",2.69,2.55,2.84,S7,gate22_tables.md; product 3.48; observed over predicted 0.77
+b,"tlm and onebody at q = 0.50, observed",1.91,1.84,1.97,S7,gate22_tables.md; product 2.23; observed over predicted 0.86
+b,"agreement and onebody at q = 0.10, observed",6.41,5.55,7.39,S7,gate22_tables.md; product 6.84; observed over predicted 0.94
+b,"agreement and onebody at q = 0.20, observed",5.26,4.81,5.78,S7,gate22_tables.md; product 5.74; observed over predicted 0.92
+b,"agreement and onebody at q = 0.30, observed",4.08,3.83,4.35,S7,gate22_tables.md; product 4.35; observed over predicted 0.94
+b,"agreement and onebody at q = 0.50, observed",2.56,2.48,2.66,S7,gate22_tables.md; product 2.68; observed over predicted 0.96
+c,"codeTLM top 8, then Sonnet 5.5",0.7770,,,yes,"gate23_tables.md, effort low, 300 problems; no interval of the absolute value in the tables; paired change -0.059 (-0.102 to -0.015)"
+c,"codeTLM top 16, then Sonnet 5.5",0.8330,,,yes,"gate23_tables.md, effort low, 300 problems; no interval of the absolute value in the tables; paired change -0.003 (-0.037 to +0.032)"
+c,"codeTLM top 32, then Sonnet 5.5",0.8500,,,yes,"gate23_tables.md, effort low, 300 problems; no interval of the absolute value in the tables; paired change +0.014 (-0.015 to +0.039)"
+c,"codeTLM top 64, then Sonnet 5.5",0.8630,,,yes,"gate23_tables.md, effort low, 300 problems; no interval of the absolute value in the tables; paired change +0.027 (+0.002 to +0.051)"
+c,Sonnet 5.5 with codeTLM breaking ties (112 programs),0.8630,,,no,gate23_tables.md; paired change +0.027 (+0.012 to +0.045); in the caption
+c,no pre-screen: Sonnet 5.5 on all 112 programs,0.8360,,,yes,gate23_tables.md
+c,"Sonnet 5.5, TLM alone (context)",0.5670,,,no,gate23_tables.md; stated in the caption
+S7,"Sonnet 5.5, unrelated-problem control (first 100 problems)",0.179,,,S7,gate23_tables.md
+c,"Opus 5.5, TLM alone (context)",0.5670,,,no,gate23_tables.md; stated in the caption
+S7,"Opus 5.5, unrelated-problem control (first 100 problems)",0.192,,,S7,gate23_tables.md
+c,Opus 5.5 on all 112 programs,0.8450,,,S7,gate23_tables.md
+c,"Opus 5.5, codeTLM top 8 then judge",0.7970,,,S7,gate23_tables.md; paired change -0.048 (-0.089 to -0.003)
+c,"Opus 5.5, codeTLM top 16 then judge",0.8300,,,S7,gate23_tables.md; paired change -0.015 (-0.051 to +0.021)
+c,"Opus 5.5, codeTLM top 32 then judge",0.8530,,,S7,gate23_tables.md; paired change +0.009 (-0.018 to +0.035)
+c,"Opus 5.5, codeTLM top 64 then judge",0.8670,,,S7,gate23_tables.md; paired change +0.022 (-0.001 to +0.046)
+c,Opus 5.5 with codeTLM breaking ties (112 programs),0.8530,,,S7,gate23_tables.md; paired change +0.009 (-0.007 to +0.023)
+c,"Fable 5.2, TLM alone (context)",0.5670,,,no,gate23_tables.md; stated in the caption
+S7,"Fable 5.2, unrelated-problem control (first 100 problems)",0.189,,,S7,gate23_tables.md
+c,Fable 5.2 on all 112 programs,0.8720,,,S7,gate23_tables.md
+c,"Fable 5.2, codeTLM top 8 then judge",0.7700,,,S7,gate23_tables.md; paired change -0.102 (-0.142 to -0.064)
+c,"Fable 5.2, codeTLM top 16 then judge",0.8230,,,S7,gate23_tables.md; paired change -0.049 (-0.082 to -0.018)
+c,"Fable 5.2, codeTLM top 32 then judge",0.8500,,,S7,gate23_tables.md; paired change -0.022 (-0.049 to +0.000)
+c,"Fable 5.2, codeTLM top 64 then judge",0.8670,,,S7,gate23_tables.md; paired change -0.006 (-0.028 to +0.013)
+c,Fable 5.2 with codeTLM breaking ties (112 programs),0.8730,,,S7,gate23_tables.md; paired change +0.001 (-0.017 to +0.018)
+d,"Sonnet 5.5, codeTLM top 64 then judge (43% fewer judge calls)",+0.027,+0.002,+0.051,yes,"gate23_tables.md, paired change against the judge on all 112 programs (0.836); solved at the first call 0.863"
+d,"Sonnet 5.5, codeTLM top 32 then judge (71% fewer judge calls)",+0.014,-0.015,+0.039,yes,"gate23_tables.md, paired change against the judge on all 112 programs (0.836); solved at the first call 0.850"
+d,"Opus 5.5, codeTLM top 64 then judge (43% fewer judge calls)",+0.022,-0.001,+0.046,yes,"gate23_tables.md, paired change against the judge on all 112 programs (0.845); solved at the first call 0.867"
+d,"Opus 5.5, codeTLM top 32 then judge (71% fewer judge calls)",+0.009,-0.018,+0.035,yes,"gate23_tables.md, paired change against the judge on all 112 programs (0.845); solved at the first call 0.853"
+d,"Fable 5.2, codeTLM top 64 then judge (43% fewer judge calls)",-0.006,-0.028,+0.013,yes,"gate23_tables.md, paired change against the judge on all 112 programs (0.872); solved at the first call 0.867"
+d,"Fable 5.2, codeTLM top 32 then judge (71% fewer judge calls)",-0.022,-0.049,+0.000,yes,"gate23_tables.md, paired change against the judge on all 112 programs (0.872); solved at the first call 0.850"

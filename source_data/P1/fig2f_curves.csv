@@ -1,0 +1,6 @@
+cosine_bin,pairs,pairs_binding_every_test_of_other_problem,share_pairs,ci_lo,ci_hi,heldout_problems_nearest_training_in_bin,share_heldout_problems
+below 0.6,508895,429,0.000843,0.000767,0.000927,1198,0.643740
+0.6 to 0.7,72503,355,0.004896,0.004414,0.005431,663,0.356260
+0.7 to 0.8,14870,553,0.037189,0.034265,0.040352,0,0.000000
+0.8 to 0.9,3060,1807,0.590523,0.572997,0.607822,0,0.000000
+0.9 or more,6552,6044,0.922466,0.915740,0.928697,0,0.000000
