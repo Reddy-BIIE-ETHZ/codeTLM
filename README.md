@@ -89,6 +89,10 @@ Rules: labels come only from the verifier; rank within a target, never across ta
 data; keep a log of what was verified and what was assumed.
 ```
 
+## Documentation and supplementary files
+
+- [Supplementary File S3: complete 1-to-1 bilingual code and molecular recognition manuscript (PDF, 42 pages)](supplementary/Supplementary_File_S3_Bilingual_Manuscript.pdf)
+
 ## Repository structure
 
 ```
@@ -99,6 +103,7 @@ codeTLM/
 ├── source_data/            the 40 audited CSVs behind every panel
 ├── audit/                  the audit records A1 to A5, the lock, the audited fact sheet, the methods read from the code
 ├── docs/                   claim-to-file map, guardrails, build-your-own-TLM recipe
+├── supplementary/          Supplementary File S3 (PDF)
 ├── scripts/                verify_public_release.py, export_binding_table/ (including the evaluation slices), convert_checkpoints_to_safetensors.py, release_tooling/
 ├── examples/               quickstart_end_to_end.py
 ├── tests/fixtures/         the three-problem layer-18 fixture of the verification script
