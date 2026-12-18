@@ -32,6 +32,9 @@ preferred-citation:
     - family-names: Bikias
       given-names: Thomas
   year: 2026
+  journal: "arXiv"
+  notes: "arXiv:2612.29391"
+  url: "https://arxiv.org/abs/2612.29391"
 references:
   - type: article
     title: "Boltzmann Is All You Need"

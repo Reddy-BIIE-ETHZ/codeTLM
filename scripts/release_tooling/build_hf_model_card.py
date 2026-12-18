@@ -44,7 +44,7 @@ tags:
 
 # codeTLM v1 (weights)
 
-Paper: *Training Thermodynamic Language Models for Code by Semantic Mutational Learning* (preprint link to be added on posting). Companion theory paper: Reddy, *Boltzmann Is All You Need* ([arXiv:2612.22072](https://arxiv.org/abs/2612.22072)). Data: [SFM-BIIE-ETHZ/codeTLM-binding-table-v1](https://huggingface.co/datasets/SFM-BIIE-ETHZ/codeTLM-binding-table-v1). Code: [Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM).
+Paper: *Training Thermodynamic Language Models for Code by Semantic Mutational Learning* ([arXiv:2612.29391](https://arxiv.org/abs/2612.29391)). Companion theory paper: Reddy, *Boltzmann Is All You Need* ([arXiv:2612.22072](https://arxiv.org/abs/2612.22072)). Data: [SFM-BIIE-ETHZ/codeTLM-binding-table-v1](https://huggingface.co/datasets/SFM-BIIE-ETHZ/codeTLM-binding-table-v1). Code: [Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM).
 
 **Sai T. Reddy, Evangelos Stamkopoulos, Th\u00e9o Schifferli, Thomas Bikias**. Department of Biosystems Science and Engineering, ETH Zurich, and Botnar Institute of Immune Engineering (BIIE), Basel.
 
@@ -132,6 +132,9 @@ All code, figures, and data analyses for this manuscript were written with LLM a
   title   = {Training Thermodynamic Language Models for Code by Semantic Mutational Learning},
   author  = {Reddy, Sai T. and Stamkopoulos, Evangelos and Schifferli, Th{\'e}o and Bikias, Thomas},
   year    = {2026},
+  journal = {arXiv},
+  eprint  = {2612.29391},
+  url     = {https://arxiv.org/abs/2612.29391},
   note    = {ETH Zurich and Botnar Institute of Immune Engineering}
 }
 @article{reddy2026boltzmann,

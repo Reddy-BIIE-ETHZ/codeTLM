@@ -39,7 +39,7 @@ card = "---\nlicense: mit\ntags:\n  - code\n  - verification\n  - thermodynamic-
 
 # codeTLM binding table v1
 
-**Sai T. Reddy, Evangelos Stamkopoulos, Th\u00e9o Schifferli, Thomas Bikias** (ETH Zurich and Botnar Institute of Immune Engineering, 2026). Paper: *Training Thermodynamic Language Models for Code by Semantic Mutational Learning* (preprint link to be added on posting). Companion theory paper: Reddy, *Boltzmann Is All You Need* ([arXiv:2612.22072](https://arxiv.org/abs/2612.22072)). Weights: [SFM-BIIE-ETHZ/codeTLM-v1](https://huggingface.co/SFM-BIIE-ETHZ/codeTLM-v1). Code: [Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM).
+**Sai T. Reddy, Evangelos Stamkopoulos, Th\u00e9o Schifferli, Thomas Bikias** (ETH Zurich and Botnar Institute of Immune Engineering, 2026). Paper: *Training Thermodynamic Language Models for Code by Semantic Mutational Learning* ([arXiv:2612.29391](https://arxiv.org/abs/2612.29391)). Companion theory paper: Reddy, *Boltzmann Is All You Need* ([arXiv:2612.22072](https://arxiv.org/abs/2612.22072)). Weights: [SFM-BIIE-ETHZ/codeTLM-v1](https://huggingface.co/SFM-BIIE-ETHZ/codeTLM-v1). Code: [Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM).
 
 **New data, not online before.** The 91.1 million minimal-pair code variants in this repository (78,184,337 single-token variants and 12,923,568 multi-token variants) and their per-test execution verdicts were generated and executed in this study; they did not exist online, so no model can have seen them in pretraining. They make a benchmark of semantic sensitivity and partial-credit verification that is free of pretraining contamination: which single edits to a program keep every test passing, which break which tests.
 
