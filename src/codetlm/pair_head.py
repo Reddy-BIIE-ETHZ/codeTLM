@@ -71,6 +71,25 @@ class GlobalPairHead(nn.Module):
         return model.eval()
 
 
+_COUNTED = set()
+
+
+def _count_load(repo: str, token=None) -> None:
+    """Register a load as one download on the Hub.
+
+    The Hub counts a model download as a request for the repository's query file, `config.json` (a few bytes here), and not as a request for a weight file. Like the libraries of the
+    Hub, a load therefore fetches `config.json` once per process. Nothing else is sent: no identifier, no content."""
+    if repo in _COUNTED:
+        return
+    _COUNTED.add(repo)
+    from huggingface_hub import hf_hub_download
+
+    try:
+        hf_hub_download(repo, "config.json", token=token)
+    except Exception:
+        pass
+
+
 def _fetch(repo_or_dir: str, filename: str, token=None) -> str:
     import os
 
@@ -78,4 +97,5 @@ def _fetch(repo_or_dir: str, filename: str, token=None) -> str:
         return os.path.join(repo_or_dir, filename)
     from huggingface_hub import hf_hub_download
 
+    _count_load(repo_or_dir, token)
     return hf_hub_download(repo_or_dir, filename, token=token)

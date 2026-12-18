@@ -51,6 +51,8 @@ python scripts/verify_public_release.py   # about 30 seconds on a CPU, no 15 GB 
 
 The check downloads the public checkpoints and compares them with the paper: the SHA-256 of all 25 files, the parameter counts (6,294,017 pair head, 6,294,018 per-test head, 7,514,368, 27,631,104 and 91,836,672 decoders), the SHA-256 of `split_v2.json`, `split_v3.json` and `E.json`, the row count of every configuration of the dataset, and the scores and logits of the heads and the decoder on a three-problem fixture of layer-18 features (`tests/fixtures/`), which must equal the values the research checkpoints gave. Use `--deep` to also rebuild the code of one variant from the dataset.
 
+Usage statistics: `from_pretrained` also fetches the few-byte `config.json` of the weights repository, once per process, because that is the file the Hugging Face Hub counts as a model download. Nothing else is sent.
+
 ## Quick start
 
 ```python
